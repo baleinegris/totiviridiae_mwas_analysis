@@ -1,0 +1,2077 @@
+517 clusters passing q < 0.05, heterogeneity p > 0.05, direction consistency > 0.8
+
+================================================================================
+HIGHER TOTIVIRIDAE (245 clusters)
+================================================================================
+
+[cluster 7436] Nab-related genetic perturbation
+genetic perturbation, causal | Z = 6.42, q = 1.85e-08, log2FC = 1.64, 2 BioProjects, 2 findings
+Disrupting or targeting Nab-related RNA regulation may alter host or fungal antiviral defenses, making cells more permissive to Totiviridae and increasing viral abundance.
+
+[cluster 1210] metadata attribute missingness
+other, not causal | Z = 6.25, q = 4.69e-08, log2FC = 1.89, 9 BioProjects, 9 findings
+Missing metadata may mark studies or sample types with different workflows or greater fungal content, which could explain higher Totiviridae abundance without the missingness itself causing it.
+
+[cluster 559] Drosophila yakuba sample identity
+sample variable, causal | Z = 5.84, q = 5.25e-07, log2FC = 2.85, 10 BioProjects, 12 findings
+D. yakuba samples may contain more totivirus-bearing fungi or other associated microbes, increasing detected Totiviridae reads without implying direct infection of the flies; study and processing differences could also contribute.
+
+[cluster 2167] Collection date
+sample variable, not causal | Z = 5.78, q = 7.13e-07, log2FC = 2.68, 8 BioProjects, 8 findings
+Sampling dates may proxy for differences in host or sample composition, location, environmental conditions, or sequencing and processing batches that affect measured Totiviridae abundance; the dates themselves are not necessarily causal.
+
+[cluster 2101] CEN.PK yeast strain/background
+sample variable, causal | Z = 5.76, q = 7.94e-07, log2FC = 2.05, 8 BioProjects, 8 findings
+CEN.PK lineage or host-background factors may promote persistent totivirus infection or higher viral loads across cultures.
+
+[cluster 3054] Missing or not-applicable host/environment metadata
+other, not causal | Z = 5.69, q = 1.12e-06, log2FC = 3.49, 7 BioProjects, 7 findings
+This metadata pattern may mark host-associated, laboratory-derived, or broadly characterized samples enriched for fungi or other Totiviridae hosts; sample composition and study or sequencing practices could explain the higher abundance, rather than metadata missingness itself.
+
+[cluster 5335] Algal-associated sample context
+sample variable, causal | Z = 5.55, q = 2.37e-06, log2FC = 3.07, 5 BioProjects, 5 findings
+Algal-cell and turf-algae samples, and some sampled environments, may contain more totivirus-carrying fungi or protists associated with algal habitats, increasing detected Totiviridae without implying that the viruses infect algae; sampling and sequencing differences may also contribute.
+
+[cluster 1371] sex_attrib (male vs. other)
+sample variable, causal | Z = 5.54, q = 2.53e-06, log2FC = 2.31, 9 BioProjects, 9 findings
+Male-associated biological or behavioral differences may alter fungal communities, increasing the abundance of fungi that host totiviridae; the association may also reflect confounding by sample or study characteristics.
+
+[cluster 295] WT versus non-WT genotype/strain
+genetic perturbation, causal | Z = 5.23, q = 1.07e-05, log2FC = 0.93, 14 BioProjects, 14 findings
+Wild-type host backgrounds may better support totiviridae persistence or replication, while genetic changes in non-WT backgrounds may disrupt host factors needed for viral maintenance or weaken cellular permissiveness.
+
+[cluster 276] Blood or peripheral-blood sample
+sample variable, not causal | Z = 5.20, q = 1.24e-05, log2FC = 1.34, 14 BioProjects, 14 findings
+Blood samples may contain more RNA from Totiviridae-carrying fungi or protozoa, or material from these microbes, than other sample types; this could explain the higher measured abundance without implying infection of human cells.
+
+[cluster 455] Developmental stage
+sample variable, not causal | Z = 5.08, q = 2.12e-05, log2FC = 1.91, 12 BioProjects, 12 findings
+Stage-associated differences in Totiviridae signal may reflect maternally carried or co-sampled fungal/protist material, alongside changes in sample composition or processing, rather than infection of the animal itself.
+
+[cluster 8] Muscle tissue
+sample variable, not causal | Z = 5.07, q = 2.22e-05, log2FC = 1.22, 20 BioProjects, 21 findings
+Across these studies, muscle samples may contain more totivirus-carrying fungi or other eukaryotic microbes than comparison samples, elevating the detected Totiviridae signal without implying infection of muscle cells.
+
+[cluster 41] Head-associated sample type
+sample variable, not causal | Z = 4.97, q = 3.53e-05, log2FC = 1.64, 15 BioProjects, 19 findings
+Head-associated samples differ in the abundance or composition of fungi and protists that host Totiviridae, which could explain their differing viral signals without implying that Totiviridae preferentially infect head tissue.
+
+[cluster 88] Seed-associated sample type
+sample variable, not causal | Z = 4.87, q = 5.43e-05, log2FC = 1.29, 16 BioProjects, 17 findings
+Seed-related samples may differ in totiviridae abundance because they carry different amounts or communities of fungi that host these viruses; the pattern need not reflect infection of the plants themselves.
+
+[cluster 997] Missing metadata status
+sample variable, not causal | Z = 4.86, q = 5.76e-05, log2FC = 1.71, 10 BioProjects, 10 findings
+Missing or incomplete sample annotations may mark differences in study design, sample type, host composition, or sequencing methods; these factors, rather than missingness itself, could explain the varying Totiviridae abundances.
+
+[cluster 1311] PBMC sample type
+sample variable, not causal | Z = 4.82, q = 6.98e-05, log2FC = 2.00, 9 BioProjects, 9 findings
+PBMC preparations may retain cell-associated fungal or protozoan material carrying totiviruses, increasing totiviridae reads; study and processing differences could also contribute.
+
+[cluster 52] Fish/sample metadata
+sample variable, not causal | Z = 4.75, q = 9.22e-05, log2FC = 1.88, 18 BioProjects, 18 findings
+Differences in Totiviridae signal may reflect varying abundance of associated fungi or protists that carry these viruses, alongside sample and study-method differences; the fish metadata labels may proxy for these factors rather than indicate direct infection of fish.
+
+[cluster 232] Cardiac tissue/site (ventricle, including DCM)
+sample variable, not causal | Z = 4.71, q = 1.11e-04, log2FC = 1.22, 12 BioProjects, 14 findings
+Cardiac samples may show more Totiviridae reads because they contain more Totiviridae-carrying fungi or other microbial hosts, or because of study and processing differences; this does not imply infection of heart cells.
+
+[cluster 955] Root tissue
+sample variable, causal | Z = 4.70, q = 1.15e-04, log2FC = 1.68, 10 BioProjects, 10 findings
+Root samples may contain more Totiviridae-carrying fungi or other microbial hosts, increasing the detected Totiviridae signal without necessarily indicating infection of plant cells.
+
+[cluster 2653] Sample metadata group
+sample variable, not causal | Z = 4.68, q = 1.26e-04, log2FC = 2.08, 5 BioProjects, 7 findings
+These labels may identify sample groups with differing abundance of Totiviridae-carrying fungi or other eukaryotic hosts, leading to differences in measured Totiviridae abundance.
+
+[cluster 450] Ovary/reproductive tissue
+sample variable, causal | Z = 4.63, q = 1.58e-04, log2FC = 1.39, 12 BioProjects, 12 findings
+Ovarian or reproductive-tissue conditions may alter the abundance of associated fungi or protists that host Totiviridae, thereby changing the measured viral signal.
+
+[cluster 4136] Host isolate/strain identity
+sample variable, causal | Z = 4.58, q = 1.87e-04, log2FC = 2.58, 5 BioProjects, 6 findings
+Different host strains may vary in susceptibility to or persistence of Totiviridae infection, causing higher viral abundance in particular isolates.
+
+[cluster 59] Muscle-associated sample type
+sample variable, not causal | Z = 4.50, q = 2.63e-04, log2FC = 2.50, 16 BioProjects, 18 findings
+Muscle-associated samples may contain more totivirus-carrying fungi or protists, accounting for elevated Totiviridae signal without implying infection of muscle cells.
+
+[cluster 1161] Ribosome-associated RNA enrichment
+other, not causal | Z = 4.50, q = 2.66e-04, log2FC = 1.61, 8 BioProjects, 10 findings
+Ribosome-profiling, RiboTag, and TRAP methods capture or enrich RNA associated with host ribosomes, so translated Totiviridae transcripts may be overrepresented while non-ribosome-associated viral RNA may be underrepresented; this measurement effect could explain the cluster without implying a change in viral load.
+
+[cluster 2810] Missing metadata attributes
+other, not causal | Z = 4.47, q = 2.98e-04, log2FC = 2.72, 7 BioProjects, 7 findings
+Missing metadata may mark differences in study design, sample composition, sequencing, or processing that affect detected Totiviridae abundance; the missingness itself is not the cause.
+
+[cluster 90] Tumor status and stage
+sample condition, not causal | Z = 4.47, q = 2.98e-04, log2FC = 0.97, 16 BioProjects, 17 findings
+Tumor-associated tissue conditions may alter fungal communities or favor fungi carrying Totiviridae, producing higher Totiviridae signals; the pattern may also reflect sample composition, sequencing, or other confounders.
+
+[cluster 1006] replicate_attrib
+sample variable, not causal | Z = 4.46, q = 3.06e-04, log2FC = 1.07, 10 BioProjects, 10 findings
+Replicate labels may mark study-design, sampling, or batch groups with different abundances of Totiviridae-host organisms, producing differences in measured Totiviridae abundance without the label itself causing them.
+
+[cluster 658] Oocyte-related sample type or stage
+sample variable, not causal | Z = 4.45, q = 3.12e-04, log2FC = 1.91, 11 BioProjects, 11 findings
+Oocyte-labeled samples may contain differing amounts of totivirus-bearing fungi or protists, or material from them carried over during collection, contributing to the detected Totiviridae signal without implying infection of the oocyte itself.
+
+[cluster 5729] Oral/pharyngeal sample source
+sample variable, not causal | Z = 4.45, q = 3.18e-04, log2FC = 2.29, 5 BioProjects, 5 findings
+Oral and pharyngeal samples may contain more totivirus-hosting fungi or protists, so sampling them may yield a higher totiviridae signal; this need not indicate infection of the human host.
+
+[cluster 1530] sampling depth
+sample condition, not causal | Z = 4.37, q = 4.27e-04, log2FC = 1.16, 9 BioProjects, 9 findings
+Depth may be associated with environmental conditions and fungal or protist host communities that influence detected Totiviridae abundance; the association may also reflect differences among studies or sampling methods.
+
+[cluster 5304] collection date
+sample variable, not causal | Z = 4.32, q = 5.47e-04, log2FC = 1.99, 5 BioProjects, 5 findings
+Date-specific differences likely reflect sampling cohorts with different host-community composition or processing/sequencing batches, rather than a causal effect of the collection date itself.
+
+[cluster 4372] SRA record update timestamp
+other, not causal | Z = 4.28, q = 6.23e-04, log2FC = 2.38, 6 BioProjects, 6 findings
+These timestamps likely identify batches of records from particular studies, whose host types, sample sources, sequencing methods, or processing pipelines differ and may explain the varying Totiviridae means; unusually high values may also reflect outliers or reporting differences.
+
+[cluster 2951] Collection date/time
+sample variable, not causal | Z = 4.25, q = 7.27e-04, log2FC = 1.57, 7 BioProjects, 7 findings
+Sampling dates may proxy for differences in host or environmental composition, sampling campaigns, or sequencing and processing batches across the studies; these factors could produce higher measured totiviridae abundance without a causal effect of the dates themselves.
+
+[cluster 5085] Collection date
+sample variable, not causal | Z = 4.19, q = 9.05e-04, log2FC = 1.75, 5 BioProjects, 5 findings
+Dates may mark distinct sampling cohorts, sites, host compositions, or sequencing batches that differ in Totiviridae abundance; the dates themselves are likely proxies rather than causes.
+
+[cluster 368] Cloacal/gut-associated sample source
+sample variable, not causal | Z = 4.18, q = 9.46e-04, log2FC = 1.63, 11 BioProjects, 13 findings
+Cloacal or fecal samples may contain more fungi or protists that host Totiviridae, leading to more detected viral sequences; this need not indicate infection of the birds and may also reflect study or processing differences.
+
+[cluster 931] Treg-associated sample identity
+sample variable, not causal | Z = 4.17, q = 9.60e-04, log2FC = 2.29, 8 BioProjects, 10 findings
+Treg-labeled samples may contain or co-purify with more totivirus-bearing fungi or protists, so their viral signal reflects microbial material or sample processing rather than infection of T cells.
+
+[cluster 2254] Plant identity and provenance
+sample variable, not causal | Z = 4.16, q = 1.01e-03, log2FC = 1.50, 8 BioProjects, 8 findings
+Samples differing in plant identity, genotype, cultivar, or collection location may harbor different fungal or protist communities, changing the abundance of organisms that carry Totiviridae and thus the measured viral signal; the associations may also reflect sampling or technical differences.
+
+[cluster 6252] Fungal host strain and mating-type background
+sample variable, causal | Z = 4.12, q = 1.15e-03, log2FC = 1.22, 2 BioProjects, 4 findings
+Host genetic background, including mating type, may affect totivirus persistence or replication, with the direction and magnitude depending on the host strain.
+
+[cluster 1456] S2/S2R+ cell-culture samples
+sample condition, causal | Z = 4.11, q = 1.20e-03, log2FC = 7.17, 6 BioProjects, 9 findings
+Persistent totivirus or a totivirus-bearing associated microbe in S2/S2R+ cultures could produce elevated viral RNA, with culture conditions potentially modulating its abundance.
+
+[cluster 4413] Isolate identity
+sample variable, not causal | Z = 4.09, q = 1.26e-03, log2FC = 1.05, 6 BioProjects, 6 findings
+Samples with different isolate labels may contain different host species or strains, including varying proportions of Totiviridae-susceptible fungi or protozoa, leading to differences in detected Totiviridae abundance.
+
+[cluster 11] RNA integrity (RIN)
+sample condition, not causal | Z = 4.04, q = 1.51e-03, log2FC = 1.73, 17 BioProjects, 21 findings
+Higher RNA integrity may improve recovery or detection of totiviridae RNA, raising measured abundance; the association may also reflect differences in sample type, host composition, or processing.
+
+[cluster 111] heart/cardiac sample type
+sample variable, not causal | Z = 3.98, q = 1.86e-03, log2FC = 1.30, 16 BioProjects, 16 findings
+Higher Totiviridae signal may reflect more totivirus-bearing fungi or protists in heart-associated samples, or differences in sample composition and processing, rather than infection of heart cells.
+
+[cluster 5584] collection_date_attrib
+sample variable, not causal | Z = 3.96, q = 2.01e-03, log2FC = 2.29, 5 BioProjects, 5 findings
+Dates may mark distinct sampling cohorts that differed in site, host composition, or processing batch, producing higher Totiviridae measurements without a direct effect of the dates themselves.
+
+[cluster 549] Tissue annotation status
+sample variable, not causal | Z = 3.95, q = 2.06e-03, log2FC = 1.33, 12 BioProjects, 12 findings
+Differences in tissue annotation may proxy for sample source, host composition, or study and sequencing methods; samples containing more Totiviridae-hosting fungi or protists may therefore show different viral abundance.
+
+[cluster 442] Replicate metadata status
+sample variable, not causal | Z = 3.93, q = 2.27e-03, log2FC = 1.50, 12 BioProjects, 12 findings
+Missing or differing replicate annotations may mark differences in study design, host or sample composition, and sequencing methods; fungal-rich samples may therefore have higher Totiviridae abundance, without replicate metadata itself causing the difference.
+
+[cluster 2867] age_attrib (participant age)
+sample variable, not causal | Z = 3.92, q = 2.34e-03, log2FC = 2.36, 7 BioProjects, 7 findings
+The age-specific differences may reflect cohort, sample-type, or sequencing-batch differences that also affect fungal host abundance, rather than a direct effect of age on totiviridae.
+
+[cluster 3524] Missing sample-metadata annotations
+other, not causal | Z = 3.92, q = 2.34e-03, log2FC = 1.57, 7 BioProjects, 7 findings
+Missing annotations may mark differences in study composition, sample source, or sequencing workflows that affect fungal material and Totiviridae detection, rather than a direct effect of the annotations themselves.
+
+[cluster 3783] Date and environmental metadata
+sample variable, not causal | Z = 3.84, q = 3.03e-03, log2FC = 0.81, 6 BioProjects, 6 findings
+A shared study, host composition, or sequencing/processing batch may underlie these associations; the dates and “not applicable” fields likely act as proxies for those differences rather than causing higher Totiviridae abundance.
+
+[cluster 8280] growth condition
+sample condition, causal | Z = 3.84, q = 3.05e-03, log2FC = 1.77, 2 BioProjects, 2 findings
+37 °C growth conditions may support host metabolic activity and thereby favor totivirus RNA replication or accumulation across the sampled systems.
+
+[cluster 635] Ileum sampling site
+sample variable, causal | Z = 3.81, q = 3.41e-03, log2FC = 0.85, 11 BioProjects, 11 findings
+The ileal environment may favor fungi or other eukaryotic hosts that carry Totiviridae, increasing the detected viral signal through greater host abundance or infection rather than direct infection of the animal.
+
+[cluster 195] genotype status (WT vs non-WT)
+genetic perturbation, causal | Z = 3.80, q = 3.52e-03, log2FC = 1.20, 15 BioProjects, 15 findings
+Wild-type genetic backgrounds may indirectly support greater abundance of Totiviridae-carrying fungi or other eukaryotic hosts, increasing measured Totiviridae abundance.
+
+[cluster 817] Leaf tissue
+sample variable, not causal | Z = 3.80, q = 3.54e-03, log2FC = 1.21, 11 BioProjects, 11 findings
+Samples from leaves may contain more or different Totiviridae-infected fungi, leading to higher detected Totiviridae abundance; the pattern could also reflect study or sampling differences.
+
+[cluster 3120] Host strain/isolate identity
+sample variable, not causal | Z = 3.78, q = 3.77e-03, log2FC = 1.28, 6 BioProjects, 7 findings
+Different host strains or isolates may vary in Totiviridae carriage or permissiveness to persistent infection, while the observed associations may also reflect host abundance or study and sequencing differences.
+
+[cluster 2827] Cell-culture sample context
+sample variable, not causal | Z = 3.77, q = 3.85e-03, log2FC = 2.11, 6 BioProjects, 7 findings
+Totiviridae-like reads in these samples may come from fungal or protist material associated with cell cultures, or from study-specific processing and sequencing, rather than infection of the human cells; the varied cell-culture metadata may therefore track sample composition or workflow.
+
+[cluster 249] Replicate designation
+sample variable, not causal | Z = 3.75, q = 4.07e-03, log2FC = 1.28, 14 BioProjects, 14 findings
+Replicate labels may be associated with samples containing more Totiviridae-host fungi or more infected fungal hosts, raising measured Totiviridae abundance; the labels may instead reflect study or processing differences.
+
+[cluster 3663] Gestational age/timing
+sample variable, not causal | Z = 3.75, q = 4.12e-03, log2FC = 0.87, 3 BioProjects, 7 findings
+Differences across gestational and post-gestational time points may be associated with changes in fungal or other microbial hosts of Totiviridae, producing differences in Totiviridae abundance; sample type, cohort, and sequencing factors could also contribute.
+
+[cluster 219] Rapamycin treatment
+chemical treatment, causal | Z = 3.73, q = 4.29e-03, log2FC = 0.11, 11 BioProjects, 14 findings
+Rapamycin may alter TOR signaling in fungal hosts, changing their abundance or physiology and thereby affecting Totiviridae abundance indirectly; the direction may depend on the host and experimental context.
+
+[cluster 312] Embryo-associated sample type or developmental stage
+sample variable, not causal | Z = 3.73, q = 4.36e-03, log2FC = 1.99, 12 BioProjects, 13 findings
+Embryo-labelled samples may contain more maternally carried or co-sampled fungi or protists that harbor Totiviridae, rather than Totiviridae infecting embryonic cells; differences in study or sample composition could also contribute.
+
+[cluster 4007] Sample source and Leishmania context
+sample variable, causal | Z = 3.73, q = 4.37e-03, log2FC = 1.53, 6 BioProjects, 6 findings
+Variation in the prevalence or load of totivirus-carrying microbial hosts, especially Leishmania carrying Leishmania RNA virus, across the sampled sources and strains could explain the differences in Totiviridae abundance.
+
+[cluster 6788] collection_date_attrib
+sample variable, not causal | Z = 3.69, q = 5.07e-03, log2FC = 1.10, 3 BioProjects, 3 findings
+Date-specific elevations may reflect sampling events that differed in host or sample composition, location, or processing batch, rather than a causal effect of the dates themselves.
+
+[cluster 4138] INSDC/ENA last-update timestamp
+other, not causal | Z = 3.69, q = 5.10e-03, log2FC = 0.69, 6 BioProjects, 6 findings
+Samples sharing update timestamps may belong to submission or processing batches with different host composition or sequencing workflows, making the timestamps markers of cohort differences rather than causes of Totiviridae abundance.
+
+[cluster 693] Intestinal/gut sample source
+sample variable, not causal | Z = 3.67, q = 5.34e-03, log2FC = 1.03, 11 BioProjects, 11 findings
+Intestinal or gut-associated samples may contain more Totiviridae-hosting fungi or protists, producing a higher measured viral signal; the pattern could also reflect cohort, sequencing, or contamination differences.
+
+[cluster 1103] Lymph-node tissue/site
+sample variable, causal | Z = 3.65, q = 5.59e-03, log2FC = 2.18, 10 BioProjects, 10 findings
+Lymph nodes may retain material from totivirus-carrying fungi draining from nearby tissues, contributing to higher Totiviridae sequence signals.
+
+[cluster 4176] Abomasum and host context
+sample variable, not causal | Z = 3.65, q = 5.73e-03, log2FC = 1.22, 6 BioProjects, 6 findings
+Totiviridae differences may reflect variation in the fungi or protists that host these viruses across sample sources or host species, rather than direct infection of the animals; the association could also be influenced by sampling or sequencing differences.
+
+[cluster 454] Adipose tissue sample type
+sample variable, not causal | Z = 3.63, q = 5.98e-03, log2FC = 0.59, 12 BioProjects, 12 findings
+Adipose-associated samples may contain more Totiviridae-hosting fungi or other eukaryotic microbes, increasing detected Totiviridae signal; this could also reflect study or processing differences.
+
+[cluster 3099] Age status
+sample variable, causal | Z = 3.62, q = 6.07e-03, log2FC = 1.02, 7 BioProjects, 7 findings
+Age-related changes in host physiology or immunity may shift fungal communities toward totiviridae-carrying fungi, increasing their measured abundance.
+
+[cluster 3009] Sample condition and source
+sample condition, not causal | Z = 3.62, q = 6.08e-03, log2FC = 1.40, 7 BioProjects, 7 findings
+Variation in totiviridae abundance may reflect differences in co-isolated fungi or protists that host these viruses, associated with sample source, treatment status, or processing, rather than infection of the sampled human cells.
+
+[cluster 1433] Female/reproductive-tract sample context
+sample variable, not causal | Z = 3.61, q = 6.20e-03, log2FC = 2.01, 8 BioProjects, 9 findings
+These samples may contain more fungi or other eukaryotic hosts carrying Totiviridae, resulting in higher detected abundance; the pattern may also reflect differences in sample type or study methods.
+
+[cluster 1495] Study day / timepoint
+sample condition, not causal | Z = 3.60, q = 6.49e-03, log2FC = 1.39, 9 BioProjects, 9 findings
+Time-dependent changes in fungal or protist host abundance or activity may contribute to variation in Totiviridae levels, though the direction and size of the association differ across studies and may reflect other timepoint-linked factors.
+
+[cluster 589] developmental stage
+sample variable, causal | Z = 3.57, q = 6.99e-03, log2FC = 1.13, 12 BioProjects, 12 findings
+Developmental changes may alter the abundance or activity of fungal and protist hosts carrying Totiviridae, thereby changing measured Totiviridae abundance.
+
+[cluster 3310] collection date
+sample variable, not causal | Z = 3.57, q = 6.99e-03, log2FC = 1.31, 7 BioProjects, 7 findings
+Recorded collection dates may mark different sampling events, sites, host communities, or sequencing batches; variation in Totiviridae-host abundance or processing across these groups could explain the differences, rather than the dates themselves causing them.
+
+[cluster 1775] Aedes aegypti host or strain metadata
+sample variable, not causal | Z = 3.53, q = 7.93e-03, log2FC = 5.04, 6 BioProjects, 8 findings
+Totiviridae abundance varies across Aedes aegypti-associated samples because those samples differ in co-sampled fungi or protists that host totiviruses, with study and sequencing differences also contributing.
+
+[cluster 3956] INSDC last-update timestamp
+other, not causal | Z = 3.52, q = 8.20e-03, log2FC = 1.20, 6 BioProjects, 6 findings
+Shared metadata update timestamps likely mark submission or study batches with differing host/sample composition or sequencing methods, which could explain the abundance differences; the timestamps themselves are not a biological cause.
+
+[cluster 4299] sex_attrib (male vs. other)
+sample variable, causal | Z = 3.52, q = 8.20e-03, log2FC = 1.84, 6 BioProjects, 6 findings
+Sex-associated biological or behavioral differences may shift fungal or protist host communities, changing the abundance of Totiviridae detected across samples.
+
+[cluster 751] Patient or sample group
+sample variable, not causal | Z = 3.52, q = 8.32e-03, log2FC = 1.63, 10 BioProjects, 11 findings
+Patient-derived groups may differ in the abundance or composition of fungi and other eukaryotic hosts carrying totiviruses, contributing to differences in measured totiviridae abundance.
+
+[cluster 1388] Brain region
+sample variable, not causal | Z = 3.51, q = 8.47e-03, log2FC = 1.47, 9 BioProjects, 9 findings
+Regional differences in fungal or protist host abundance, or in sample processing, may explain variation in Totiviridae signal across brain-region samples; the signal need not reflect infection of brain cells.
+
+[cluster 1499] Replicate 3
+sample variable, not causal | Z = 3.50, q = 8.61e-03, log2FC = 1.65, 9 BioProjects, 9 findings
+Replicate 3 samples may differ in fungal or other eukaryotic host abundance, contributing to the generally higher measured Totiviridae abundance; the pattern may also reflect study, sample-type, or processing-batch differences rather than replicate number itself.
+
+[cluster 5307] SRA/ENA last-update timestamp
+other, not causal | Z = 3.50, q = 8.63e-03, log2FC = 0.66, 5 BioProjects, 5 findings
+The shared update timestamps likely mark submission or metadata-processing batches whose samples differ in host or sample composition, sequencing methods, or processing; these differences may explain the higher measured Totiviridae abundance rather than the timestamps themselves.
+
+[cluster 7945] cattle breed
+sample variable, not causal | Z = 3.50, q = 8.77e-03, log2FC = 0.61, 2 BioProjects, 2 findings
+Breed-associated differences in diet or gut microbial communities may support greater abundance of totivirus-carrying fungi or protozoa, though study and management differences could also explain the pattern.
+
+[cluster 5021] age
+sample variable, not causal | Z = 3.49, q = 8.94e-03, log2FC = 0.96, 5 BioProjects, 5 findings
+Aging-related changes in the fungal or other eukaryotic microbial community may alter the abundance of Totiviridae hosts, while cohort and sampling differences could also contribute.
+
+[cluster 1087] Fecal sample/source
+sample variable, not causal | Z = 3.46, q = 9.85e-03, log2FC = 1.17, 10 BioProjects, 10 findings
+Fecal samples may show different Totiviridae abundance because they contain or carry different amounts of fungal or protist hosts of these viruses; environmental material and study or measurement differences may also contribute.
+
+[cluster 1156] Liver cancer or hepatic tumor status
+sample condition, causal | Z = 3.45, q = 1.01e-02, log2FC = 2.32, 10 BioProjects, 10 findings
+Tumor-associated changes in the liver’s immune and metabolic environment may favor fungi or other eukaryotic hosts carrying totiviridae, increasing the measured signal without implying direct infection of human tumor cells.
+
+[cluster 287] Batch
+sample variable, not causal | Z = 3.44, q = 1.02e-02, log2FC = 1.14, 13 BioProjects, 14 findings
+The batch labels may proxy differences in sample composition or processing that affect the measured Totiviridae abundance, rather than a direct biological effect of the labels.
+
+[cluster 2552] Stem-cell culture and differentiation condition
+sample condition, not causal | Z = 3.44, q = 1.02e-02, log2FC = 0.69, 7 BioProjects, 7 findings
+The differing Totiviridae signals may reflect variation in fungal or protist material carried into samples, culture or processing batches, or relative RNA composition across stem-cell conditions, rather than infection of the stem cells or a direct effect of any one treatment.
+
+[cluster 1054] Male-associated sample metadata
+sample variable, not causal | Z = 3.44, q = 1.03e-02, log2FC = 1.57, 10 BioProjects, 10 findings
+Male-labeled samples may differ in fungal or protist communities that host Totiviridae, or in sample type and processing; either could explain the higher measured abundance without implying that sex causes it.
+
+[cluster 8191] replicate count (2)
+sample variable, not causal | Z = 3.43, q = 1.04e-02, log2FC = 0.92, 2 BioProjects, 2 findings
+Samples labeled with two replicates may be associated with host types, study conditions, or pooling and processing methods that favor Totiviridae detection or abundance; the replicate label itself is not necessarily responsible.
+
+[cluster 1257] Sample type and condition
+sample variable, not causal | Z = 3.43, q = 1.06e-02, log2FC = 2.83, 8 BioProjects, 9 findings
+Elevated Totiviridae signal across these groups may reflect differing amounts of co-sampled totivirus-bearing fungi or protists, or differences in culture and processing that affect their presence, rather than infection of the named cells or a direct effect of the metadata attributes.
+
+[cluster 6233] Sample collection and filtration conditions
+sample condition, not causal | Z = 3.42, q = 1.08e-02, log2FC = 1.61, 2 BioProjects, 4 findings
+Differences in collection devices and filter sizes may change how much fungal or protist host-associated material is captured or analyzed, leading to differences in measured Totiviridae abundance; these methods may also be confounded with sampling context.
+
+[cluster 7479] Age (age_attrib)
+sample variable, causal | Z = 3.41, q = 1.12e-02, log2FC = 4.52, 2 BioProjects, 2 findings
+Age-related shifts in fungal or protozoan host populations may increase the abundance of Totiviridae across these studies; sample type, processing, or other confounders could also explain the associations.
+
+[cluster 716] Sex (female vs. other)
+sample variable, causal | Z = 3.40, q = 1.13e-02, log2FC = 1.30, 11 BioProjects, 11 findings
+Female-associated hormonal or mucosal environments may favor fungi that host totiviruses, increasing the measured totiviridae abundance in those samples.
+
+[cluster 2764] age_attrib
+sample variable, not causal | Z = 3.40, q = 1.13e-02, log2FC = 1.20, 7 BioProjects, 7 findings
+Different age-labeled groups may have different sample or fungal-host compositions, producing higher Totiviridae abundance indirectly; the association does not establish a direct effect of age.
+
+[cluster 4270] Lung injury and cell-sorting context
+sample condition, causal | Z = 3.39, q = 1.15e-02, log2FC = 1.79, 3 BioProjects, 6 findings
+Influenza exposure, bleomycin injury, and differences in lung cell populations may alter or capture fungal material in the lung, changing the abundance of RNA from totivirus-bearing fungi rather than indicating infection of mammalian cells.
+
+[cluster 3106] Wastewater and manure-rich waste environments
+sample condition, causal | Z = 3.38, q = 1.20e-02, log2FC = 1.43, 7 BioProjects, 7 findings
+Organic-rich wastewater, sewage, and manure environments may support or concentrate fungal and protist hosts of Totiviridae, increasing detected viral abundance; this proposed mechanism is not established by the associations alone.
+
+[cluster 1119] FFPE processing
+sample condition, causal | Z = 3.38, q = 1.21e-02, log2FC = 2.28, 5 BioProjects, 10 findings
+Fixation and paraffin embedding may differentially affect RNA recovery, making totiviridae reads appear relatively enriched; differences in fungal-host content and cohort composition may also contribute, without implying higher absolute viral abundance.
+
+[cluster 4570] Post-inoculation timepoint
+sample condition, causal | Z = 3.37, q = 1.26e-02, log2FC = 1.36, 6 BioProjects, 6 findings
+Culture age may alter the abundance or physiology of Totiviridae-carrying hosts, changing the amount of viral RNA measured over time.
+
+[cluster 2020] collection date
+sample variable, not causal | Z = 3.36, q = 1.29e-02, log2FC = 0.93, 7 BioProjects, 8 findings
+Across BioProjects, date-specific groups may represent distinct sampling cohorts with different host, location, or processing-batch composition, which could explain their differing Totiviridae abundance; the dates themselves are not established as causal.
+
+[cluster 83] Genotype (wild-type vs non-wild-type)
+genetic perturbation, causal | Z = 3.35, q = 1.31e-02, log2FC = 1.11, 17 BioProjects, 17 findings
+Wild-type genetic backgrounds may better support Totiviridae persistence by maintaining more compatible fungal or protist hosts, or by providing host-cell conditions more permissive to viral replication; genetic perturbations may reduce host abundance or viral maintenance.
+
+[cluster 2018] Participant age
+sample variable, causal | Z = 3.34, q = 1.34e-02, log2FC = 1.92, 8 BioProjects, 8 findings
+Age-related changes in immunity, health, or medication use may alter fungal or other eukaryotic host communities, indirectly changing Totiviridae abundance across samples.
+
+[cluster 7305] Evolutionary status
+sample condition, causal | Z = 3.34, q = 1.34e-02, log2FC = 1.47, 3 BioProjects, 3 findings
+Evolution may select host populations or traits that support persistent totivirus infection or greater viral replication, increasing Totiviridae abundance in evolved samples.
+
+[cluster 6492] Pig breed/strain
+sample variable, causal | Z = 3.34, q = 1.34e-02, log2FC = 0.55, 4 BioProjects, 4 findings
+Breed-associated differences in gut microbial communities may alter the abundance of fungi or other eukaryotic hosts carrying Totiviridae, changing the measured viral signal; this may be confounded by diet, farm, sample type, and other factors.
+
+[cluster 423] colorectal cancer status
+sample condition, causal | Z = 3.33, q = 1.38e-02, log2FC = 1.75, 10 BioProjects, 12 findings
+Colorectal cancer and its associated tissue environment may alter the abundance or composition of fungi that host Totiviridae, contributing to differences in measured Totiviridae abundance across tumor status, site, and stage; sample type and sequencing effects may also contribute.
+
+[cluster 1172] Fibroblast sample type
+sample variable, not causal | Z = 3.33, q = 1.39e-02, log2FC = 1.20, 8 BioProjects, 10 findings
+Fibroblast-labeled samples may contain more totivirus-bearing fungal or protist material, due to associated microbes, culture carryover, or processing differences, rather than totiviridae infecting fibroblasts.
+
+[cluster 596] Liver-associated sample type
+sample variable, causal | Z = 3.32, q = 1.42e-02, log2FC = 1.14, 12 BioProjects, 12 findings
+Liver-derived samples may contain or retain more Totiviridae-bearing fungi or other eukaryotic microbial material, including material captured by liver macrophages, producing higher Totiviridae signals without implying infection of mammalian liver cells.
+
+[cluster 8166] Collection date and location
+sample variable, causal | Z = 3.32, q = 1.45e-02, log2FC = 0.91, 2 BioProjects, 2 findings
+Site- and season-specific conditions may favor fungi or protozoa that host Totiviridae, increasing the viral signal in samples from those sampling events; differences in sample type or processing could also contribute.
+
+[cluster 7145] Geographic location
+sample variable, causal | Z = 3.30, q = 1.49e-02, log2FC = 2.30, 3 BioProjects, 3 findings
+Local environmental conditions may favor fungal or protist hosts associated with Totiviridae, increasing viral abundance in samples from these locations.
+
+[cluster 3935] Lake Erie sampling location
+sample variable, causal | Z = 3.30, q = 1.49e-02, log2FC = 1.16, 5 BioProjects, 6 findings
+Environmental conditions in Lake Erie, such as nutrient availability and seasonal blooms, may support more Totiviridae-hosting fungi or protists, increasing the Totiviridae signal in samples.
+
+[cluster 3016] Control status
+sample condition, causal | Z = 3.30, q = 1.49e-02, log2FC = 3.19, 7 BioProjects, 7 findings
+Control and non-control conditions may differ in the abundance of fungi or other Totiviridae-host organisms, causing corresponding differences in measured Totiviridae abundance.
+
+[cluster 5145] SST-neuron or burn-injury sample status
+sample condition, not causal | Z = 3.29, q = 1.52e-02, log2FC = 0.78, 5 BioProjects, 5 findings
+The higher Totiviridae signals may reflect differences in fungal-associated material or sample processing across these neuronal and burn-injury sample groups, rather than infection of neurons or a shared biological effect.
+
+[cluster 2982] Sample metadata group
+sample variable, not causal | Z = 3.29, q = 1.52e-02, log2FC = 0.42, 5 BioProjects, 7 findings
+Differences in fungal host abundance or community composition across the labeled sample groups may explain their differing Totiviridae levels; the metadata labels may also proxy for sample or sequencing differences.
+
+[cluster 4172] First-public timestamp
+other, not causal | Z = 3.29, q = 1.52e-02, log2FC = 0.91, 4 BioProjects, 6 findings
+A shared first-public timestamp may mark a submission or study batch with different host and sample composition, or sequencing and processing methods, producing different measured Totiviridae abundance; the timestamp itself is unlikely to cause the differences.
+
+[cluster 247] Host and sample-source labels
+sample variable, not causal | Z = 3.28, q = 1.56e-02, log2FC = 1.98, 11 BioProjects, 14 findings
+Totiviridae reads may come from co-occurring fungi or other eukaryotic microbes, or from batch-related carryover, associated with particular sample types; the findings do not imply infection of the named host cells.
+
+[cluster 1449] Sample tissue (whole body vs. other)
+sample variable, not causal | Z = 3.28, q = 1.56e-02, log2FC = 2.18, 9 BioProjects, 9 findings
+Whole-body samples may capture a broader mix of tissues and associated fungi or protists that host Totiviridae, while tissue-specific samples may include or exclude these reservoirs; differences may also reflect study and sampling confounders.
+
+[cluster 1984] sex_attrib
+sample variable, causal | Z = 3.27, q = 1.58e-02, log2FC = 2.38, 8 BioProjects, 8 findings
+Male-associated biological or behavioral factors may alter the abundance or composition of fungi that host totiviruses, producing higher totiviridae measurements in male-labeled samples; the pattern could also reflect confounding by sample or sequencing differences.
+
+[cluster 3124] Macrophage-associated sample context
+sample variable, causal | Z = 3.25, q = 1.66e-02, log2FC = 2.06, 5 BioProjects, 7 findings
+Macrophage-rich or phagocytic samples may contain more detectable Totiviridae RNA because they take up fungal cells or debris carrying these fungi-associated viruses; this does not imply infection of the macrophages.
+
+[cluster 1957] Sample and cohort metadata
+sample variable, not causal | Z = 3.25, q = 1.68e-02, log2FC = 2.58, 8 BioProjects, 8 findings
+Differences in measured totiviridae abundance may reflect variation in the abundance of fungal or protist hosts across sample types and cohorts, compounded by collection, sequencing, or processing differences, rather than direct effects of the individual metadata attributes.
+
+[cluster 715] Health/disease status
+sample condition, causal | Z = 3.24, q = 1.72e-02, log2FC = 1.33, 9 BioProjects, 11 findings
+Disease-associated changes or treatments alter communities of Totiviridae-carrying fungi or other microbial hosts, leading to lower Totiviridae signals than in healthy or control samples.
+
+[cluster 336] Tumor-associated sample status
+sample condition, not causal | Z = 3.24, q = 1.72e-02, log2FC = 1.46, 11 BioProjects, 13 findings
+Tumor-associated conditions may shift the abundance or composition of fungi and other microbial hosts carrying Totiviridae, producing differences in measured Totiviridae signal; the pattern may also reflect sample or technical confounders.
+
+[cluster 1403] Age/developmental stage
+sample variable, not causal | Z = 3.23, q = 1.77e-02, log2FC = 0.84, 9 BioProjects, 9 findings
+Developmental changes in diet, environment, and gut-community maturation may alter the abundance or composition of fungi that host Totiviridae, contributing to differences in measured Totiviridae levels across age and timepoint groups.
+
+[cluster 2922] Larval developmental stage (L3–L4)
+a sample variable, not causal | Z = 3.23, q = 1.77e-02, log2FC = 1.92, 7 BioProjects, 7 findings
+Larval samples may contain more totivirus-carrying fungi or protists, perhaps due to developmental changes in diet, gut contents, or associated microbes, increasing the detected totiviridae signal without implying infection of the animal host; study or batch effects could also contribute.
+
+[cluster 1772] Biological replicate 2
+sample variable, causal | Z = 3.22, q = 1.80e-02, log2FC = 0.66, 8 BioProjects, 8 findings
+Biological replicate 2 samples may contain more or more heavily infected fungal hosts carrying Totiviridae, causing higher measured viral abundance.
+
+[cluster 1966] Disease/tissue condition
+sample condition, causal | Z = 3.22, q = 1.80e-02, log2FC = 1.18, 6 BioProjects, 8 findings
+Disease- or tissue-associated changes in the local fungal or protist community may alter the abundance of Totiviridae-carrying hosts, changing the measured Totiviridae signal; study and sequencing differences may also contribute.
+
+[cluster 3747] age
+sample variable, not causal | Z = 3.22, q = 1.81e-02, log2FC = 1.17, 6 BioProjects, 6 findings
+Age-associated differences in fungal communities may alter the abundance of fungi that host Totiviridae, contributing to higher measured Totiviridae levels; sample and study differences may also explain the pattern.
+
+[cluster 1101] Embryonic developmental stage
+sample condition, not causal | Z = 3.21, q = 1.83e-02, log2FC = 1.84, 10 BioProjects, 10 findings
+The higher Totiviridae signal may reflect differences in the amount of totivirus-bearing fungi or other eukaryotic microbes, sample composition, or processing across embryonic-stage groups, rather than direct infection of the embryo.
+
+[cluster 1552] Sampling timepoint (around 6)
+sample variable, not causal | Z = 3.21, q = 1.84e-02, log2FC = 0.51, 9 BioProjects, 9 findings
+Temporal changes in the abundance or activity of fungi and other hosts carrying Totiviridae may alter viral abundance around the six-hour sampling point; the direction and size of the shift can vary across projects.
+
+[cluster 6520] Trypanosoma brucei sample identity and provenance
+sample variable, not causal | Z = 3.21, q = 1.86e-02, log2FC = 0.91, 4 BioProjects, 4 findings
+The higher totiviridae signals may reflect differences in strain, sample provenance, or co-isolated totivirus-bearing eukaryotic organisms, rather than a shared causal effect of the listed parasite attributes.
+
+[cluster 1878] Sampling depth and site
+sample variable, not causal | Z = 3.20, q = 1.87e-02, log2FC = 1.13, 8 BioProjects, 8 findings
+Environmental differences associated with sampling depth or location may change the abundance of Totiviridae-hosting fungi or protists, causing Totiviridae levels to vary with host availability.
+
+[cluster 5677] sampling time
+sample condition, causal | Z = 3.20, q = 1.90e-02, log2FC = 0.84, 4 BioProjects, 5 findings
+Temporal changes in conditions may alter the abundance or activity of Totiviridae-hosting fungi or protists, leading to differences in measured Totiviridae abundance across sampling times.
+
+[cluster 3480] Cortical brain-region annotation
+sample variable, causal | Z = 3.19, q = 1.94e-02, log2FC = 0.64, 7 BioProjects, 7 findings
+Cortical samples may contain more fungal or protozoan host material carrying Totiviridae, producing higher viral-read abundance; study and processing differences may also contribute.
+
+[cluster 4009] Host and sample metadata
+sample variable, not causal | Z = 3.19, q = 1.95e-02, log2FC = 1.93, 5 BioProjects, 6 findings
+Group differences in totiviridae abundance may reflect differences in the abundance or composition of fungal or other eukaryotic hosts that carry these viruses, potentially combined with sampling or sequencing-batch effects, rather than a direct effect of the listed metadata attributes.
+
+[cluster 5284] collection date
+sample variable, not causal | Z = 3.19, q = 1.95e-02, log2FC = 1.84, 5 BioProjects, 5 findings
+Samples collected in 2013–2014 may disproportionately represent studies, environments, or host communities with more Totiviridae-hosting fungi or protists, producing higher measured abundance; collection date may be a proxy for these sampling differences rather than a cause.
+
+[cluster 396] Leaf tissue
+sample variable, not causal | Z = 3.18, q = 1.97e-02, log2FC = 1.94, 13 BioProjects, 13 findings
+Leaf-associated samples may contain more totivirus-carrying fungi or other microbial hosts, producing higher measured totiviridae abundance; this may reflect host-community differences rather than direct infection of plant tissue.
+
+[cluster 6526] Cell source/preparation
+sample variable, causal | Z = 3.18, q = 1.99e-02, log2FC = 2.73, 4 BioProjects, 4 findings
+Different cell sources and preparation or culture workflows may carry varying amounts of fungal or protist material containing totiviruses, producing the elevated signal without indicating infection of the human cells.
+
+[cluster 468] Control status
+sample condition, causal | Z = 3.17, q = 2.01e-02, log2FC = 1.00, 12 BioProjects, 12 findings
+Control samples may retain more Totiviridae-hosting fungi than comparison samples, resulting in higher Totiviridae abundance; experimental conditions may alter or reduce those fungal hosts.
+
+[cluster 10] Skin-associated sample type
+sample variable, not causal | Z = 3.17, q = 2.03e-02, log2FC = 1.24, 20 BioProjects, 21 findings
+Skin-labeled samples may contain more totiviridae-carrying fungi or other microbial hosts, raising the detected viral signal; differences in sampling and sequencing could also contribute, so this association does not imply direct infection of human skin cells.
+
+[cluster 4730] baseline/control/timepoint status
+sample condition, causal | Z = 3.16, q = 2.07e-02, log2FC = 3.34, 6 BioProjects, 6 findings
+Control or early-stage conditions may preserve a greater abundance of Totiviridae-carrying fungal hosts, producing higher Totiviridae abundance than in other sample groups.
+
+[cluster 1356] Sample and cell-context metadata
+sample variable, not causal | Z = 3.16, q = 2.09e-02, log2FC = 1.08, 7 BioProjects, 9 findings
+Cell-focused or otherwise distinct sample contexts may differ in the abundance and composition of Totiviridae-hosting fungi or protists, changing the measured viral signal; this may also reflect sample preparation or normalization rather than a biological increase.
+
+[cluster 194] Sex (female-labeled)
+sample variable, causal | Z = 3.16, q = 2.10e-02, log2FC = 0.89, 15 BioProjects, 15 findings
+Female-associated physiology may indirectly shift fungal host communities, changing Totiviridae abundance; the pattern may also reflect sample or study differences.
+
+[cluster 411] Negative-control or low-biomass sample status
+sample condition, not causal | Z = 3.15, q = 2.14e-02, log2FC = 0.47, 13 BioProjects, 13 findings
+Control and other low-biomass libraries may show elevated measured Totiviridae abundance because background signal from contamination or sequencing carryover makes up a larger fraction of reads; this reflects library composition rather than a true increase in viral burden.
+
+[cluster 5385] Host genotype and experimental condition
+other, causal | Z = 3.14, q = 2.20e-02, log2FC = 0.88, 5 BioProjects, 5 findings
+These host genetic and experimental conditions may alter cellular metabolism, stress, or resource availability, indirectly changing totivirus persistence or replication; some observed differences may instead reflect study-specific or measurement effects.
+
+[cluster 2971] Sample origin (location or tissue)
+sample variable, not causal | Z = 3.13, q = 2.22e-02, log2FC = 1.27, 7 BioProjects, 7 findings
+Differences in sampled locations or tissues may correspond to differences in the abundance of fungal or protist hosts carrying totiviruses, producing different totiviridae signals; sampling and sequencing differences could also contribute.
+
+[cluster 4412] Age (around 69)
+sample variable, not causal | Z = 3.13, q = 2.23e-02, log2FC = 1.37, 6 BioProjects, 6 findings
+Age-associated differences in fungal or other eukaryotic microbial communities may change the abundance of Totiviridae hosts, indirectly affecting measured Totiviridae levels; the association may also reflect study or sample confounding.
+
+[cluster 1130] Endothelial-cell sample metadata
+sample variable, not causal | Z = 3.12, q = 2.30e-02, log2FC = 0.78, 9 BioProjects, 10 findings
+The associations likely reflect project-specific differences in fungal or protist material, sample processing, or sequencing batch that affect Totiviridae reads, rather than a direct effect of endothelial cells or infection of those cells.
+
+[cluster 6558] collection_date_attrib
+sample variable, not causal | Z = 3.12, q = 2.30e-02, log2FC = 1.56, 4 BioProjects, 4 findings
+Different collection dates may mark distinct sampling cohorts or sequencing batches with differing host, site, sample composition, or processing, producing higher measured Totiviridae abundance; the dates themselves are not necessarily causal.
+
+[cluster 3453] Sperm/semen sample characteristics
+sample variable, not causal | Z = 3.11, q = 2.36e-02, log2FC = 1.09, 4 BioProjects, 7 findings
+Sperm- and semen-associated samples may contain more material from fungi or other microbial hosts that carry totiviruses, leading to higher detected Totiviridae abundance; this would reflect associated microbes rather than infection of sperm cells.
+
+[cluster 1531] Sample type and sequencing strategy
+sample variable, not causal | Z = 3.11, q = 2.36e-02, log2FC = 1.92, 9 BioProjects, 9 findings
+These metadata labels may proxy for differences in sample source, host composition, or viral/RNA enrichment workflows, which can change the measured Totiviridae abundance without the labels themselves causing a biological increase.
+
+[cluster 6440] treatment condition
+sample condition, causal | Z = 3.11, q = 2.36e-02, log2FC = 0.27, 4 BioProjects, 4 findings
+Diverse experimental treatments may alter the abundance or physiology of Totiviridae-hosting fungi or protists, increasing the viruses’ measured abundance; changes in community composition or relative abundance could also contribute.
+
+[cluster 297] Bone marrow sample type
+sample variable, not causal | Z = 3.11, q = 2.36e-02, log2FC = 1.23, 13 BioProjects, 14 findings
+Bone-marrow-associated samples may contain more totivirus-bearing fungal material, or be processed differently, so the elevated signal reflects sample composition or technical effects rather than infection of marrow cells.
+
+[cluster 3146] Developmental stage
+sample condition, causal | Z = 3.10, q = 2.42e-02, log2FC = 0.53, 7 BioProjects, 7 findings
+Developmental changes may alter the abundance or activity of fungal or protist hosts carrying Totiviridae, shifting measured viral abundance across stages.
+
+[cluster 8587] sample collector attribution
+sample variable, not causal | Z = 3.09, q = 2.47e-02, log2FC = 2.45, 2 BioProjects, 2 findings
+Different collector-attributed groups may represent different studies, sample types, environments, or sequencing protocols, leading to differences in totiviridae abundance through variation in totivirus-host organisms or measurement rather than a causal effect of the collector.
+
+[cluster 2641] collection_date_attrib
+sample variable, not causal | Z = 3.08, q = 2.50e-02, log2FC = 1.54, 7 BioProjects, 7 findings
+Samples collected on particular dates may come from distinct sites, hosts, or sampling cohorts with different abundances of totivirus-hosting fungi or protists; dates may also coincide with sequencing or processing batches, so the association need not reflect a causal effect of date.
+
+[cluster 5164] Sample metadata group
+sample variable, not causal | Z = 3.08, q = 2.50e-02, log2FC = 1.99, 5 BioProjects, 5 findings
+Differences in sample type, host-associated fungal or protist material, and sequencing or library workflows may explain the variation in Totiviridae abundance, rather than a direct effect of the labels themselves.
+
+[cluster 1075] Wild-type genetic status
+genetic perturbation, causal | Z = 3.07, q = 2.54e-02, log2FC = 0.79, 8 BioProjects, 10 findings
+Wild-type host backgrounds may support greater Totiviridae abundance by maintaining more susceptible fungal or protist hosts, or by providing cellular conditions that favor viral persistence; genetic alterations may reduce either.
+
+[cluster 3305] Isolation or isolate-related sample status
+sample variable, not causal | Z = 3.07, q = 2.56e-02, log2FC = 0.63, 7 BioProjects, 7 findings
+Isolated or cultured samples may be enriched for Totiviridae-hosting fungi or protists, increasing their measured viral abundance; the metadata labels may also proxy for host composition or sample processing rather than a direct effect.
+
+[cluster 685] RNA-processing genotype perturbations
+genetic perturbation, not causal | Z = 3.07, q = 2.58e-02, log2FC = 0.65, 9 BioProjects, 11 findings
+Genetic changes affecting Rrp6 and related RNA-processing pathways may indirectly alter host-cell conditions that influence totiviridae persistence or abundance, though effects may depend on strain and experimental context.
+
+[cluster 6913] Collection date
+sample variable, not causal | Z = 3.07, q = 2.58e-02, log2FC = 2.36, 3 BioProjects, 3 findings
+Sampling dates may mark distinct sample cohorts or processing batches with different abundances of totivirus-carrying fungi or protists, explaining the higher measured Totiviridae levels.
+
+[cluster 3861] Southeastern US location
+sample variable, not causal | Z = 3.06, q = 2.63e-02, log2FC = 1.81, 6 BioProjects, 6 findings
+Fungal or protist hosts that carry Totiviridae may be more represented in samples labeled as coming from Tennessee, North Carolina, or South Carolina; differences in sample or study composition could also contribute.
+
+[cluster 7950] Developmental stage/cell type
+sample condition, not causal | Z = 3.06, q = 2.64e-02, log2FC = 1.73, 2 BioProjects, 2 findings
+Early developmental or lineage-specific samples may retain or co-isolate more totivirus-bearing fungi or protists, or have a higher relative viral signal because of differences in host RNA composition.
+
+[cluster 4356] Missing metadata fields
+other, not causal | Z = 3.05, q = 2.70e-02, log2FC = 1.41, 6 BioProjects, 6 findings
+Missingness across metadata fields may proxy differences in sample and host composition, study practices, sequencing workflows, or normalization across BioProjects; these factors could explain the abundance differences, whose direction varies by finding.
+
+[cluster 2938] Vitis-associated sample characteristics
+sample variable, not causal | Z = 3.05, q = 2.72e-02, log2FC = 2.22, 6 BioProjects, 7 findings
+Grapevine species, genotype, or disease-associated conditions may coincide with differences in fungal communities, including the abundance of totivirus-carrying fungi; thus, the higher totiviridae signal may come from associated microbes rather than direct infection of grapevine cells.
+
+[cluster 472] Larval sample context
+sample variable, causal | Z = 3.04, q = 2.73e-02, log2FC = 1.18, 10 BioProjects, 12 findings
+Larval samples may contain more totivirus-bearing fungi or protists in their gut, on their surfaces, or in associated material; this could increase the measured Totiviridae signal without implying infection of the larvae themselves.
+
+[cluster 706] River-associated freshwater samples
+sample condition, causal | Z = 3.04, q = 2.73e-02, log2FC = 1.46, 11 BioProjects, 11 findings
+River-associated water and sediments may support or transport more fungi and protists infected by totiviruses, producing higher measured totiviridae abundance across these samples.
+
+[cluster 8549] Cohort and batch metadata
+sample variable, not causal | Z = 3.04, q = 2.77e-02, log2FC = 0.86, 2 BioProjects, 2 findings
+The differing metadata may mark distinct cohorts or processing/sequencing batches with different fungal or other totivirus-host abundance, producing different totiviridae signals without indicating a change in infection of the sampled animals.
+
+[cluster 5079] Collection date
+sample variable, not causal | Z = 3.04, q = 2.77e-02, log2FC = 1.12, 5 BioProjects, 5 findings
+Samples from the flagged dates may represent distinct collection cohorts with different abundances of Totiviridae hosts, such as fungi, or shared sampling and sequencing conditions; the dates may therefore mark cohort or batch differences rather than cause the abundance shifts.
+
+[cluster 4457] Control status
+sample condition, not causal | Z = 3.03, q = 2.78e-02, log2FC = 1.09, 6 BioProjects, 6 findings
+Control-labeled samples may contain more of the fungal or other eukaryotic hosts that carry Totiviridae, leading to higher viral abundance; this may reflect host-community differences rather than a direct effect of the control condition.
+
+[cluster 2114] Sorted-cell and cell-collection metadata
+sample variable, not causal | Z = 3.03, q = 2.79e-02, log2FC = 1.57, 6 BioProjects, 8 findings
+These labels may identify samples enriched for eukaryotic cells or associated microbes that host Totiviridae, raising the measured viral signal; the association may also reflect sample composition or processing differences rather than a direct effect of sorting.
+
+[cluster 5776] Host/culture identity
+sample variable, causal | Z = 3.03, q = 2.79e-02, log2FC = 1.54, 3 BioProjects, 5 findings
+Host or culture background—including isolate, strain, or passage—may affect totiviridae abundance by changing host permissiveness or the prevalence of virus-carrying microbes.
+
+[cluster 2449] Sample and study metadata
+sample variable, not causal | Z = 3.03, q = 2.79e-02, log2FC = 0.31, 7 BioProjects, 8 findings
+The differing metadata groups may proxy for variation in fungal material or sample processing and sequencing methods, which could alter the amount of fungal-associated Totiviridae detected rather than indicate infection of the sampled tissues.
+
+[cluster 5211] temp_attrib
+sample condition, causal | Z = 3.03, q = 2.79e-02, log2FC = 2.09, 2 BioProjects, 5 findings
+Temperature conditions may favor hosts that carry totiviruses, indirectly increasing detected totiviridae abundance across samples.
+
+[cluster 2244] 0-hour timepoint
+sample condition, not causal | Z = 3.03, q = 2.83e-02, log2FC = 0.91, 8 BioProjects, 8 findings
+0-hour samples may contain a different abundance or composition of Totiviridae-carrying fungi, yielding higher measured Totiviridae; differences in sample type or processing could also contribute, so the pattern need not reflect a time-driven change.
+
+[cluster 2117] Sex and menstrual-cycle status
+sample variable, causal | Z = 3.02, q = 2.86e-02, log2FC = 1.05, 8 BioProjects, 8 findings
+Sex-associated and menstrual-cycle-related hormonal or immune differences may alter fungal communities, changing the abundance of fungi that host Totiviridae and thus the measured Totiviridae signal.
+
+[cluster 3028] ENA/INSDC last-update timestamp
+other, not causal | Z = 3.01, q = 2.89e-02, log2FC = 0.68, 7 BioProjects, 7 findings
+A shared metadata-update batch may group samples from studies with different host or sample-type compositions and sequencing methods, producing differences in measured Totiviridae abundance; the timestamp itself is unlikely to explain the differences.
+
+[cluster 973] Host genotype/evolutionary status
+genetic perturbation, causal | Z = 3.01, q = 2.97e-02, log2FC = 1.32, 10 BioProjects, 10 findings
+Wild-type or ancestral host backgrounds may retain cellular functions that support Totiviridae persistence, while mutations or evolved changes may reduce host permissiveness and viral abundance.
+
+[cluster 6728] Sampling timepoint
+sample condition, not causal | Z = 3.00, q = 3.01e-02, log2FC = 1.14, 3 BioProjects, 3 findings
+Time-associated shifts in the abundance or composition of totivirus-carrying fungal hosts, or in viral persistence within those hosts, could explain the higher totiviridae measurements at the specified timepoints across studies.
+
+[cluster 515] sex_attrib
+sample variable, causal | Z = 3.00, q = 3.01e-02, log2FC = 0.72, 12 BioProjects, 12 findings
+Sex-associated hormonal or immune differences may indirectly alter fungal host communities, changing the abundance of their Totiviridae viruses across samples.
+
+[cluster 4394] Collection date / sampling cohort
+sample variable, not causal | Z = 3.00, q = 3.01e-02, log2FC = 2.18, 6 BioProjects, 6 findings
+Date-specific sampling cohorts may differ in fungal host abundance or totivirus infection prevalence, or share a sequencing batch that affects measured abundance; thus the metadata may mark ecological or technical differences rather than a causal effect of the dates themselves.
+
+[cluster 2133] SRA record timestamps (first-public and last-update dates)
+other, not causal | Z = 3.00, q = 3.02e-02, log2FC = 1.31, 7 BioProjects, 8 findings
+Timestamps likely mark batches of records from particular studies or sequencing workflows, acting as proxies for differences in host or sample type and detection methods rather than directly affecting Totiviridae abundance.
+
+[cluster 2760] Mouse tissue and cell-source metadata
+sample variable, not causal | Z = 2.98, q = 3.15e-02, log2FC = 2.97, 7 BioProjects, 7 findings
+The varying Totiviridae signals across mouse tissues, sorted cell populations, and RNA controls may reflect differences in co-isolated fungal or protist RNA, sample handling, sequencing batches, or read classification, rather than Totiviridae infecting mouse cells.
+
+[cluster 6181] Seawater sample context
+sample variable, not causal | Z = 2.98, q = 3.15e-02, log2FC = 1.41, 4 BioProjects, 4 findings
+Seawater samples may contain more totivirid-hosting fungi or protists, or capture more host-associated viral material through their sampling and sequencing methods, leading to higher measured totiviridae abundance; this association does not establish that seawater itself causes the increase.
+
+[cluster 3403] Study-specific sample metadata
+other, not causal | Z = 2.98, q = 3.16e-02, log2FC = 0.93, 7 BioProjects, 7 findings
+Differences in fungal or protist host communities and in sample or study composition, correlated with the recorded metadata, could explain the varying Totiviridae abundance without a shared causal effect of the listed attributes.
+
+[cluster 4919] Missing metadata attributes
+other, not causal | Z = 2.98, q = 3.17e-02, log2FC = 1.01, 5 BioProjects, 5 findings
+Missing metadata fields may mark particular studies, sample types, or sequencing workflows that differ in fungal content or Totiviridae detection; these factors, rather than metadata missingness itself, could explain the abundance differences.
+
+[cluster 7902] Metadata category coded 3
+sample variable, not causal | Z = 2.97, q = 3.21e-02, log2FC = 0.83, 2 BioProjects, 2 findings
+Samples in the coded-3 categories may contain more totivirus-hosting fungal biomass or more frequently infected fungal strains, raising totiviridae abundance; the code meanings are unknown, so this is a possible association rather than an established mechanism.
+
+[cluster 1567] Saliva/oral sample source
+sample variable, not causal | Z = 2.97, q = 3.21e-02, log2FC = 1.01, 8 BioProjects, 9 findings
+Saliva samples may capture more totivirus-carrying fungi or other eukaryotic hosts, producing higher detected Totiviridae abundance; the pattern may reflect host-community composition or sampling and sequencing differences rather than a direct effect of saliva.
+
+[cluster 2813] Sample collection/sequencing date
+sample variable, not causal | Z = 2.97, q = 3.25e-02, log2FC = 0.88, 7 BioProjects, 7 findings
+Dates may mark distinct sampling cohorts or sequencing batches that differ in site, host composition, or processing; greater abundance of totivirus-hosting organisms or technical effects could explain the higher measured Totiviridae levels, rather than the dates themselves causing them.
+
+[cluster 6069] Genetic or infection perturbation
+genetic perturbation, causal | Z = 2.96, q = 3.34e-02, log2FC = 0.85, 4 BioProjects, 4 findings
+These genetic or infection-related perturbations may alter host or microbial conditions in ways that favor totivirus persistence or increase its measured abundance.
+
+[cluster 3609] Host strain or sample identity
+sample variable, not causal | Z = 2.95, q = 3.37e-02, log2FC = 1.99, 6 BioProjects, 7 findings
+Differences in host strain, culture lineage, or host-community composition may be associated with Totiviridae abundance, while sequencing and processing differences could also contribute.
+
+[cluster 1779] Age or age at diagnosis
+sample variable, causal | Z = 2.95, q = 3.41e-02, log2FC = 0.69, 7 BioProjects, 8 findings
+Age-related changes in immunity, health, or medication use may alter fungal communities and the abundance of fungi that host Totiviridae, changing the measured Totiviridae signal.
+
+[cluster 4047] Sampling year or location
+sample variable, not causal | Z = 2.94, q = 3.49e-02, log2FC = 1.36, 6 BioProjects, 6 findings
+Sampling year and location may proxy differences in host or environmental composition, study design, or sequencing methods; these could affect detected Totiviridae abundance without the metadata condition itself causing the difference.
+
+[cluster 6089] Early embryonic stage
+sample condition, causal | Z = 2.94, q = 3.49e-02, log2FC = 1.01, 4 BioProjects, 4 findings
+Maternal or egg-associated microbial material may carry Totiviridae-derived RNA into early-embryo samples, producing a signal that varies with developmental stage without implying infection of the embryos themselves.
+
+[cluster 2682] sex_attrib (female vs. other)
+sample variable, causal | Z = 2.93, q = 3.56e-02, log2FC = 0.73, 7 BioProjects, 7 findings
+Female-associated hormonal or immune conditions may alter the abundance of fungal hosts carrying Totiviridae, indirectly increasing Totiviridae signal in female-labeled samples.
+
+[cluster 6794] China:Hubei location
+sample variable, not causal | Z = 2.93, q = 3.56e-02, log2FC = 3.65, 3 BioProjects, 3 findings
+Hubei samples may have had different host, sample-type, or environmental compositions, including more totivirus-hosting fungi or protists, leading to higher measured Totiviridae abundance; the association may also reflect study or processing differences.
+
+[cluster 7988] Missing collection date
+sample variable, not causal | Z = 2.93, q = 3.56e-02, log2FC = 3.53, 2 BioProjects, 2 findings
+Missing collection dates may proxy for differences in study composition, host or sample type, and sequencing methods that affect Totiviridae detection and abundance.
+
+[cluster 4645] Brain region/tissue source
+sample variable, not causal | Z = 2.93, q = 3.58e-02, log2FC = 1.28, 5 BioProjects, 6 findings
+Some brain-region and tissue-source groups may contain more Totiviridae-carrying fungi or protists, or more microbial material overall, leading to higher viral read abundance; study, sampling, or processing differences could also contribute.
+
+[cluster 1440] Host and sample metadata groups
+sample variable, not causal | Z = 2.92, q = 3.68e-02, log2FC = 0.79, 8 BioProjects, 9 findings
+Across projects, metadata-defined groups may differ in fungal or protist host abundance and infection prevalence, with sample-processing or sequencing differences also contributing to variation in measured Totiviridae abundance.
+
+[cluster 1076] Missing or unspecified metadata annotations
+sample variable, not causal | Z = 2.92, q = 3.68e-02, log2FC = 2.27, 10 BioProjects, 10 findings
+Missing annotation values may mark differences in study design, sample composition, host type, or sequencing methods; these factors could explain the varying Totiviridae abundances without the missing metadata itself having a biological effect.
+
+[cluster 1139] Wild-type versus non-wild-type status
+genetic perturbation, causal | Z = 2.91, q = 3.71e-02, log2FC = 0.91, 10 BioProjects, 10 findings
+Wild-type host backgrounds may better support persistent Totiviridae, while genetic alterations or strain construction and passaging may disrupt viral maintenance or eliminate existing infections.
+
+[cluster 188] Egg status/developmental stage
+sample variable, causal | Z = 2.91, q = 3.74e-02, log2FC = 1.01, 12 BioProjects, 15 findings
+Egg-associated samples may contain different abundances of fungi or protists that host Totiviridae, potentially due to maternal transfer or the egg environment; this could change Totiviridae signal without indicating infection of the animal itself.
+
+[cluster 1436] Collection date (June)
+sample variable, not causal | Z = 2.91, q = 3.74e-02, log2FC = 0.96, 9 BioProjects, 9 findings
+June-coded samples may differ in Totiviridae abundance because seasonal or cohort-related shifts in the abundance of fungal or protist hosts alter the amount of virus detected; differences in site, sample type, or processing could also contribute.
+
+[cluster 5700] Galactose-related growth conditions
+sample condition, causal | Z = 2.91, q = 3.74e-02, log2FC = 0.92, 4 BioProjects, 5 findings
+Galactose exposure or galactose-pathway activity may alter yeast metabolism and cellular stress in ways that favor totiviridae persistence or accumulation.
+
+[cluster 8072] Matching ENA/INSDC update timestamps
+other, not causal | Z = 2.90, q = 3.79e-02, log2FC = 0.65, 2 BioProjects, 2 findings
+The matching timestamps likely mark metadata submission or processing batches whose samples differ in study, host, environment, or sequencing methods, making the timestamps proxies for sample composition or detection differences rather than causes of totiviridae abundance.
+
+[cluster 239] Floral tissue or developmental stage
+sample variable, not causal | Z = 2.90, q = 3.80e-02, log2FC = 1.11, 12 BioProjects, 14 findings
+Flower and bud tissues may harbor more abundant or different fungal hosts carrying Totiviridae, increasing detected viral abundance; this may reflect fungal community composition rather than direct plant infection.
+
+[cluster 1789] Cattle breed or breed identity
+sample variable, causal | Z = 2.90, q = 3.80e-02, log2FC = 0.54, 6 BioProjects, 8 findings
+Breed-associated differences in physiology, diet, or management may alter fungi and other microbial hosts of Totiviridae, changing the measured viral abundance indirectly rather than through infection of cattle.
+
+[cluster 4694] RNAi knockdown of chromatin regulators
+genetic perturbation, causal | Z = 2.89, q = 3.86e-02, log2FC = 1.39, 2 BioProjects, 6 findings
+RNAi knockdown of chromatin regulators may alter host gene expression or microbial composition, indirectly increasing totiviridae-associated RNA.
+
+[cluster 2453] Hair follicle sample type or stage
+sample variable, not causal | Z = 2.89, q = 3.87e-02, log2FC = 0.77, 8 BioProjects, 8 findings
+Follicle-associated samples may contain more—or a different composition of—fungi and other eukaryotic microbes that host totiviruses, causing higher detected totiviridae signal; the pattern may also reflect sequencing or batch differences.
+
+[cluster 3624] Salmonella-associated sample context
+sample variable, not causal | Z = 2.89, q = 3.88e-02, log2FC = 1.00, 4 BioProjects, 7 findings
+These metadata labels may mark sample sources or workflows that differ in co-sampled fungi or other eukaryotes, or in sequencing and processing methods; their totiviridae signal may therefore come from those organisms or measurement differences rather than from infection of Salmonella.
+
+[cluster 1976] stationary growth phase
+sample condition, causal | Z = 2.88, q = 3.98e-02, log2FC = 0.88, 8 BioProjects, 8 findings
+Stationary-phase conditions may alter host growth and physiology, changing the persistence or replication of intracellular totiviridae and thus their measured abundance; the direction and size of the effect may vary across samples.
+
+[cluster 8009] collection_date_attrib
+sample variable, not causal | Z = 2.88, q = 3.99e-02, log2FC = 1.68, 2 BioProjects, 2 findings
+Date-specific samples in both projects may represent particular sampling campaigns, locations, or processing batches with greater abundance of totivirus-carrying fungi or protozoa, rather than a causal effect of the dates themselves.
+
+[cluster 306] Crohn’s disease status
+sample condition, causal | Z = 2.87, q = 4.02e-02, log2FC = 0.93, 10 BioProjects, 14 findings
+Crohn’s-associated inflammation and changes in the gut environment may alter fungal hosts that carry Totiviridae, shifting their measured abundance; the direction may vary by gut site, cohort, treatment, and measurement methods.
+
+[cluster 8015] Collection date
+sample variable, not causal | Z = 2.87, q = 4.07e-02, log2FC = 3.02, 2 BioProjects, 2 findings
+Samples collected on the highlighted dates may reflect distinct sampling campaigns, host compositions, or processing batches that coincided with higher measured Totiviridae abundance; the dates themselves are unlikely to be causal.
+
+[cluster 390] Biological replicate 3
+sample variable, not causal | Z = 2.85, q = 4.20e-02, log2FC = 0.93, 13 BioProjects, 13 findings
+Samples labeled biological replicate 3 may have had greater abundance of totivirus-hosting fungi, or higher infection levels in those fungi, leading to higher measured totiviridae abundance.
+
+[cluster 8399] Insect taxonomic identity
+sample variable, not causal | Z = 2.85, q = 4.22e-02, log2FC = 3.62, 2 BioProjects, 2 findings
+Differences in totiviridae abundance may reflect variation in totivirus-bearing fungi or protists associated with the insects, their prey, or environments, rather than viruses infecting the insects themselves; collection and processing differences may also contribute.
+
+[cluster 4181] Age
+sample variable, causal | Z = 2.85, q = 4.23e-02, log2FC = 0.92, 6 BioProjects, 6 findings
+Age-related changes in immunity, health, or exposures may alter fungal communities or totivirus levels within fungi, producing higher totiviridae abundance in some older-age groups.
+
+[cluster 1926] age_attrib
+sample variable, not causal | Z = 2.84, q = 4.25e-02, log2FC = 0.97, 8 BioProjects, 8 findings
+Age-associated differences in fungal communities or in the abundance of totiviridae-carrying fungi may explain the higher totiviridae signals; study, sample-type, and sequencing differences could also contribute.
+
+[cluster 5356] Host genotype or genetic perturbation
+genetic perturbation, causal | Z = 2.84, q = 4.25e-02, log2FC = 1.20, 3 BioProjects, 5 findings
+Host genetic backgrounds or perturbations may alter the abundance or permissiveness of Totiviridae-carrying fungi or protists, or change host defenses, thereby affecting measured Totiviridae abundance.
+
+[cluster 5613] Plasmid/vector status
+genetic perturbation, not causal | Z = 2.84, q = 4.26e-02, log2FC = 2.20, 5 BioProjects, 5 findings
+Plasmid- or transformation-labeled samples may share host cultures, infection histories, or processing batches with higher background Totiviridae; the association may reflect these factors rather than a direct plasmid effect.
+
+[cluster 3275] Collection date
+sample variable, not causal | Z = 2.84, q = 4.26e-02, log2FC = 1.55, 7 BioProjects, 7 findings
+Samples collected on particular dates may belong to campaigns, sites, or processing batches with different abundances of totivirus-hosting fungi or other hosts, producing higher measured totiviridae levels; the dates themselves may be proxies rather than causes.
+
+[cluster 7557] (no LLM name)
+unclassified, unknown | Z = 2.84, q = 4.26e-02, log2FC = 0.89, 2 BioProjects, 2 findings
+(no hypothesis)
+
+[cluster 6997] Sample subgroup (P3 age 32; PX443 Control selected)
+sample variable, not causal | Z = 2.84, q = 4.26e-02, log2FC = 1.48, 3 BioProjects, 3 findings
+The elevated Totiviridae signal may reflect differences in sample composition, particularly the abundance of fungal or other eukaryotic hosts carrying totiviruses, rather than a direct effect of the metadata labels.
+
+[cluster 4266] Collection/visit date
+sample variable, not causal | Z = 2.84, q = 4.27e-02, log2FC = 2.01, 6 BioProjects, 6 findings
+Date-specific groups may represent distinct sampling cohorts with different fungal-host abundance or sequencing/processing batches, explaining the variation in Totiviridae levels; the dates themselves are likely proxies rather than causes.
+
+[cluster 16] Brain tissue or region
+sample variable, causal | Z = 2.84, q = 4.28e-02, log2FC = 2.33, 20 BioProjects, 21 findings
+Brain-labeled samples may contain more totivirus-carrying fungi or protists, increasing the measured Totiviridae signal; study and processing differences may also contribute.
+
+[cluster 2809] Genotype / wild-type status
+genetic perturbation, causal | Z = 2.84, q = 4.28e-02, log2FC = 0.58, 7 BioProjects, 7 findings
+Genotype-related differences may indirectly alter the abundance or permissiveness of totivirus-carrying fungal hosts, affecting measured Totiviridae abundance; the observed associations may also reflect confounding.
+
+[cluster 6163] geographic location and sample context
+sample variable, causal | Z = 2.83, q = 4.31e-02, log2FC = 0.80, 4 BioProjects, 4 findings
+Regional environmental and sampling differences may shape fungal host communities and the prevalence of Totiviridae-infected hosts, affecting measured viral abundance; study and sequencing differences could also contribute.
+
+[cluster 66] WT genotype/status
+genetic perturbation, causal | Z = 2.83, q = 4.31e-02, log2FC = 0.54, 18 BioProjects, 18 findings
+Wild-type genetic backgrounds may indirectly support greater abundance or persistence of Totiviridae-carrying fungi or protists, leading to higher measured Totiviridae abundance.
+
+[cluster 1204] Participant age
+sample variable, not causal | Z = 2.83, q = 4.34e-02, log2FC = 1.10, 9 BioProjects, 9 findings
+Age-associated differences in fungal host communities, or cohort and sample-processing factors correlated with recorded age, may explain the higher Totiviridae signal; the pattern does not establish a direct age effect.
+
+[cluster 7914] collection date
+sample variable, not causal | Z = 2.83, q = 4.37e-02, log2FC = 1.57, 2 BioProjects, 2 findings
+These date-associated differences may reflect distinct sampling events or sequencing batches in which totivirus-carrying fungal hosts were more abundant, rather than a causal effect of the dates themselves.
+
+[cluster 797] Ovary tissue
+sample variable, not causal | Z = 2.83, q = 4.38e-02, log2FC = 0.92, 11 BioProjects, 11 findings
+"Ovarian samples may contain more Totiviridae-hosting fungi or protists, so their higher viral signal may reflect associated microbes rather than infection of animal cells; study and sequencing differences could also contribute."
+
+[cluster 183] Tumor-associated sample status
+sample condition, causal | Z = 2.82, q = 4.41e-02, log2FC = 1.68, 14 BioProjects, 15 findings
+Tumor-associated tissue conditions may favor fungi or other eukaryotic hosts carrying Totiviridae, increasing their measured abundance; the signal may therefore reflect host microbes rather than direct infection of tumor cells.
+
+[cluster 4362] Sample provenance and culture metadata
+sample variable, causal | Z = 2.82, q = 4.41e-02, log2FC = 0.54, 6 BioProjects, 6 findings
+These labels may proxy for sample sources or processing batches with differing amounts of totivirus-carrying fungal or yeast material, causing higher totiviridae reads without indicating infection of the sampled host.
+
+[cluster 5957] Tai18E2 strain background
+sample variable, causal | Z = 2.82, q = 4.45e-02, log2FC = 1.74, 3 BioProjects, 4 findings
+The Tai18E2 host background may generally be more permissive to totivirus infection or persistence, while interactions with other strain attributes may modify the effect.
+
+[cluster 3801] Atrial tissue
+sample condition, not causal | Z = 2.82, q = 4.46e-02, log2FC = 0.53, 4 BioProjects, 6 findings
+Variation in Totiviridae signal across atrial samples may reflect differences in the abundance of fungi or other eukaryotic hosts carrying these viruses, rather than direct infection of heart cells.
+
+[cluster 4540] Guangxi geographic location
+sample variable, causal | Z = 2.82, q = 4.50e-02, log2FC = 1.49, 6 BioProjects, 6 findings
+Guangxi-associated environmental conditions may favor fungal or protist hosts of totiviruses, increasing totiviridae abundance in the sampled material; this proposed mechanism remains unproven and could be confounded by sample or study differences.
+
+[cluster 2696] Brain/neurological sample context
+sample variable, not causal | Z = 2.81, q = 4.50e-02, log2FC = 0.75, 7 BioProjects, 7 findings
+Higher Totiviridae signal may reflect greater abundance of fungi or protists that host these viruses in brain or neurological-sample groups, rather than direct infection of brain cells; study and processing differences may also contribute.
+
+[cluster 4718] genotype_attrib (WT vs non-WT)
+genetic perturbation, causal | Z = 2.81, q = 4.56e-02, log2FC = 1.06, 6 BioProjects, 6 findings
+Genetic background may indirectly alter the abundance or permissiveness of fungal or other eukaryotic hosts of Totiviridae, contributing to differences in viral abundance across studies; the direction may depend on context.
+
+[cluster 211] Root-associated sample type
+sample variable, not causal | Z = 2.80, q = 4.62e-02, log2FC = 1.02, 15 BioProjects, 15 findings
+Root-associated samples may contain more totivirus-carrying fungi, producing a higher measured Totiviridae signal than other sample types.
+
+[cluster 7054] PHO23 deletion
+genetic perturbation, causal | Z = 2.80, q = 4.66e-02, log2FC = 1.81, 3 BioProjects, 3 findings
+Deleting PHO23 may alter host transcription and cell state, affecting totiviridae persistence or replication in a strain- and condition-dependent way.
+
+[cluster 76] Replicate 2 status
+sample variable, not causal | Z = 2.80, q = 4.69e-02, log2FC = 0.65, 15 BioProjects, 17 findings
+Replicate 2 samples may differ in fungal or protist host abundance or reflect processing and sequencing batch effects, producing higher measured totiviridae abundance.
+
+[cluster 7922] SRA record update timestamp
+other, not causal | Z = 2.79, q = 4.75e-02, log2FC = 0.43, 2 BioProjects, 2 findings
+The update timestamps may mark distinct submission batches containing different studies, hosts, sample types, or sequencing protocols; these differences could explain the higher Totiviridae abundance without the timestamps themselves having a biological effect.
+
+[cluster 1305] Female sex/status
+sample variable, not causal | Z = 2.79, q = 4.78e-02, log2FC = 1.27, 9 BioProjects, 9 findings
+Female-labeled samples may have higher totiviridae abundance because they differ in sample type, cohort, or abundance of totivirus-hosting fungi and other microbes; the pattern need not reflect a direct effect of sex.
+
+[cluster 1825] CD34+ hematopoietic cell preparations
+sample variable, not causal | Z = 2.78, q = 4.83e-02, log2FC = 1.74, 8 BioProjects, 8 findings
+A shared culture or sample-processing context across these CD34+ hematopoietic cell preparations may increase fungal material or its relative representation in sequencing, producing higher totiviridae signals without implying infection of the human cells.
+
+[cluster 7197] Geographic sampling location
+sample variable, causal | Z = 2.78, q = 4.85e-02, log2FC = 1.21, 3 BioProjects, 3 findings
+Location-associated differences in fungal host communities or sample composition could explain the higher totiviridae abundance, without a direct effect of geography itself.
+
+[cluster 3739] RFP/FACS and perturbation status
+sample condition, not causal | Z = 2.78, q = 4.89e-02, log2FC = 0.54, 6 BioProjects, 6 findings
+The differing group labels may track study-specific sorting, sample handling, or batch effects that change how much fungal or protist material is co-isolated; Totiviridae reads may therefore reflect that material rather than infection of the sampled animal cells.
+
+[cluster 1796] Temperature condition
+sample condition, causal | Z = 2.78, q = 4.90e-02, log2FC = 0.44, 8 BioProjects, 8 findings
+Temperature-related conditions may shift the abundance or composition of Totiviridae-hosting fungi or other eukaryotic microbes, changing measured Totiviridae abundance; the direction may vary across studies.
+
+[cluster 5868] SRA record timestamp
+other, not causal | Z = 2.77, q = 4.91e-02, log2FC = 1.71, 5 BioProjects, 5 findings
+Shared SRA update or release timestamps likely mark submission or metadata-processing batches whose study, host, and sequencing composition differs, making timestamp a proxy for differences in measured Totiviridae abundance rather than a biological cause.
+
+[cluster 618] Infection-associated sample condition
+sample condition, causal | Z = 2.77, q = 4.94e-02, log2FC = 0.90, 12 BioProjects, 12 findings
+Infection or related sample conditions may alter the abundance or activity of fungal or other eukaryotic hosts carrying Totiviridae, indirectly changing measured Totiviridae abundance.
+
+[cluster 7249] Sampling depth
+sample variable, causal | Z = 2.77, q = 4.95e-02, log2FC = 3.01, 3 BioProjects, 3 findings
+Depth-associated environmental conditions may alter the abundance or activity of fungal or protist hosts, indirectly affecting Totiviridae abundance.
+
+[cluster 3287] Seed developmental and germination stage
+sample condition, causal | Z = 2.77, q = 4.99e-02, log2FC = 0.92, 5 BioProjects, 7 findings
+Seed maturation and imbibition may change the abundance or activity of seed-associated fungi that host totiviruses, thereby altering the measured totiviridae signal without implying infection of the plant itself.
+
+================================================================================
+LOWER TOTIVIRIDAE (272 clusters)
+================================================================================
+
+[cluster 3] Metadata completeness
+other, not causal | Z = -7.02, q = 4.36e-10, log2FC = -2.65, 21 BioProjects, 24 findings
+Metadata completeness likely proxies differences in study design, sample type, host composition, and sequencing or processing methods; these factors may influence measured Totiviridae abundance, rather than metadata missingness itself having a biological effect.
+
+[cluster 417] W303 strain/background
+sample variable, not causal | Z = -6.04, q = 1.71e-07, log2FC = -1.09, 11 BioProjects, 12 findings
+W303-derived laboratory strains may have lower totivirus abundance because their host background or shared culture history has made totiviruses less likely to persist; the observed associations do not establish that W303 itself causes the difference.
+
+[cluster 224] ENA last update attribute
+other, not causal | Z = -5.88, q = 4.03e-07, log2FC = -1.36, 13 BioProjects, 14 findings
+The update date or missing value likely marks submission or processing batches whose studies differ in host composition, sample type, sequencing, or processing methods; these differences could explain the abundance patterns, while the metadata attribute itself is not a biological cause.
+
+[cluster 3664] LCL sample type
+sample variable, causal | Z = -5.80, q = 6.32e-07, log2FC = -3.21, 7 BioProjects, 7 findings
+LCL cultures may contain fewer fungal or protist hosts of Totiviridae, leading to lower detected Totiviridae abundance than in other sample types.
+
+[cluster 771] Sample source or condition
+sample variable, not causal | Z = -5.50, q = 3.04e-06, log2FC = -1.93, 10 BioProjects, 11 findings
+Differences in sample source, tissue, or fiber condition may correspond to differences in the abundance or composition of fungal and protist hosts carrying Totiviridae, leading to variation in measured Totiviridae abundance.
+
+[cluster 1199] SS/SST-associated sample metadata
+sample variable, not causal | Z = -5.32, q = 7.00e-06, log2FC = -1.60, 9 BioProjects, 9 findings
+These group labels may mark samples with less fungal or protist host material, yielding lower Totiviridae abundance; differences in sample composition or measurement could also contribute.
+
+[cluster 774] Host/identification metadata status
+sample variable, not causal | Z = -5.24, q = 1.04e-05, log2FC = -2.89, 11 BioProjects, 11 findings
+Samples with recorded host or identification metadata may come from more targeted, characterized studies that include totiviridae hosts such as fungi or protists, while samples with missing or non-applicable metadata may be more heterogeneous; study design and sequencing differences could also contribute.
+
+[cluster 2850] Metagenome status/workflow
+sample variable, not causal | Z = -5.23, q = 1.04e-05, log2FC = -3.20, 7 BioProjects, 7 findings
+Metagenome-labeled samples may show lower measured Totiviridae because broad, often DNA-focused workflows can underrecover dsRNA viruses and may include fewer fungal or protist hosts; the metadata likely marks differences in sample composition and methods rather than causing lower abundance.
+
+[cluster 1126] Homo sapiens sample annotation
+sample variable, not causal | Z = -5.22, q = 1.12e-05, log2FC = -2.70, 10 BioProjects, 10 findings
+Human-labeled samples may have lower measured Totiviridae abundance because they contain less fungal or protist host material, or because human reads dilute relative abundance; sample type and sequencing differences may also contribute.
+
+[cluster 674] Sample tissue and cell-type composition
+sample variable, not causal | Z = -5.21, q = 1.18e-05, log2FC = -3.70, 10 BioProjects, 11 findings
+Pooled, whole-body, or mixed-cell samples may dilute the measured Totiviridae signal by combining virus-associated fungal or protist hosts with other material, whereas targeted samples may be enriched for those hosts.
+
+[cluster 2550] Tissue/sample type
+sample variable, not causal | Z = -5.19, q = 1.28e-05, log2FC = -1.89, 6 BioProjects, 7 findings
+Tissue and whole-organism samples may contain fewer Totiviridae-hosting fungi or protists, or more virus-negative host material that dilutes the measured signal, than other sample types.
+
+[cluster 424] Disease/health metadata status
+sample condition, not causal | Z = -5.13, q = 1.69e-05, log2FC = -1.12, 12 BioProjects, 12 findings
+Disease- or health-annotated samples may come from clinical or otherwise targeted settings where fungal or protist communities differ, increasing the abundance of hosts carrying Totiviridae and thus measured Totiviridae levels. The association could also reflect metadata missingness or study-related differences rather than disease itself.
+
+[cluster 141] River-associated sample environment
+sample condition, causal | Z = -5.02, q = 2.75e-05, log2FC = -1.44, 14 BioProjects, 15 findings
+River-associated conditions may alter the abundance and composition of fungal or protist hosts of Totiviridae, changing viral abundance; this could explain the generally lower levels across river-related samples, with site-specific variation accounting for exceptions.
+
+[cluster 3029] Sample lineage/type metadata
+sample variable, not causal | Z = -5.01, q = 2.86e-05, log2FC = -4.68, 7 BioProjects, 7 findings
+Different lineage, state, and type labels may proxy for differences in sample source and fungal-host abundance or composition, leading to differences in Totiviridae abundance.
+
+[cluster 3698] Yeast strain and stock background
+sample variable, causal | Z = -4.97, q = 3.48e-05, log2FC = -1.74, 6 BioProjects, 6 findings
+Laboratory-maintained or domesticated yeast stocks may have lower totiviridae prevalence because propagation and bottlenecks can reduce or eliminate persistent viruses; the pattern may also reflect differences among studies or sample types.
+
+[cluster 741] replicate_attrib=3
+sample variable, not causal | Z = -4.94, q = 3.99e-05, log2FC = -1.99, 11 BioProjects, 11 findings
+Across studies, the third-replicate label may proxy for sample composition or processing differences that reduce fungal host abundance or recovery of totiviridae, rather than directly causing lower abundance.
+
+[cluster 675] Heart/cardiac sample type
+sample variable, causal | Z = -4.91, q = 4.61e-05, log2FC = -2.05, 11 BioProjects, 11 findings
+Heart or cardiac/respiratory samples may contain less Totiviridae-hosting fungal or protist material than other sample types, resulting in lower measured Totiviridae abundance.
+
+[cluster 2869] Liver tissue type/status
+sample condition, causal | Z = -4.73, q = 1.02e-04, log2FC = -1.39, 7 BioProjects, 7 findings
+Liver tissue and tumor status may alter the abundance or community of Totiviridae-hosting fungi, leading to differences in detected Totiviridae abundance; technical and study-level differences could also contribute.
+
+[cluster 3719] sampling timepoint or sample group
+sample condition, causal | Z = -4.59, q = 1.79e-04, log2FC = -1.33, 6 BioProjects, 6 findings
+Changes in the abundance or permissiveness of Totiviridae hosts across sampling stages or groups could lead to lower viral abundance.
+
+[cluster 6197] Treatment/time condition
+sample condition, causal | Z = -4.53, q = 2.41e-04, log2FC = -1.91, 4 BioProjects, 4 findings
+Treatments or infection-related conditions may indirectly reduce Totiviridae signal by changing the abundance, viability, or viral activity of their fungal or other eukaryotic hosts.
+
+[cluster 2756] anatomical sampling site
+sample variable, not causal | Z = -4.52, q = 2.50e-04, log2FC = -2.95, 7 BioProjects, 7 findings
+Anatomical gut region may be associated with differences in the abundance or composition of Totiviridae-bearing fungi or protists, which could explain the variation in Totiviridae abundance across samples.
+
+[cluster 2050] Age (including age at diagnosis)
+sample variable, not causal | Z = -4.51, q = 2.57e-04, log2FC = -1.30, 8 BioProjects, 8 findings
+Age- and cohort-associated differences in fungal host communities or sample composition may account for the lower measured Totiviridae abundance in the specified age groups; the findings do not establish a direct effect of age.
+
+[cluster 7281] Collection date
+sample variable, not causal | Z = -4.46, q = 3.00e-04, log2FC = -1.12, 3 BioProjects, 3 findings
+Across these studies, the dated samples may represent distinct cohorts, sites, sample types, or sequencing batches with fewer Totiviridae-associated fungal or protist hosts, leading to lower observed Totiviridae abundance; collection date may be a proxy rather than the cause.
+
+[cluster 3843] Collection date
+sample variable, not causal | Z = -4.40, q = 3.93e-04, log2FC = -4.68, 6 BioProjects, 6 findings
+These date-defined groups may represent different sampling cohorts, locations, host communities, or sequencing batches; differences in host composition or viral-RNA recovery could explain the variation in totiviridae abundance, with date acting as a proxy rather than a cause.
+
+[cluster 1367] Library and sample-processing metadata
+other, not causal | Z = -4.39, q = 4.10e-04, log2FC = -2.48, 9 BioProjects, 9 findings
+Differences in library preparation, sequencing workflow, host composition, or study design may alter how well Totiviridae are recovered or their measured relative abundance; the metadata labels are likely proxies for these factors rather than direct causes of viral abundance.
+
+[cluster 1056] host species identity
+sample variable, not causal | Z = -4.27, q = 6.60e-04, log2FC = -2.16, 8 BioProjects, 10 findings
+A variation in fungal or protist content across host-labeled samples may explain differences in Totiviridae abundance, since these organisms are common Totiviridae hosts; sample and study composition may also contribute.
+
+[cluster 1570] Engineered yeast genotype and protein-tag background
+genetic perturbation, causal | Z = -4.25, q = 7.26e-04, log2FC = -2.38, 8 BioProjects, 9 findings
+Genetic modifications and tagged strain backgrounds may indirectly alter host physiology or totivirus maintenance, contributing to differences in viral abundance.
+
+[cluster 1554] sampling timepoint / infection or growth stage
+sample condition, causal | Z = -4.23, q = 7.61e-04, log2FC = -2.42, 8 BioProjects, 9 findings
+Time-dependent changes in fungal host abundance or community composition may alter Totiviridae abundance at particular sampling stages.
+
+[cluster 743] pig breed/strain
+sample variable, not causal | Z = -4.19, q = 8.89e-04, log2FC = -1.56, 11 BioProjects, 11 findings
+Variation in pig breed or strain may be associated with differences in fungal or protist host communities, indirectly affecting detected Totiviridae abundance; study and husbandry factors may also contribute.
+
+[cluster 140] Gut region (foregut, midgut, hindgut)
+sample condition, causal | Z = -4.16, q = 9.88e-04, log2FC = -1.17, 10 BioProjects, 15 findings
+Gut-region conditions may shape the abundance and composition of fungal or protist hosts that carry Totiviridae, leading to differences in measured viral abundance across gut samples.
+
+[cluster 3278] Sample source and tissue condition
+sample variable, not causal | Z = -4.15, q = 1.05e-03, log2FC = -2.54, 7 BioProjects, 7 findings
+Across these metadata groups, Totiviridae abundance may differ because samples contain different amounts or types of fungal hosts, with tissue, donor, and processing differences also potentially contributing; this need not reflect infection of human tissue.
+
+[cluster 4375] SRA record update timestamp
+other, not causal | Z = -4.14, q = 1.07e-03, log2FC = -1.82, 6 BioProjects, 6 findings
+A shared SRA metadata-update batch may proxy for differences in study, host and sample composition, or sequencing and processing methods that affect Totiviridae detection, rather than the timestamp itself being biologically meaningful.
+
+[cluster 961] Sampling timepoint
+sample condition, causal | Z = -4.11, q = 1.21e-03, log2FC = -1.03, 10 BioProjects, 10 findings
+Host abundance or activity varies across sampling timepoints, leading to corresponding differences in Totiviridae abundance.
+
+[cluster 105] Macrophage sample type
+sample variable, not causal | Z = -4.10, q = 1.23e-03, log2FC = -1.74, 14 BioProjects, 16 findings
+Macrophage-associated samples may differ in Totiviridae signal because they contain different amounts of fungal or protist host material, or because host-RNA composition changes the relative abundance measured; this need not indicate infection of macrophages.
+
+[cluster 190] Blood sample
+sample condition, causal | Z = -4.10, q = 1.25e-03, log2FC = -1.17, 14 BioProjects, 15 findings
+Blood samples may have fewer fungal or protist hosts that carry Totiviridae, resulting in lower detected Totiviridae abundance than in other sample types.
+
+[cluster 624] Fly strain, sex, or condition
+sample variable, not causal | Z = -4.10, q = 1.25e-03, log2FC = -6.15, 3 BioProjects, 11 findings
+These fly sample groups may differ in the abundance or composition of fungi that host Totiviridae, leading to differences in detected Totiviridae abundance; the pattern may also reflect study or sequencing differences.
+
+[cluster 4564] isolate_attrib
+sample variable, causal | Z = -4.09, q = 1.26e-03, log2FC = -1.48, 6 BioProjects, 6 findings
+Different isolate identities may represent hosts or communities with varying abundance or permissiveness of Totiviridae-carrying fungi or protists, thereby affecting viral concentration.
+
+[cluster 1265] Embryonic status/developmental stage
+sample variable, not causal | Z = -4.06, q = 1.42e-03, log2FC = -2.19, 9 BioProjects, 9 findings
+Embryonic samples may contain fewer Totiviridae-carrying fungi or protists because they have had less exposure to, or time to acquire, these microbial hosts.
+
+[cluster 1666] Tissue or cell-type identity
+sample variable, not causal | Z = -4.05, q = 1.48e-03, log2FC = -1.97, 7 BioProjects, 8 findings
+Differences in tissue and cell-type composition may correspond to differences in abundance or composition of fungal and other microbial hosts carrying Totiviridae, with host-RNA content and relative-abundance normalization also affecting the measured signal.
+
+[cluster 3068] Marine or sediment sample type
+sample condition, causal | Z = -4.03, q = 1.58e-03, log2FC = -2.04, 7 BioProjects, 7 findings
+Marine and sediment samples may contain less biomass from fungal or protist hosts of Totiviridae, resulting in lower detected abundance; differences in sample processing or sequencing could also contribute.
+
+[cluster 3462] Cultivar/genotype
+sample variable, causal | Z = -4.03, q = 1.58e-03, log2FC = -2.54, 6 BioProjects, 7 findings
+Different cultivars may shape their associated fungal communities, changing the abundance of fungi that host Totiviridae and thus the measured viral abundance.
+
+[cluster 4183] Wastewater/sewage sample context
+sample condition, not causal | Z = -4.03, q = 1.59e-03, log2FC = -2.79, 4 BioProjects, 6 findings
+Variation in totiviridae abundance across these findings may reflect differences in wastewater or sewage sample communities—especially the abundance of fungal or protist hosts—combined with cohort and sequencing or processing differences, rather than a direct association with the listed metadata labels.
+
+[cluster 512] Treg cell sample status
+sample condition, not causal | Z = -3.97, q = 1.97e-03, log2FC = -1.98, 8 BioProjects, 12 findings
+Sorted or Treg-enriched samples contain less co-isolated fungal or other eukaryotic microbial material than more heterogeneous samples, resulting in a lower measured Totiviridae signal; this need not reflect an effect of Tregs on the viruses.
+
+[cluster 3729] Cattle breed
+sample variable, not causal | Z = -3.96, q = 2.02e-03, log2FC = -0.53, 5 BioProjects, 6 findings
+Breed-associated differences in gut or rumen microbial communities may be associated with fewer Totiviridae-hosting fungi or protists, contributing to the lower Totiviridae abundance observed in these samples; study, diet, and other factors could also explain the pattern.
+
+[cluster 241] Genetic perturbation status
+genetic perturbation, not causal | Z = -3.93, q = 2.26e-03, log2FC = -1.21, 14 BioProjects, 14 findings
+Across these studies, knockout or RNAi groups may have lower measured Totiviridae because they differ in fungal/protist host abundance or sample and sequencing composition, rather than because the diverse perturbations share a direct antiviral effect.
+
+[cluster 58] PBMC sample status
+sample variable, not causal | Z = -3.92, q = 2.34e-03, log2FC = -1.32, 16 BioProjects, 18 findings
+PBMC-enriched samples may contain less fungal or other eukaryotic host material associated with Totiviridae, resulting in lower detected abundance; the association may also reflect differences in sample processing or study composition.
+
+[cluster 832] Spleen tissue
+sample variable, causal | Z = -3.91, q = 2.37e-03, log2FC = -2.28, 11 BioProjects, 11 findings
+Spleen samples may have lower Totiviridae abundance because they contain fewer Totiviridae-carrying fungal or protist hosts, potentially due to immune filtering; study and sequencing differences may also contribute.
+
+[cluster 341] Hippocampus sample designation
+sample variable, not causal | Z = -3.91, q = 2.37e-03, log2FC = -1.21, 13 BioProjects, 13 findings
+Hippocampus-labeled samples may contain less material from fungal or protist hosts of Totiviridae, resulting in lower measured Totiviridae abundance; this pattern could also reflect differences in sampling or sequencing.
+
+[cluster 4949] Host genotype/phenotype status
+genetic perturbation, causal | Z = -3.90, q = 2.46e-03, log2FC = -1.88, 5 BioProjects, 5 findings
+Non-wild-type genetic backgrounds may alter host defenses or physiology, allowing greater Totiviridae accumulation than wild-type backgrounds.
+
+[cluster 7511] Geographic sampling location
+sample variable, not causal | Z = -3.90, q = 2.47e-03, log2FC = -2.72, 2 BioProjects, 2 findings
+Samples from the two specified locations may have lower totiviridae abundance because their fungal or protist host communities differ from those in other samples; location may also proxy for study, sample type, or sequencing differences.
+
+[cluster 60] Spleen tissue
+sample variable, causal | Z = -3.87, q = 2.67e-03, log2FC = -1.45, 18 BioProjects, 18 findings
+Spleen samples may have lower Totiviridae abundance because they contain fewer fungi or protists that carry these viruses, potentially due to immune filtering.
+
+[cluster 5389] Sample and library metadata groups
+sample variable, not causal | Z = -3.80, q = 3.47e-03, log2FC = -3.69, 3 BioProjects, 5 findings
+Differences in totiviridae abundance may reflect variation in fungal host abundance or community composition, or in sample and library-preparation characteristics; the metadata labels may mark these differences rather than cause them.
+
+[cluster 7762] Missing metadata attributes
+other, not causal | Z = -3.78, q = 3.77e-03, log2FC = -2.20, 2 BioProjects, 2 findings
+Differences in study design, sample composition, fungal abundance, or sequencing protocols may explain why samples missing these metadata fields have lower measured Totiviridae abundance; the missingness itself is not necessarily biologically meaningful.
+
+[cluster 1187] SRA record timestamps
+other, not causal | Z = -3.78, q = 3.79e-03, log2FC = -1.44, 8 BioProjects, 9 findings
+These timestamps likely mark batches of records submitted or updated together, which may differ in study composition, host or sample type, and sequencing or library-preparation methods; these differences could explain the abundance patterns without a biological effect of the timestamps themselves.
+
+[cluster 228] Strain metadata status
+sample variable, not causal | Z = -3.76, q = 3.97e-03, log2FC = -1.08, 12 BioProjects, 14 findings
+Strain-related metadata—including missing, not-applicable, or specified strain labels—may proxy for differences in host, sample type, study design, and sequencing methods; these factors can alter the representation of Totiviridae-bearing fungi or protists and explain the abundance differences without strain annotation itself having a biological effect.
+
+[cluster 6291] Collection date
+sample variable, not causal | Z = -3.76, q = 4.01e-03, log2FC = -3.67, 4 BioProjects, 4 findings
+The dates may mark different sampling cohorts, sites, host compositions, or sequencing batches; variation in Totiviridae-carrying fungal or protozoan hosts could explain the lower mean abundance in the date-specific groups.
+
+[cluster 1431] Sampling location and context
+sample variable, not causal | Z = -3.76, q = 4.06e-03, log2FC = -3.11, 8 BioProjects, 9 findings
+Different sampling locations or contexts may contain different communities or abundances of Totiviridae hosts, such as fungi and protists, leading to differences in measured Totiviridae abundance; study and sequencing effects could also contribute.
+
+[cluster 5097] Collection or metadata date
+sample variable, not causal | Z = -3.75, q = 4.12e-03, log2FC = -2.54, 5 BioProjects, 5 findings
+The dates may mark distinct sampling cohorts or sequencing and metadata-processing batches with different host, sample-type, or location composition, leading to differences in Totiviridae abundance; the dates themselves are not established as causes.
+
+[cluster 747] Bovine/cattle-associated metadata
+sample variable, not causal | Z = -3.74, q = 4.25e-03, log2FC = -0.83, 11 BioProjects, 11 findings
+Bovine-labeled samples may differ in specimen type, study, sequencing workflow, or fungal and protist host communities, leading to differences in detected Totiviridae abundance rather than a direct effect of cattle biology.
+
+[cluster 1074] Collection date
+sample variable, not causal | Z = -3.72, q = 4.55e-03, log2FC = -1.87, 6 BioProjects, 10 findings
+Samples from the specified collection dates may represent distinct sites, host communities, seasons, or processing batches; differences in Totiviridae-carrying host abundance or measurement conditions could explain their lower mean abundance.
+
+[cluster 5333] collection_date_attrib
+sample variable, not causal | Z = -3.69, q = 4.98e-03, log2FC = -1.58, 5 BioProjects, 5 findings
+The dates may identify distinct sampling cohorts or processing batches with different fungal host abundance or totivirus infection prevalence, rather than collection date itself causing the lower totiviridae abundance.
+
+[cluster 2699] sex_attrib
+sample variable, not causal | Z = -3.69, q = 5.10e-03, log2FC = -1.72, 7 BioProjects, 7 findings
+Sex-associated differences in fungal or other eukaryotic microbial hosts may explain differences in Totiviridae abundance; the pattern could also reflect cohort, sample-type, or sequencing differences.
+
+[cluster 4924] collection date
+sample variable, not causal | Z = -3.67, q = 5.35e-03, log2FC = -2.97, 5 BioProjects, 5 findings
+Different collection dates may represent distinct sampling campaigns, sites, host communities, or processing batches with different proportions of totivirus-carrying hosts, explaining the lower mean abundance without a direct effect of date.
+
+[cluster 5959] Yeast strain and culture condition
+sample variable, not causal | Z = -3.67, q = 5.39e-03, log2FC = -5.85, 3 BioProjects, 4 findings
+Host strain and culture state may influence totivirus persistence: YPS128 and YPS163 samples may be less often virus-infected, while the YPD2/non-encapsulation group may support somewhat greater viral abundance; differences in study or processing could also contribute.
+
+[cluster 5001] Sample and study context
+sample variable, not causal | Z = -3.66, q = 5.44e-03, log2FC = -1.03, 5 BioProjects, 5 findings
+Differences in sample composition—especially fungal host biomass—and study or sequencing methods may explain the varying Totiviridae abundance; the listed metadata attributes may mark these differences rather than cause them.
+
+[cluster 6126] Control status
+sample condition, causal | Z = -3.66, q = 5.44e-03, log2FC = -1.18, 4 BioProjects, 4 findings
+Non-control conditions may favor fungi carrying totiviruses, or increase totivirus replication within those hosts, raising measured abundance relative to controls.
+
+[cluster 6407] Patient metadata categories
+sample variable, not causal | Z = -3.66, q = 5.49e-03, log2FC = -2.34, 3 BioProjects, 4 findings
+These patient-coded groups may differ in fungal host abundance or community composition, leading to lower detected Totiviridae; study and sampling differences could also explain the pattern.
+
+[cluster 8232] butyrate treatment
+chemical treatment, causal | Z = -3.64, q = 5.82e-03, log2FC = -0.83, 2 BioProjects, 2 findings
+Butyrate amendment or treatment may alter the abundance or activity of eukaryotic hosts carrying Totiviridae, indirectly reducing Totiviridae abundance.
+
+[cluster 3004] Collection or release date
+sample variable, not causal | Z = -3.64, q = 5.83e-03, log2FC = -3.12, 7 BioProjects, 7 findings
+A date value may mark a distinct sampling cohort or sequencing and processing batch with different host composition or measurement practices, leading to different totiviridae abundance; the date itself is not likely causal.
+
+[cluster 7734] Nab2-AA strain background
+sample variable, not causal | Z = -3.64, q = 5.89e-03, log2FC = -6.36, 2 BioProjects, 2 findings
+The Nab2-AA host background may reduce Totiviridae persistence or replication through differences in host RNA processing or translation, though the association could reflect other sample differences.
+
+[cluster 3637] ENA/INSDC archive timestamps
+other, not causal | Z = -3.62, q = 6.07e-03, log2FC = -0.59, 7 BioProjects, 7 findings
+These exact timestamps likely mark submission or archival batches whose samples differ in host, sample type, study, or sequencing and processing methods; those cohort or measurement differences may explain the abundance patterns, rather than the timestamps themselves.
+
+[cluster 1833] Collection date
+sample variable, not causal | Z = -3.62, q = 6.13e-03, log2FC = -2.48, 8 BioProjects, 8 findings
+A collection date may mark differences in sampling cohorts, host or sample composition, or sequencing and processing batches across studies; these factors could explain the abundance differences without the date itself causing them.
+
+[cluster 3788] Donor and sample metadata
+sample variable, not causal | Z = -3.61, q = 6.31e-03, log2FC = -1.69, 5 BioProjects, 6 findings
+The differences may reflect variation in fungal host communities and study or sample characteristics across donor-defined groups, which could affect measured Totiviridae abundance without a direct donor-specific effect.
+
+[cluster 3314] Sampled tissue or brain region
+sample variable, not causal | Z = -3.60, q = 6.44e-03, log2FC = -1.22, 7 BioProjects, 7 findings
+Brain-region and other tissue samples may contain fewer fungi or protists that host Totiviridae, producing lower measured viral abundance; the pattern may also reflect study or processing differences.
+
+[cluster 5676] Environmental setting (location/ecotype)
+sample condition, not causal | Z = -3.60, q = 6.44e-03, log2FC = -1.29, 5 BioProjects, 5 findings
+Environmental settings may differ in the abundance and composition of fungal or protist hosts carrying Totiviridae, contributing to the lower viral abundance observed in these groups; sampling and technical differences could also explain the associations.
+
+[cluster 590] Glucose treatment
+chemical treatment, causal | Z = -3.59, q = 6.57e-03, log2FC = -0.97, 9 BioProjects, 12 findings
+Glucose alters the abundance, composition, or physiology of Totiviridae-hosting fungi, indirectly reducing measured Totiviridae abundance.
+
+[cluster 3240] Host species and sample provenance
+sample variable, not causal | Z = -3.58, q = 6.87e-03, log2FC = -2.80, 6 BioProjects, 7 findings
+Across these studies, the metadata-defined groups may differ in the amount of fungus-associated material in their samples; because Totiviridae often infect fungi, differences in fungal host abundance, sample type, or processing could explain the observed abundance patterns without a direct effect of the insect host or genotype.
+
+[cluster 3292] collection_date_attrib
+sample variable, not causal | Z = -3.58, q = 6.96e-03, log2FC = -1.91, 7 BioProjects, 7 findings
+Collection date may proxy for differences in sampling site, host or fungal community, sample composition, or processing batch that affect totiviridae abundance; the date itself is not necessarily causal.
+
+[cluster 3568] Collection year
+sample variable, not causal | Z = -3.57, q = 6.99e-03, log2FC = -2.07, 7 BioProjects, 7 findings
+The date-labelled groups may differ in host, environment, sample type, or sequencing methods, producing differences in measured Totiviridae abundance without a causal effect of collection year.
+
+[cluster 4476] Fetal/embryonic sample status
+sample variable, not causal | Z = -3.57, q = 7.06e-03, log2FC = -3.86, 5 BioProjects, 6 findings
+Fetal or embryonic samples may contain less fungal host material than other samples, resulting in lower detected Totiviridae abundance.
+
+[cluster 374] Bone marrow sample type
+sample variable, causal | Z = -3.55, q = 7.66e-03, log2FC = -2.33, 12 BioProjects, 13 findings
+Bone-marrow samples may contain less fungal or protist host material, resulting in fewer detected Totiviridae reads; technical and compositional differences may also contribute.
+
+[cluster 2873] Sample composition
+sample variable, causal | Z = -3.53, q = 8.03e-03, log2FC = -1.60, 7 BioProjects, 7 findings
+Differences in sample composition—especially the proportion of fungi or protists that host Totiviridae—could change the measured viral abundance; study and sequencing differences may also contribute.
+
+[cluster 1294] Study-specific sample metadata group
+sample variable, not causal | Z = -3.51, q = 8.48e-03, log2FC = -3.29, 8 BioProjects, 9 findings
+Across these studies, the metadata-defined groups may differ in fungal or other eukaryotic host abundance and community composition, or in sampling and sequencing methods, producing differences in measured Totiviridae abundance without a shared direct effect of the labels.
+
+[cluster 2943] SRA metadata timestamps
+other, not causal | Z = -3.51, q = 8.61e-03, log2FC = -1.43, 7 BioProjects, 7 findings
+These timestamps likely mark submission, release, or update batches that differ in study composition, host and sample types, or sequencing and processing workflows; these factors may affect totiviridae abundance or detection, while the timestamps themselves are not biological causes.
+
+[cluster 3875] Yeast genotype / host genetic perturbations
+genetic perturbation, causal | Z = -3.50, q = 8.63e-03, log2FC = -0.75, 6 BioProjects, 6 findings
+Host genetic perturbations may alter growth, translation, stress responses, or RNA handling, changing how permissive yeast cells are to totiviridae maintenance or replication.
+
+[cluster 123] Mock vs non-mock experimental condition
+sample condition, causal | Z = -3.49, q = 8.86e-03, log2FC = -1.08, 16 BioProjects, 16 findings
+Experimental treatments or infections may alter the abundance or physiology of fungi and other Totiviridae hosts, changing the abundance of host-associated viruses in the samples.
+
+[cluster 2515] Respiratory sample and infection context
+sample condition, not causal | Z = -3.49, q = 8.87e-03, log2FC = -3.20, 6 BioProjects, 7 findings
+Lower Totiviridae signals may reflect less fungal or protist host material in respiratory or cell-culture samples, along with differences in sample processing or relative-read dilution, rather than direct suppression by respiratory viruses.
+
+[cluster 3077] Sampling location/site
+sample variable, not causal | Z = -3.49, q = 9.04e-03, log2FC = -2.52, 7 BioProjects, 7 findings
+A different mix or abundance of fungal and protist hosts across sampling locations may explain the differing Totiviridae levels; sample type, sequencing, and other location-associated factors could also contribute.
+
+[cluster 650] Host/sample identity and context
+sample variable, causal | Z = -3.48, q = 9.12e-03, log2FC = -2.83, 5 BioProjects, 11 findings
+Differences in the abundance or composition of Totiviridae-hosting fungi or protists across subjects and sample contexts may drive the observed variation in Totiviridae abundance.
+
+[cluster 200] Treatment or experimental condition
+sample condition, causal | Z = -3.47, q = 9.34e-03, log2FC = -1.09, 15 BioProjects, 15 findings
+Changes in treatment or other sample conditions may shift the abundance or composition of fungal hosts that carry Totiviridae, thereby changing measured Totiviridae abundance; the pattern may also reflect differences in sampling or measurement.
+
+[cluster 13] replicate_3_status
+sample variable, not causal | Z = -3.47, q = 9.40e-03, log2FC = -1.51, 21 BioProjects, 21 findings
+Samples labeled as replicate 3 may have lower Totiviridae abundance because they contain fewer or different fungal hosts, or because replicate labeling is correlated with sample-processing or sequencing differences; the label itself is not necessarily causal.
+
+[cluster 1819] Yeast culture conditions
+sample condition, causal | Z = -3.45, q = 9.99e-03, log2FC = -1.18, 5 BioProjects, 8 findings
+Media and growth conditions may alter host growth and physiology, changing totiviridae replication or its relative abundance compared with host material.
+
+[cluster 5662] Host age/developmental stage
+sample variable, not causal | Z = -3.44, q = 1.03e-02, log2FC = -1.13, 3 BioProjects, 5 findings
+Age- or life-stage-associated differences in fungal community composition may change the abundance of totivirus-carrying fungi, producing the observed differences in Totiviridae signal; study and sampling differences could also contribute.
+
+[cluster 608] Leaf tissue
+sample variable, not causal | Z = -3.44, q = 1.03e-02, log2FC = -1.52, 11 BioProjects, 12 findings
+Leaf samples may have lower Totiviridae abundance because they contain fewer or different fungal or protist hosts carrying these viruses; host-community differences and study or sequencing factors may account for the observed variation.
+
+[cluster 8565] Sample provenance and processing
+sample variable, not causal | Z = -3.44, q = 1.04e-02, log2FC = -4.14, 2 BioProjects, 2 findings
+Metadata-defined samples may differ in eukaryotic host content and/or sample processing, leading to lower detected Totiviridae abundance; the metadata labels themselves need not cause the difference.
+
+[cluster 6327] collection date
+sample variable, not causal | Z = -3.43, q = 1.04e-02, log2FC = -0.99, 4 BioProjects, 4 findings
+These dates may mark different sampling cohorts, sites, host communities, or sequencing batches in which totiviridae-carrying fungi were less abundant or less often infected, rather than having a direct effect themselves.
+
+[cluster 2554] Geographic location
+sample variable, causal | Z = -3.41, q = 1.10e-02, log2FC = -2.41, 7 BioProjects, 7 findings
+Location-associated environmental conditions may alter the abundance or composition of fungal and protist hosts, indirectly leading to differences in totiviridae abundance.
+
+[cluster 7111] Collection date
+sample variable, not causal | Z = -3.41, q = 1.10e-02, log2FC = -4.18, 3 BioProjects, 3 findings
+Collection dates may mark different sampling cohorts, sites, host compositions, or processing batches, which could explain the differing Totiviridae abundance without the dates themselves causing it.
+
+[cluster 33] Treatment vs vehicle
+chemical treatment, causal | Z = -3.41, q = 1.11e-02, log2FC = -1.92, 19 BioProjects, 19 findings
+Active treatments may alter the abundance or physiology of Totiviridae-hosting fungi, indirectly changing measured Totiviridae abundance relative to vehicle controls; the direction and size of the effect may vary by treatment and study.
+
+[cluster 2448] Sample context and host-community metadata
+sample variable, causal | Z = -3.41, q = 1.12e-02, log2FC = -1.71, 8 BioProjects, 8 findings
+Differences in the abundance or composition of fungal and protist hosts, including the fraction infected, could cause the observed variation in Totiviridae abundance across these sample groups.
+
+[cluster 4932] Sampling location and date
+sample variable, causal | Z = -3.40, q = 1.14e-02, log2FC = -0.77, 5 BioProjects, 5 findings
+Differences in local environments and sampling conditions may shift the abundance or composition of Totiviridae-susceptible hosts, leading to differences in Totiviridae abundance across samples.
+
+[cluster 77] Antarctic sampling location
+sample variable, causal | Z = -3.40, q = 1.15e-02, log2FC = -3.01, 6 BioProjects, 17 findings
+Geographic and environmental differences among Antarctic sampling sites may shape the abundance and composition of fungal or protist hosts, which could in turn alter Totiviridae abundance.
+
+[cluster 1814] Yeast strain/lineage
+sample variable, causal | Z = -3.39, q = 1.16e-02, log2FC = -1.52, 8 BioProjects, 8 findings
+Host strain and stock-propagation history may causally influence totivirus persistence or replication, producing differences in abundance across yeast lineages.
+
+[cluster 1225] Age (including age at death)
+sample variable, not causal | Z = -3.39, q = 1.16e-02, log2FC = -2.20, 8 BioProjects, 9 findings
+Age-associated differences in fungal host communities, or factors correlated with age such as cohort and sample type, may explain the lower Totiviridae abundance observed in some exact-age groups.
+
+[cluster 2173] collection date
+sample variable, not causal | Z = -3.38, q = 1.20e-02, log2FC = -1.50, 8 BioProjects, 8 findings
+Different collection dates may represent different sites, hosts, sample types, seasons, or processing batches, changing the abundance of Totiviridae hosts or measured Totiviridae abundance; date itself is not necessarily responsible.
+
+[cluster 2185] BY4741 strain/background
+sample variable, causal | Z = -3.37, q = 1.25e-02, log2FC = -1.82, 8 BioProjects, 8 findings
+BY4741-associated laboratory lineage and propagation may make cultures less likely to retain abundant totiviridae, although study and measurement differences could also explain the associations.
+
+[cluster 1762] Replicate and sample metadata
+sample variable, not causal | Z = -3.37, q = 1.26e-02, log2FC = -1.41, 8 BioProjects, 8 findings
+Group differences likely reflect variation in host abundance or community composition, alongside study-specific processing and sequencing effects; the metadata labels themselves are not a shared cause of Totiviridae abundance.
+
+[cluster 2249] age_attrib
+sample variable, not causal | Z = -3.35, q = 1.31e-02, log2FC = -1.48, 5 BioProjects, 8 findings
+Age-coded groups may differ in the abundance or composition of fungal and other eukaryotic hosts of Totiviridae, indirectly shifting measured viral abundance; study and sample differences may also contribute.
+
+[cluster 6035] INSDC last-update timestamp
+other, not causal | Z = -3.34, q = 1.34e-02, log2FC = -0.89, 4 BioProjects, 4 findings
+The timestamp likely marks record-submission or processing batches that differ in sample composition or sequencing methods, making it a proxy for cohort-related variation in measured Totiviridae abundance rather than a biological cause.
+
+[cluster 651] ESC/ES cell or sample designation
+sample variable, causal | Z = -3.34, q = 1.34e-02, log2FC = -0.85, 11 BioProjects, 11 findings
+Differences in fungal or protist host material associated with these sample types, along with culture or processing variation, could explain the differing totiviridae abundance without implying infection of the mammalian cells.
+
+[cluster 393] Biological replicate 3 status
+sample variable, not causal | Z = -3.33, q = 1.39e-02, log2FC = -1.80, 13 BioProjects, 13 findings
+Replicate 3 samples may have had lower abundance of Totiviridae-carrying fungal hosts or differed in processing or sequencing, resulting in lower measured Totiviridae abundance.
+
+[cluster 1434] Study-specific S2/2-coded metadata labels
+other, not causal | Z = -3.33, q = 1.40e-02, log2FC = -2.36, 9 BioProjects, 9 findings
+These labels likely identify heterogeneous sample subsets rather than one shared biological condition; differences in host-community composition or sample processing could account for the Totiviridae contrasts across studies.
+
+[cluster 453] Health/disease status
+sample condition, not causal | Z = -3.32, q = 1.42e-02, log2FC = -1.54, 12 BioProjects, 12 findings
+Disease-related metadata may proxy for differences in fungal or protist host communities, sample types, or processing that affect measured Totiviridae abundance; the findings do not establish that disease causes the abundance differences.
+
+[cluster 2607] Treatment status
+sample variable, causal | Z = -3.31, q = 1.47e-02, log2FC = -1.51, 7 BioProjects, 7 findings
+Recorded treatments may alter fungal-host communities or viral replication, increasing Totiviridae abundance; however, missing treatment metadata and study differences could also explain the pattern.
+
+[cluster 2295] Glucose/carbon-source growth condition
+chemical treatment, causal | Z = -3.31, q = 1.47e-02, log2FC = -1.68, 6 BioProjects, 8 findings
+Glucose-containing media may alter fungal host growth and physiology, changing totivirus replication or persistence and its measured relative abundance; effects may vary with glucose concentration and culture context.
+
+[cluster 1740] Treatment metadata presence
+other, not causal | Z = -3.30, q = 1.49e-02, log2FC = -1.27, 8 BioProjects, 8 findings
+Whether a treatment attribute was recorded may proxy for differences in study design, sample composition, or sequencing and reporting practices, which could produce varying totiviridae concentrations without a consistent treatment effect.
+
+[cluster 438] Collection date
+sample variable, not causal | Z = -3.30, q = 1.49e-02, log2FC = -4.49, 11 BioProjects, 12 findings
+A recorded collection date may mark distinct sampling cohorts that differ in host or sample type, fungal/protist content, or sequencing and processing batch, producing apparent differences in Totiviridae abundance without the date itself causing them.
+
+[cluster 1608] Age
+sample variable, not causal | Z = -3.30, q = 1.49e-02, log2FC = -1.73, 9 BioProjects, 9 findings
+Ages recorded in these cohorts may be associated with differences in fungal host communities, which could alter totiviridae abundance; however, study, sample, and sequencing differences may also account for the pattern.
+
+[cluster 1380] naive status
+sample condition, not causal | Z = -3.30, q = 1.49e-02, log2FC = -1.37, 9 BioProjects, 9 findings
+The inconsistent differences between naive and other groups may reflect metadata labels proxying for sample type, study methods, or the abundance of Totiviridae-bearing fungi or protists, rather than a direct effect of naive status on Totiviridae abundance.
+
+[cluster 291] Brain tissue
+sample variable, causal | Z = -3.29, q = 1.52e-02, log2FC = -2.83, 14 BioProjects, 14 findings
+Brain samples may have lower Totiviridae abundance because they contain fewer fungal or protist hosts of these viruses than the comparison samples.
+
+[cluster 1563] Tissue type (stem status)
+sample variable, causal | Z = -3.29, q = 1.54e-02, log2FC = -1.78, 8 BioProjects, 9 findings
+Stem-associated fungal or protist communities may contain fewer or different Totiviridae hosts, resulting in lower measured Totiviridae abundance.
+
+[cluster 2732] SRA submission/update timestamp
+other, not causal | Z = -3.28, q = 1.54e-02, log2FC = -0.84, 7 BioProjects, 7 findings
+A metadata timestamp may identify records submitted or updated in a particular batch whose samples differ in host, sample type, study, or sequencing and processing methods, producing different measured Totiviridae abundance; the timestamp itself is not expected to cause the difference.
+
+[cluster 5844] Sorted cell population
+sample variable, not causal | Z = -3.28, q = 1.56e-02, log2FC = -2.24, 5 BioProjects, 5 findings
+Variation in sorted cell populations may reflect differences in sample composition, fungal material, or processing that affect totiviridae reads, rather than a cell-intrinsic effect.
+
+[cluster 1182] Trio status
+sample variable, not causal | Z = -3.28, q = 1.56e-02, log2FC = -2.06, 8 BioProjects, 9 findings
+Trio-labeled samples may come from host-focused family sequencing studies or workflows with less fungal or protist material, leading to lower detected Totiviridae abundance; study, sample type, and sequencing methods may explain the association.
+
+[cluster 1894] age_attrib
+sample variable, not causal | Z = -3.28, q = 1.56e-02, log2FC = -1.75, 8 BioProjects, 8 findings
+Age-specific groups may have lower Totiviridae abundance because they contain fewer or different fungal hosts, though study and sample-type differences could also explain the pattern.
+
+[cluster 3050] sex_attrib
+sample variable, causal | Z = -3.27, q = 1.60e-02, log2FC = -1.00, 7 BioProjects, 7 findings
+Sex-associated differences in hormones or immune activity may alter the abundance of fungal or other microbial hosts of Totiviridae, leading to lower Totiviridae abundance in male samples; study and sample differences could also contribute.
+
+[cluster 7476] SRA/ENA metadata update timestamp batch
+other, not causal | Z = -3.27, q = 1.60e-02, log2FC = -2.49, 2 BioProjects, 2 findings
+The update timestamps likely identify submission or processing batches whose samples differ in host composition, fungal abundance, or sequencing workflows, producing differences in totiviridae abundance; the timestamps themselves are proxies rather than causes.
+
+[cluster 127] Geographic location (mostly Beijing, China)
+sample variable, not causal | Z = -3.26, q = 1.63e-02, log2FC = -1.73, 14 BioProjects, 16 findings
+Location labels may track differences in sample type, study methods, or fungal and protist host communities; variation in Totiviridae-carrying hosts could explain the abundance differences without a direct effect of geography.
+
+[cluster 1081] Mycorrhizal status and sample type
+sample condition, not causal | Z = -3.26, q = 1.64e-02, log2FC = -1.87, 6 BioProjects, 10 findings
+Differences in mycorrhizal status and sample type may correspond to differences in fungal host abundance or community composition, causing Totiviridae read abundance to vary with the fungi present; relative-abundance measurements may also be affected by compositional dilution.
+
+[cluster 1] Brain tissue
+sample variable, not causal | Z = -3.26, q = 1.66e-02, log2FC = -1.56, 25 BioProjects, 26 findings
+Brain-labelled samples may contain less fungal or protist host material for Totiviridae, yielding lower detected abundance; study composition and sequencing differences could also contribute.
+
+[cluster 1815] Metadata completeness
+other, not causal | Z = -3.26, q = 1.66e-02, log2FC = -1.22, 8 BioProjects, 8 findings
+Missing or “not applicable” metadata may proxy differences in study design, sample composition, host type, and sequencing methods; more completely characterized samples may be more targeted toward Totiviridae hosts or make their viruses easier to detect.
+
+[cluster 560] sex-associated metadata
+sample variable, not causal | Z = -3.26, q = 1.66e-02, log2FC = -0.80, 12 BioProjects, 12 findings
+Sex-associated differences may correlate with fungal community composition or abundance, thereby correlating with Totiviridae levels; study and sample-type differences may also contribute.
+
+[cluster 2596] Sample source and processing metadata
+sample variable, not causal | Z = -3.25, q = 1.68e-02, log2FC = -2.52, 2 BioProjects, 7 findings
+Differences in sample type, fungal biomass, and processing or sequencing workflows may explain the varying detected totiviridae abundance; the metadata labels likely act as proxies rather than direct causes.
+
+[cluster 3659] Bat sample metadata
+sample variable, not causal | Z = -3.25, q = 1.68e-02, log2FC = -4.63, 6 BioProjects, 7 findings
+Sample type and associated microbial content, along with study-specific processing, may explain the differing Totiviridae signals; the reads may track fungi or protists in the samples rather than bat infection.
+
+[cluster 5209] Strain/plot identity
+sample variable, causal | Z = -3.25, q = 1.69e-02, log2FC = -2.28, 3 BioProjects, 5 findings
+Differences in fungal or protozoan host abundance and community composition across strains or plots may explain the lower Totiviridae concentrations.
+
+[cluster 4886] Drosophila-associated sample type
+sample variable, not causal | Z = -3.25, q = 1.69e-02, log2FC = -2.58, 5 BioProjects, 5 findings
+Fly-associated samples may have lower Totiviridae abundance because they contain fewer Totiviridae-hosting fungi or other microbes, or because sample preparation favors insect material over microbial material.
+
+[cluster 2454] Ovary tissue
+sample variable, not causal | Z = -3.24, q = 1.71e-02, log2FC = -2.36, 8 BioProjects, 8 findings
+Lower Totiviridae abundance in ovary samples may reflect less fungal or protist host material, though tissue composition and sequencing or normalization differences could also contribute.
+
+[cluster 1252] collection date
+sample variable, not causal | Z = -3.24, q = 1.72e-02, log2FC = -0.82, 9 BioProjects, 9 findings
+Seasonal or date-associated differences in sampled host communities, especially the abundance of totivirus-carrying fungi, may explain the variation in Totiviridae abundance across these projects; collection date may also mark differences in sampling or sequencing.
+
+[cluster 665] Melanoma/melanocyte sample status
+sample variable, causal | Z = -3.24, q = 1.72e-02, log2FC = -1.88, 8 BioProjects, 11 findings
+Melanoma- and melanocyte-derived samples may contain less fungal host material, leading to lower detected Totiviridae abundance; this would reflect differences in fungal communities rather than infection of human cells.
+
+[cluster 1520] Marine sediment habitat
+sample condition, not causal | Z = -3.24, q = 1.74e-02, log2FC = -2.34, 8 BioProjects, 9 findings
+Sediment habitats may support different or fewer Totiviridae-susceptible fungal and protist hosts, contributing to lower detected Totiviridae abundance; study and measurement differences could also contribute.
+
+[cluster 3090] Sample source and sequencing context
+sample variable, not causal | Z = -3.22, q = 1.80e-02, log2FC = -3.11, 5 BioProjects, 7 findings
+Across these groups, sample sources or workflows may yield relatively little fungal or protist material, the hosts commonly associated with Totiviridae, or may reduce their representation in sequencing. This could explain the lower detected abundance without implying a shared biological effect; differences in sample composition, processing, or normalization may contribute.
+
+[cluster 3877] Age
+sample variable, not causal | Z = -3.22, q = 1.81e-02, log2FC = -3.09, 4 BioProjects, 6 findings
+Exact-age groups may differ in fungal host abundance or in sample type, disease, treatment, and sequencing characteristics, producing lower detected Totiviridae abundance without age itself causing the difference.
+
+[cluster 3022] Collection date
+sample variable, not causal | Z = -3.22, q = 1.81e-02, log2FC = -2.74, 7 BioProjects, 7 findings
+Samples sharing a recorded collection date may represent a particular sampling campaign, host or sample-type composition, or processing batch; differences in Totiviridae-host abundance or detection could explain the lower measured concentrations, rather than the date itself.
+
+[cluster 2538] genotype_attrib
+sample variable, not causal | Z = -3.22, q = 1.81e-02, log2FC = -1.38, 7 BioProjects, 7 findings
+Genotype-labeled groups may differ in the abundance or permissiveness of Totiviridae-carrying fungi or other hosts, leading to differences in measured Totiviridae abundance; the associations may also reflect correlated sample or sequencing factors.
+
+[cluster 4558] ethnicity/subsistence
+sample variable, not causal | Z = -3.21, q = 1.82e-02, log2FC = -1.47, 5 BioProjects, 6 findings
+group labels may proxy differences in fungal host communities and environmental or study-related factors, which could explain variation in detected Totiviridae abundance without a direct effect of ethnicity or subsistence
+
+[cluster 8248] Bacterial species-labeled samples
+sample variable, not causal | Z = -3.21, q = 1.86e-02, log2FC = -5.38, 2 BioProjects, 2 findings
+Samples labeled as bacterial species may be bacterial isolates or simple cultures with fewer fungal or protist hosts of Totiviridae, leading to lower detected abundance than in more heterogeneous samples; study and sample-type differences may also contribute.
+
+[cluster 8422] Collection date
+sample variable, not causal | Z = -3.20, q = 1.87e-02, log2FC = -1.80, 2 BioProjects, 2 findings
+Samples collected on these dates may represent different sites, hosts, sample types, or processing batches with less fungal material or fewer totivirus-carrying fungi, leading to lower measured totiviridae abundance; the dates may be proxies rather than causes.
+
+[cluster 7203] Host genetic perturbations
+genetic perturbation, causal | Z = -3.19, q = 1.94e-02, log2FC = -4.98, 3 BioProjects, 3 findings
+Genetic disruptions affecting chromatin regulation or ribosome function may reduce host permissiveness for totivirus replication, lowering viral abundance.
+
+[cluster 4317] Host and sample background
+sample variable, not causal | Z = -3.19, q = 1.94e-02, log2FC = -2.11, 4 BioProjects, 6 findings
+Differences in Totiviridae abundance may reflect variation in the abundance of carrier fungi or protozoa, with host, strain, culture, and study metadata acting as proxies for sample composition or batch effects rather than indicating a shared direct effect on the viruses.
+
+[cluster 1849] Sample condition or source
+sample variable, not causal | Z = -3.18, q = 1.97e-02, log2FC = -4.28, 7 BioProjects, 8 findings
+The differences in Totiviridae abundance across groups may reflect varying amounts or types of co-sampled fungal hosts, rather than direct effects of the metadata attributes on the virus.
+
+[cluster 5881] Matched archive update timestamp
+other, not causal | Z = -3.18, q = 1.99e-02, log2FC = -0.49, 5 BioProjects, 5 findings
+A shared ENA/INSDC update timestamp likely marks records processed together and acts as a proxy for differences in study, host or sample composition, and sequencing workflows that affect Totiviridae detection or abundance; the timestamp itself is not a biological cause.
+
+[cluster 2268] Collection date
+sample variable, not causal | Z = -3.17, q = 2.01e-02, log2FC = -1.79, 8 BioProjects, 8 findings
+A date-defined sampling cohort may differ in host, site, sample composition, or processing batch, leading to different totiviridae abundance; the date itself is likely a proxy rather than a cause.
+
+[cluster 5393] Cell line and culture source
+sample variable, not causal | Z = -3.16, q = 2.07e-02, log2FC = -0.87, 5 BioProjects, 5 findings
+Variation in totiviridae signal may reflect differences in fungal or protist material associated with cell-line cultures, alongside study or sequencing-method differences, rather than infection of the human cells.
+
+[cluster 3268] C-labeled sample/group metadata
+sample variable, not causal | Z = -3.16, q = 2.09e-02, log2FC = -1.91, 7 BioProjects, 7 findings
+C-labeled groups may differ in fungal host abundance or community composition, or in sample processing, leading to different measured Totiviridae levels; the labels themselves need not cause the differences.
+
+[cluster 909] Sampling depth
+sample variable, causal | Z = -3.15, q = 2.14e-02, log2FC = -1.81, 8 BioProjects, 10 findings
+Depth-related environmental conditions may alter the abundance or composition of fungal and protist hosts carrying Totiviridae, thereby changing measured Totiviridae abundance.
+
+[cluster 1545] Cattle-associated metadata
+sample variable, causal | Z = -3.14, q = 2.16e-02, log2FC = -0.67, 9 BioProjects, 9 findings
+Breed, health status, and sample context may shape or reflect differences in fungal and protist communities that host Totiviridae, producing variation in measured abundance without implying that Totiviridae infect cattle directly.
+
+[cluster 1890] Tumor and sample context
+sample variable, not causal | Z = -3.14, q = 2.18e-02, log2FC = -2.10, 8 BioProjects, 8 findings
+Differences in tumor status, tissue, and sampling context may correspond to differences in fungal host abundance or composition, which could explain variation in detected Totiviridae; technical and study-level differences may also contribute.
+
+[cluster 38] Bone marrow sample type
+sample variable, causal | Z = -3.14, q = 2.20e-02, log2FC = -1.28, 19 BioProjects, 19 findings
+Bone marrow samples may contain less fungal or protist host material than comparison samples, leading to lower detected Totiviridae abundance; study and processing differences may also contribute.
+
+[cluster 4238] Collection date
+sample variable, not causal | Z = -3.13, q = 2.21e-02, log2FC = -2.20, 6 BioProjects, 6 findings
+Sampling dates may mark distinct cohorts, sites, host/sample types, or processing batches with different abundances of Totiviridae hosts (such as fungi or protists), rather than dates directly affecting Totiviridae abundance.
+
+[cluster 2924] Study and sample-processing metadata
+other, not causal | Z = -3.13, q = 2.23e-02, log2FC = -1.76, 6 BioProjects, 7 findings
+Differences in platform, experiment labels, and source labels may proxy for differences in sample composition and RNA extraction or library-preparation methods. These differences could affect the abundance of Totiviridae-host organisms or the recovery of their dsRNA, producing different measured concentrations without the metadata labels themselves causing the differences.
+
+[cluster 8135] collection_date_attrib
+sample variable, not causal | Z = -3.12, q = 2.30e-02, log2FC = -4.10, 2 BioProjects, 2 findings
+Samples labeled with these dates may belong to distinct cohorts or processing batches with less fungal host material, leading to lower measured totiviridae abundance; the dates may be proxies rather than causes.
+
+[cluster 2952] age_attrib
+sample variable, not causal | Z = -3.12, q = 2.31e-02, log2FC = -1.33, 7 BioProjects, 7 findings
+Age-associated differences in fungal host communities, potentially alongside study or measurement differences, may explain the lower Totiviridae abundance in the specified age groups.
+
+[cluster 4753] Control versus altered genotype/condition
+sample condition, causal | Z = -3.11, q = 2.33e-02, log2FC = -1.53, 6 BioProjects, 6 findings
+Genetic or experimental alterations may change host physiology or antiviral defenses, or the abundance of totivirus-hosting microbes, leading to higher Totiviridae levels than in control samples.
+
+[cluster 301] Sample depth
+sample condition, not causal | Z = -3.11, q = 2.33e-02, log2FC = -0.94, 10 BioProjects, 14 findings
+Depth-associated changes in host abundance or community composition, especially among fungi and other eukaryotic microbes, may affect Totiviridae abundance; the observed association may also reflect differences in sites, sample types, or sequencing methods.
+
+[cluster 6777] Sample metadata category
+sample variable, not causal | Z = -3.11, q = 2.33e-02, log2FC = -2.06, 3 BioProjects, 3 findings
+Differences among the metadata-defined groups may reflect differences in fungal or protist host-community composition, leading to differences in Totiviridae abundance.
+
+[cluster 3565] Wheat-associated sample type
+sample variable, causal | Z = -3.11, q = 2.33e-02, log2FC = -2.19, 7 BioProjects, 7 findings
+Wheat-associated samples may contain less biomass or fewer species of totivirus-hosting fungi than the heterogeneous comparison samples, yielding lower measured totiviridae abundance without implying direct infection of wheat.
+
+[cluster 637] Geographic location (Italy)
+sample variable, not causal | Z = -3.11, q = 2.34e-02, log2FC = -2.05, 11 BioProjects, 11 findings
+Italian-labeled samples may differ in sample type and fungal or protist host-community composition, yielding lower Totiviridae abundance; location may proxy for these differences rather than cause them.
+
+[cluster 4227] age_attrib
+sample variable, not causal | Z = -3.11, q = 2.36e-02, log2FC = -1.70, 6 BioProjects, 6 findings
+Age-associated shifts in fungi or other Totiviridae hosts could contribute to the differences in viral abundance, though study and sampling differences may also explain the pattern.
+
+[cluster 2364] Culex mosquito host identity
+sample variable, not causal | Z = -3.10, q = 2.42e-02, log2FC = -4.19, 7 BioProjects, 8 findings
+The association between Culex-labeled samples and Totiviridae abundance may reflect differences in co-sampled fungi or protists that host totiviruses, along with sample composition and study methods, rather than a direct effect of the mosquito species.
+
+[cluster 825] Genotype status
+genetic perturbation, causal | Z = -3.10, q = 2.42e-02, log2FC = -0.92, 11 BioProjects, 11 findings
+Non-wild-type genetic perturbations may alter antiviral defenses or cell physiology, making hosts more permissive to Totiviridae replication or persistence.
+
+[cluster 1993] Stool/bowel sample type
+sample variable, not causal | Z = -3.10, q = 2.43e-02, log2FC = -2.06, 8 BioProjects, 8 findings
+Stool or bowel samples may show lower Totiviridae abundance because they contain fewer compatible fungal or protist hosts, or because sample processing recovers their viral sequences less efficiently; the pattern may also reflect differences among the comparison sample types.
+
+[cluster 3291] Developmental or infection stage
+sample condition, causal | Z = -3.09, q = 2.44e-02, log2FC = -2.12, 7 BioProjects, 7 findings
+Stage-related physiological or microbial-community changes may alter the abundance of fungal or protist hosts carrying Totiviridae, producing the observed differences in viral abundance.
+
+[cluster 3056] Gansu-associated geographic location
+sample variable, not causal | Z = -3.09, q = 2.46e-02, log2FC = -4.38, 6 BioProjects, 7 findings
+Gansu-tagged samples may have lower totiviridae abundance because they contain fewer or different fungal or protist hosts; differences in sample type and sequencing or processing may also contribute, so location itself is not established as causal.
+
+[cluster 5007] Study-specific sample metadata
+sample variable, not causal | Z = -3.09, q = 2.46e-02, log2FC = -3.17, 5 BioProjects, 5 findings
+These metadata labels likely mark distinct cohorts, sample types, host communities, or processing workflows; differences in fungal hosts and/or viral recovery could explain the lower measured totiviridae abundance, rather than the labels themselves causing it.
+
+[cluster 926] Mouse cohort characteristics
+sample variable, not causal | Z = -3.09, q = 2.47e-02, log2FC = -2.19, 8 BioProjects, 10 findings
+A plausible shared explanation is that the mouse cohorts differ in their fungal communities or in sampling and sequencing context, changing the abundance of Totiviridae-carrying fungi represented in the reads rather than indicating direct infection of mice. The findings are observational and do not establish that mouse strain, age, or sex causes the differences.
+
+[cluster 500] Tissue type (shoot-related vs. other)
+sample variable, causal | Z = -3.09, q = 2.47e-02, log2FC = -1.61, 12 BioProjects, 12 findings
+Shoot-related samples may contain less fungal or protist host biomass, leading to lower measured Totiviridae abundance.
+
+[cluster 303] Macrophage sample type
+sample variable, not causal | Z = -3.08, q = 2.53e-02, log2FC = -1.57, 11 BioProjects, 14 findings
+Totiviridae signal may largely reflect fungal or other eukaryotic host material in the sequenced samples, so differences across macrophage sample types could arise from variation in microbial carryover, culture conditions, or sample processing rather than infection of macrophages.
+
+[cluster 7032] collection date
+sample variable, not causal | Z = -3.08, q = 2.53e-02, log2FC = -2.21, 3 BioProjects, 3 findings
+Samples collected on these dates may belong to distinct cohorts that differ in host communities or sampling and sequencing procedures, producing differences in Totiviridae abundance; the dates themselves may not be causal.
+
+[cluster 2686] replicate_attrib (biological_replicate_attrib)
+sample variable, not causal | Z = -3.08, q = 2.53e-02, log2FC = -0.09, 7 BioProjects, 7 findings
+Replicate labels may proxy differences in host abundance or infection, sample composition, or processing and sequencing batch; these study-specific differences could explain the varying Totiviridae means without a causal effect of the replicate label.
+
+[cluster 7805] Conditional Ycg1 depletion genotype
+genetic perturbation, causal | Z = -3.07, q = 2.54e-02, log2FC = -1.13, 2 BioProjects, 2 findings
+Conditional depletion of the condensin subunit Ycg1 may alter host cell physiology in ways that reduce totivirus replication or persistence.
+
+[cluster 2492] Collection date
+sample variable, not causal | Z = -3.06, q = 2.63e-02, log2FC = -3.39, 6 BioProjects, 7 findings
+Samples collected on these dates may belong to distinct cohorts or processing batches that differ in fungal-host abundance or composition, leading to different measured Totiviridae concentrations; the dates are likely proxies rather than causes.
+
+[cluster 236] Embryonic developmental stage
+sample variable, causal | Z = -3.06, q = 2.63e-02, log2FC = -1.82, 13 BioProjects, 14 findings
+Embryonic samples may contain less material from fungi or other eukaryotic hosts of Totiviridae, leading to lower measured viral abundance; differences in tissue, study, or sequencing may also contribute.
+
+[cluster 212] HeLa cell-line sample status
+sample variable, not causal | Z = -3.04, q = 2.73e-02, log2FC = -2.01, 12 BioProjects, 14 findings
+HeLa-labeled samples may have lower Totiviridae abundance because they contain less fungal or protist material, which can carry these viruses, than the more heterogeneous comparison samples; sequencing and normalization differences may also contribute.
+
+[cluster 237] liver tissue
+sample variable, causal | Z = -3.04, q = 2.77e-02, log2FC = -1.31, 14 BioProjects, 14 findings
+Liver samples may contain fewer Totiviridae-carrying fungi or protists, resulting in lower detected Totiviridae abundance; study and sequencing differences could also contribute.
+
+[cluster 6094] isolate_attrib
+sample variable, not causal | Z = -3.03, q = 2.79e-02, log2FC = -1.90, 2 BioProjects, 4 findings
+Differences among host isolates may affect Totiviridae susceptibility or replication, contributing to lower abundance in the identified isolates; the observed associations may also reflect confounding factors.
+
+[cluster 4926] Differentiation state
+sample condition, causal | Z = -3.03, q = 2.79e-02, log2FC = -1.53, 5 BioProjects, 5 findings
+Differentiation may alter the abundance or activity of fungal or protist hosts carrying Totiviridae, leading to lower measured viral abundance; this remains a testable hypothesis rather than an established cause.
+
+[cluster 7465] Wellcome Sanger Institute-associated metadata
+other, not causal | Z = -3.03, q = 2.79e-02, log2FC = -4.46, 2 BioProjects, 2 findings
+Lower Totiviridae abundance may reflect differences in sampled hosts and sequencing workflows—such as less fungal or protozoan material or methods less likely to detect these viruses—rather than an effect of the institute itself.
+
+[cluster 3267] Floral/bud tissue or developmental stage
+sample variable, causal | Z = -3.03, q = 2.81e-02, log2FC = -1.94, 6 BioProjects, 7 findings
+Floral and bud samples may contain less totivirus-carrying fungal host biomass, leading to lower measured totiviridae abundance.
+
+[cluster 6195] HUES stem-cell culture context
+sample condition, not causal | Z = -3.02, q = 2.85e-02, log2FC = -1.58, 2 BioProjects, 4 findings
+HUES human embryonic stem-cell samples may have less associated fungal or protist material than comparison samples, yielding fewer Totiviridae reads; this could reflect culture or processing differences rather than a direct effect on human cells.
+
+[cluster 362] Geographic-coordinate metadata availability
+other, not causal | Z = -3.02, q = 2.85e-02, log2FC = -1.36, 13 BioProjects, 13 findings
+Missing or recorded coordinates may mark differences in study design, sample source, host composition, or sequencing and reporting practices; these factors could explain variation in Totiviridae abundance, rather than coordinate availability itself affecting abundance.
+
+[cluster 1117] T-cell identity and sorting status
+sample variable, not causal | Z = -3.02, q = 2.87e-02, log2FC = -1.84, 10 BioProjects, 10 findings
+Purified or T-cell-enriched samples may contain less co-isolated fungal or other microbial material that carries Totiviridae, so their measured Totiviridae signal differs from that of other sample types; this reflects sample composition rather than infection of, or a causal effect by, T cells.
+
+[cluster 5317] subject/host subject ID
+sample variable, not causal | Z = -3.02, q = 2.89e-02, log2FC = -1.66, 4 BioProjects, 5 findings
+Subject-specific differences in fungal host abundance or composition may explain the lower Totiviridae levels observed in samples associated with particular subject IDs; the IDs may also correlate with sample or sequencing factors.
+
+[cluster 5084] Bird host species
+sample variable, not causal | Z = -3.00, q = 3.01e-02, log2FC = -3.40, 3 BioProjects, 5 findings
+Samples from the specified bird hosts may contain fewer or different totivirus-bearing fungi or protists because host-associated diet, habitat, or gut ecology shapes the microbial communities present; the signal need not reflect infection of the birds themselves.
+
+[cluster 865] Sampling depth
+sample condition, causal | Z = -3.00, q = 3.01e-02, log2FC = -2.40, 9 BioProjects, 11 findings
+Depth-related environmental conditions may alter the abundance or composition of fungal and protist hosts, thereby affecting Totiviridae abundance across samples.
+
+[cluster 3651] Thorax tissue
+sample variable, causal | Z = -3.00, q = 3.01e-02, log2FC = -0.93, 7 BioProjects, 7 findings
+Tissues sampled from the thorax may contain fewer Totiviridae-carrying fungi or protozoa, leading to lower measured Totiviridae abundance than in other tissues.
+
+[cluster 1326] Sequencing/processing batch
+sample variable, not causal | Z = -3.00, q = 3.01e-02, log2FC = -0.33, 9 BioProjects, 9 findings
+Batch labels may track differences in sample composition and processing that affect measured Totiviridae abundance, explaining the varying directions across projects.
+
+[cluster 7325] host genotype/donor metadata
+sample variable, not causal | Z = -2.98, q = 3.15e-02, log2FC = -3.22, 3 BioProjects, 3 findings
+These metadata groups may mark sample contexts with fewer or less abundant totivirus-hosting fungi or protists, leading to lower measured Totiviridae abundance; the labels may be proxies for those contexts rather than direct causes.
+
+[cluster 3200] Pericarp tissue
+sample variable, not causal | Z = -2.98, q = 3.17e-02, log2FC = -1.08, 7 BioProjects, 7 findings
+Pericarp samples may differ from other tissues in the abundance or composition of Totiviridae-hosting fungi, which could contribute to the observed differences in Totiviridae abundance across studies.
+
+[cluster 699] Metagenome-related sample annotation
+sample variable, not causal | Z = -2.98, q = 3.20e-02, log2FC = -0.72, 9 BioProjects, 11 findings
+Metagenome-labeled samples may differ in Totiviridae abundance because their host composition and sample processing affect how much host-associated viral material is present or detected; the direction can vary between studies.
+
+[cluster 91] genotype status
+genetic perturbation, causal | Z = -2.98, q = 3.20e-02, log2FC = -1.05, 17 BioProjects, 17 findings
+Some non-wild-type genetic backgrounds may alter antiviral defenses or cell physiology, making hosts more permissive to Totiviridae persistence or accumulation; the pooled group differences may also reflect confounding.
+
+[cluster 5541] Patient/sample group
+sample variable, causal | Z = -2.98, q = 3.20e-02, log2FC = -2.55, 4 BioProjects, 5 findings
+Patient-associated differences in the abundance or composition of fungal hosts could cause the observed differences in Totiviridae abundance.
+
+[cluster 4314] collection date
+sample variable, not causal | Z = -2.97, q = 3.27e-02, log2FC = -1.94, 6 BioProjects, 6 findings
+These collection dates may mark sample cohorts with different fungal or protist host communities, or different study and sequencing batches, leading to lower detected totiviridae abundance; the dates themselves are unlikely to be causal.
+
+[cluster 2670] Collection or diagnosis date
+sample variable, not causal | Z = -2.96, q = 3.30e-02, log2FC = -4.40, 6 BioProjects, 7 findings
+These date-defined groups may represent different sampling cohorts, host or sample-type compositions, or processing and sequencing batches, which could alter measured Totiviridae abundance; the dates are likely proxies rather than causes.
+
+[cluster 4720] Collection date
+sample variable, not causal | Z = -2.96, q = 3.30e-02, log2FC = -0.62, 6 BioProjects, 6 findings
+Across studies, the specified dates may mark cohorts differing in host composition, location, sample type, season, or processing batch, leading to lower measured Totiviridae abundance without a direct effect of the dates themselves.
+
+[cluster 671] Study-specific sample attributes
+sample variable, not causal | Z = -2.95, q = 3.44e-02, log2FC = -1.14, 8 BioProjects, 11 findings
+Across these unrelated metadata groups, Totiviridae differences may reflect varying fungal-associated material, sample composition, or processing and sequencing effects rather than direct effects of the listed mammalian conditions.
+
+[cluster 3079] age/developmental stage
+sample variable, not causal | Z = -2.95, q = 3.44e-02, log2FC = -1.05, 7 BioProjects, 7 findings
+Age or developmental stage may be associated with differences in Totiviridae abundance through changes in the abundance or composition of fungal hosts carrying these viruses; the findings do not establish a causal effect.
+
+[cluster 2084] Sampling timepoint
+sample condition, causal | Z = -2.94, q = 3.49e-02, log2FC = -1.24, 8 BioProjects, 8 findings
+Earlier or baseline samples may have lower Totiviridae abundance because their fungal or protist hosts have not yet increased or accumulated infections; later sampling may capture more abundant hosts and therefore more Totiviridae.
+
+[cluster 2963] RNA library preparation and fragment selection
+other, not causal | Z = -2.94, q = 3.49e-02, log2FC = -2.66, 3 BioProjects, 7 findings
+Differences in library preparation and RNA size selection may alter how efficiently totiviridae RNA is captured and detected, creating apparent abundance differences; the metadata labels may also correlate with host or sample composition.
+
+[cluster 5381] Metadata update timestamp
+other, not causal | Z = -2.94, q = 3.49e-02, log2FC = -2.39, 5 BioProjects, 5 findings
+Shared archive-update timestamps likely identify batches of records or studies with different sample composition or sequencing methods, including differences in fungal material, rather than a biological condition that directly affects Totiviridae abundance.
+
+[cluster 5369] Plate/batch metadata
+other, not causal | Z = -2.94, q = 3.49e-02, log2FC = -3.40, 5 BioProjects, 5 findings
+The recurring differences may reflect plate-associated sample composition or technical batch effects—such as extraction or sequencing efficiency—that alter measured Totiviridae abundance rather than a direct biological effect of the plate label.
+
+[cluster 7204] Sample source and viral-target metadata
+sample variable, not causal | Z = -2.94, q = 3.51e-02, log2FC = -2.96, 2 BioProjects, 3 findings
+The groups may differ in host composition and sequencing or sample-preparation focus: plant-virus-targeted samples may contain fewer Totiviridae-carrying fungi or protists, or yield lower relative Totiviridae measurements, while the cultivar-location group may reflect local or technical differences. These associations need not result from the named viruses or cultivar causing a change in Totiviridae.
+
+[cluster 1532] INSDC last-update timestamp
+other, not causal | Z = -2.93, q = 3.56e-02, log2FC = -1.54, 9 BioProjects, 9 findings
+These timestamps likely mark record-update or submission batches that differ in study composition, sample types, hosts, or sequencing and processing methods; those differences could explain the Totiviridae abundance patterns, rather than the timestamps having a biological effect.
+
+[cluster 7573] INSDC last-update timestamp
+other, not causal | Z = -2.93, q = 3.57e-02, log2FC = -1.37, 2 BioProjects, 2 findings
+The timestamps likely identify different SRA submission or update batches that differ in study, sample type, host, or sequencing and processing methods; these differences could explain the lower Totiviridae abundance without the timestamps themselves having a biological effect.
+
+[cluster 80] Root-associated sample type
+sample condition, causal | Z = -2.93, q = 3.57e-02, log2FC = -1.16, 17 BioProjects, 17 findings
+Root-associated conditions may favor fungal communities with fewer Totiviridae-carrying hosts, leading indirectly to lower measured Totiviridae abundance; study and measurement differences may also contribute.
+
+[cluster 6898] Peripheral blood sample type
+sample variable, not causal | Z = -2.93, q = 3.58e-02, log2FC = -2.00, 3 BioProjects, 3 findings
+Peripheral-blood samples may have lower totiviridae abundance because they contain less totivirus-carrying fungal material; differences in sample composition or processing could also contribute.
+
+[cluster 7138] Medulloblastoma/DAOY sample status
+sample condition, not causal | Z = -2.93, q = 3.58e-02, log2FC = -0.97, 3 BioProjects, 3 findings
+Lower totiviridae abundance may reflect fewer totivirus-carrying fungal or other microbial hosts in medulloblastoma-associated samples and DAOY cell-line preparations, rather than a direct effect on tumor cells.
+
+[cluster 1862] Collection date
+sample variable, not causal | Z = -2.93, q = 3.59e-02, log2FC = -2.73, 7 BioProjects, 8 findings
+Sampling dates may mark different cohorts or technical batches with differing abundance of Totiviridae hosts, such as fungi or protozoa, leading to the observed differences in viral abundance.
+
+[cluster 2498] Genetic perturbation status
+genetic perturbation, causal | Z = -2.92, q = 3.66e-02, log2FC = -1.86, 4 BioProjects, 7 findings
+Diverse genetic perturbations may indirectly reduce the abundance of Totiviridae-hosting fungi or other eukaryotic material in the samples, lowering the measured Totiviridae signal rather than directly affecting the viruses.
+
+[cluster 4132] Study-specific sample group labels
+sample variable, causal | Z = -2.92, q = 3.67e-02, log2FC = -1.60, 4 BioProjects, 6 findings
+Across these groups, lower totiviridae abundance may be caused by lower abundance of fungi or protists that host totiviruses, or lower viral loads in those hosts.
+
+[cluster 3095] Rice-associated samples
+sample condition, causal | Z = -2.91, q = 3.71e-02, log2FC = -1.14, 6 BioProjects, 7 findings
+Rice-associated conditions may support fewer or less abundant fungi or other eukaryotic hosts carrying Totiviridae, indirectly resulting in lower detected Totiviridae abundance.
+
+[cluster 3674] Cas9/genotype-related status
+genetic perturbation, not causal | Z = -2.91, q = 3.72e-02, log2FC = -1.62, 4 BioProjects, 6 findings
+Differences in Totiviridae abundance likely reflect variation in fungal or protist host abundance and sample composition across these groups, rather than a direct effect of Cas9 or genotype status.
+
+[cluster 428] Recorded sex
+sample variable, causal | Z = -2.91, q = 3.74e-02, log2FC = -1.27, 12 BioProjects, 12 findings
+Sex-associated physiological differences may alter the abundance or composition of fungal hosts, indirectly affecting Totiviridae abundance in samples.
+
+[cluster 3438] Host composition and sample processing
+sample variable, not causal | Z = -2.91, q = 3.74e-02, log2FC = -1.79, 6 BioProjects, 7 findings
+Totiviridae abundance may vary because the samples differ in the amount and identity of fungal or other eukaryotic host material retained or enriched; the metadata may therefore reflect sample composition and workflow differences rather than a direct effect of any one recorded attribute.
+
+[cluster 1142] Hematopoietic progenitor cell identity
+sample variable, not causal | Z = -2.91, q = 3.74e-02, log2FC = -2.32, 9 BioProjects, 10 findings
+Progenitor-cell samples may differ in co-isolated fungal or protist material, which could alter the measured Totiviridae signal without indicating infection of the progenitor cells.
+
+[cluster 4328] Study-specific sample/experimental metadata groups
+sample variable, not causal | Z = -2.90, q = 3.74e-02, log2FC = -3.31, 4 BioProjects, 6 findings
+These metadata groups may mark differences in sample composition, especially the abundance or types of fungal hosts, or differences in sample processing and sequencing that affect measured Totiviridae abundance.
+
+[cluster 619] Liver tissue
+sample variable, not causal | Z = -2.88, q = 3.94e-02, log2FC = -1.08, 12 BioProjects, 12 findings
+Liver samples may contain fewer Totiviridae-hosting fungi or protozoa than other sample types, leading to lower detected Totiviridae abundance.
+
+[cluster 8514] Penguin-associated Antarctic sampling
+sample condition, causal | Z = -2.88, q = 3.94e-02, log2FC = -5.11, 2 BioProjects, 2 findings
+Antarctic penguin-associated environments may contain fewer suitable fungal or protist hosts for Totiviridae, leading to lower viral abundance in these samples.
+
+[cluster 3562] Differentiation stage/day
+sample condition, causal | Z = -2.88, q = 3.95e-02, log2FC = -0.91, 6 BioProjects, 7 findings
+Differentiation-associated culture changes may alter the abundance or activity of Totiviridae-hosting fungi or other eukaryotic microbes, changing measured Totiviridae abundance.
+
+[cluster 2501] Geographic sampling location
+sample variable, causal | Z = -2.88, q = 3.96e-02, log2FC = -2.17, 7 BioProjects, 7 findings
+Local environmental conditions at the sampled locations may shape the abundance or composition of totiviridae-hosting fungi and protists, leading to lower totiviridae abundance.
+
+[cluster 7051] Yeast strain background
+sample variable, causal | Z = -2.88, q = 3.98e-02, log2FC = -0.60, 3 BioProjects, 3 findings
+Differences in yeast strain genetic backgrounds may alter host factors that support totiviridae persistence or replication, leading to lower viral abundance in the specified strains.
+
+[cluster 67] Fish-associated sample identity
+sample variable, causal | Z = -2.87, q = 4.03e-02, log2FC = -2.42, 11 BioProjects, 18 findings
+Fish-associated samples may contain less Totiviridae-hosting fungal or protist material, resulting in lower detected Totiviridae abundance; differences in tissue, sampling, or processing may also contribute.
+
+[cluster 6266] sex-associated status
+sample variable, causal | Z = -2.87, q = 4.07e-02, log2FC = -1.06, 4 BioProjects, 4 findings
+Male-associated biological differences may alter the abundance of fungal hosts carrying Totiviridae, lowering measured viral abundance; study and sample differences could also contribute.
+
+[cluster 4222] sex
+sample variable, not causal | Z = -2.87, q = 4.07e-02, log2FC = -1.18, 6 BioProjects, 6 findings
+Sex-associated differences in fungal or protist communities may alter the abundance of Totiviridae-carrying hosts, producing the observed differences in viral signal; this association may also reflect confounding by sample type or study.
+
+[cluster 2582] Yeast genotype and growth state
+genetic perturbation, causal | Z = -2.87, q = 4.07e-02, log2FC = -2.59, 6 BioProjects, 7 findings
+Variation in yeast genetic background, especially ribosome-related changes, and growth state may alter totivirus maintenance or replication, while also affecting relative viral RNA abundance.
+
+[cluster 594] replicate status
+sample variable, not causal | Z = -2.87, q = 4.07e-02, log2FC = -1.22, 11 BioProjects, 12 findings
+Replicate-labeled groups may differ in fungal host abundance or composition, or in processing and sequencing factors, which could explain their differing totiviridae levels; the replicate label itself is not necessarily causal.
+
+[cluster 27] Heart tissue or heart-derived sample
+sample variable, not causal | Z = -2.86, q = 4.10e-02, log2FC = -1.78, 16 BioProjects, 20 findings
+Heart-derived samples may contain fewer Totiviridae-hosting fungi or protists, or differ in microbial content and processing, leading to lower detected Totiviridae abundance; the pattern may reflect sample composition or study effects rather than a direct effect of heart tissue.
+
+[cluster 701] age_attrib
+sample variable, causal | Z = -2.86, q = 4.10e-02, log2FC = -3.80, 10 BioProjects, 11 findings
+Samples recorded as ages 26–28 may contain fewer Totiviridae-host fungi or protists, leading to lower measured Totiviridae abundance; age may also proxy for cohort or sample-type differences.
+
+[cluster 2327] sampling timepoint
+sample condition, causal | Z = -2.86, q = 4.13e-02, log2FC = -0.86, 8 BioProjects, 8 findings
+Temporal changes in the abundance or activity of Totiviridae host organisms may cause corresponding changes in measured Totiviridae abundance across sampling stages.
+
+[cluster 421] Primate-associated sample metadata
+sample variable, not causal | Z = -2.86, q = 4.13e-02, log2FC = -0.77, 12 BioProjects, 12 findings
+The lower Totiviridae signals in many primate-associated groups may reflect differences in sample type, study, sequencing, and fungal or protist material carried into samples, rather than a direct effect of primate identity.
+
+[cluster 32] Root tissue
+sample variable, causal | Z = -2.85, q = 4.18e-02, log2FC = -1.00, 19 BioProjects, 19 findings
+Root-associated samples may differ in abundance and composition of Totiviridae-carrying fungi or other microbial hosts, which could cause differences in measured Totiviridae abundance; whole-root processing may retain more of these hosts.
+
+[cluster 4174] Study-specific sample metadata
+sample variable, not causal | Z = -2.85, q = 4.18e-02, log2FC = -1.19, 6 BioProjects, 6 findings
+The differing metadata labels may proxy for variation in fungal or other microbial host abundance, sample composition, or sequencing and processing conditions, which could alter measured totiviridae abundance without a shared direct biological effect.
+
+[cluster 2741] Host genotype (WT vs non-WT)
+genetic perturbation, causal | Z = -2.85, q = 4.21e-02, log2FC = -1.76, 7 BioProjects, 7 findings
+Non-WT genetic states may impair host antiviral defenses or cellular regulation, making cells more permissive to Totiviridae replication or persistence.
+
+[cluster 3233] animal_id_attrib
+sample variable, causal | Z = -2.85, q = 4.22e-02, log2FC = -1.99, 4 BioProjects, 7 findings
+Animal-specific differences in fungal or protist communities, such as fewer Totiviridae-hosting microbes, may cause the lower Totiviridae abundance observed in samples from the identified animals.
+
+[cluster 5939] February collection date
+collection condition, causal | Z = -2.85, q = 4.24e-02, log2FC = -2.28, 4 BioProjects, 4 findings
+Seasonal conditions may reduce or shift the abundance of fungi and other Totiviridae hosts, indirectly lowering viral abundance in February samples.
+
+[cluster 4057] Sample metadata strata
+sample variable, not causal | Z = -2.84, q = 4.26e-02, log2FC = -0.95, 6 BioProjects, 6 findings
+Differences in totiviridae abundance may reflect variation in fungal host abundance or community composition, alongside sample type or study/batch effects, rather than direct effects of the disparate metadata labels.
+
+[cluster 4398] Poplar sample context
+sample variable, not causal | Z = -2.84, q = 4.26e-02, log2FC = -3.04, 4 BioProjects, 6 findings
+Poplar species, tissue, genotype, or growth context may be associated with different fungal communities or fungal biomass, leading to differences in fungi-associated Totiviridae abundance; study and sequencing factors could also contribute.
+
+[cluster 5215] CK versus non-CK treatment condition
+sample condition, causal | Z = -2.84, q = 4.29e-02, log2FC = -0.58, 5 BioProjects, 5 findings
+Non-CK treatments may indirectly increase Totiviridae abundance by favoring fungal hosts that carry these viruses or promoting viral replication within those hosts.
+
+[cluster 4965] Substantia nigra tissue or brain region
+sample variable, not causal | Z = -2.84, q = 4.29e-02, log2FC = -2.18, 3 BioProjects, 5 findings
+Substantia nigra samples may contain less fungal or other microbial material that carries Totiviridae, or a different host community with fewer Totiviridae-infected organisms, resulting in lower detected abundance; study and sequencing differences could also contribute.
+
+[cluster 3692] Sampling location and local environment
+sample condition, causal | Z = -2.84, q = 4.31e-02, log2FC = -2.56, 6 BioProjects, 6 findings
+Geographic and landscape conditions may shape communities of fungal or other Totiviridae hosts, leading to differences in the abundance of infected hosts and thus measured Totiviridae abundance.
+
+[cluster 5432] Population/race metadata
+sample variable, not causal | Z = -2.82, q = 4.45e-02, log2FC = -0.93, 4 BioProjects, 5 findings
+Differences in totiviridae abundance may reflect variation in fungal communities and sample or study composition associated with population labels, rather than an effect of race or ancestry itself.
+
+[cluster 6344] collection_date_attrib
+sample variable, not causal | Z = -2.82, q = 4.45e-02, log2FC = -5.35, 4 BioProjects, 4 findings
+Samples collected on these dates may belong to cohorts with less fungal biomass or fewer totivirus-hosting fungi, or may share sampling or sequencing-batch differences; the dates may therefore mark these underlying differences rather than cause lower totiviridae abundance.
+
+[cluster 517] RNA sequencing/library-preparation protocol
+other, not causal | Z = -2.82, q = 4.45e-02, log2FC = -2.69, 8 BioProjects, 12 findings
+Protocols that enrich for host mRNA, small RNA, or selected RNA complexes may underrepresent Totiviridae double-stranded RNA, lowering its measured abundance relative to broader RNA-capture methods.
+
+[cluster 551] Brain anatomical region or tissue source
+sample variable, not causal | Z = -2.82, q = 4.45e-02, log2FC = -1.44, 12 BioProjects, 12 findings
+Regional differences in fungal or protist host abundance, along with differences in sample composition, may explain variation in detected totiviridae across brain-tissue samples; study and sequencing effects may also contribute.
+
+[cluster 620] Sampling depth
+sample variable, not causal | Z = -2.82, q = 4.46e-02, log2FC = -1.05, 11 BioProjects, 12 findings
+Depth-associated changes in the abundance or composition of Totiviridae hosts, such as fungi or protists, may explain the differences in Totiviridae abundance across samples.
+
+[cluster 114] Kidney tissue/source
+sample variable, not causal | Z = -2.81, q = 4.56e-02, log2FC = -1.06, 15 BioProjects, 16 findings
+Kidney-related samples may differ in their abundance of totivirus-carrying fungi or protists, leading to study-specific differences in detected Totiviridae; the association need not reflect direct infection of kidney cells or a kidney-caused effect.
+
+[cluster 7359] Host genotype/isolate
+sample variable, not causal | Z = -2.81, q = 4.56e-02, log2FC = -0.86, 3 BioProjects, 3 findings
+These labels may mark samples with fewer Totiviridae-carrying fungi or other permissive hosts, leading to lower observed abundance; the association may also reflect other sample differences.
+
+[cluster 191] Intestinal tissue or region
+sample variable, not causal | Z = -2.80, q = 4.59e-02, log2FC = -1.48, 14 BioProjects, 15 findings
+Intestinal site may be associated with differences in the abundance or composition of Totiviridae-hosting fungi and protists, causing site-dependent viral abundance; the direction may vary with the specific site and sample context.
+
+[cluster 1735] Developmental-stage annotation status
+sample variable, not causal | Z = -2.80, q = 4.69e-02, log2FC = -1.91, 8 BioProjects, 8 findings
+Recorded developmental-stage metadata may mark a different mix of hosts, tissues, or studies, including samples with more totivirus-carrying fungi or other hosts; this could explain the higher Totiviridae abundance without developmental-stage annotation itself causing it.
+
+[cluster 1811] SRA metadata timestamp batch
+other, not causal | Z = -2.79, q = 4.71e-02, log2FC = -1.24, 8 BioProjects, 8 findings
+Timestamp attributes likely identify records submitted or updated together, grouping samples by study, host, sample type, or sequencing and processing methods; these differences may explain the abundance associations, with the timestamps acting as proxies rather than causes.
+
+[cluster 1866] Age (age_attrib)
+sample variable, not causal | Z = -2.79, q = 4.73e-02, log2FC = -2.00, 8 BioProjects, 8 findings
+Age-associated differences in fungal or other eukaryotic host communities may lead to lower Totiviridae abundance in samples at the recorded ages; study, sample-type, or sequencing differences could also account for the pattern.
+
+[cluster 1352] Control versus non-control status
+sample condition, not causal | Z = -2.79, q = 4.75e-02, log2FC = -0.82, 9 BioProjects, 9 findings
+Across these studies, non-control groups may differ from controls in fungal abundance or community composition, leading to differences in Totiviridae carried by fungi; the pattern may also reflect study or measurement differences rather than a shared causal effect.
+
+[cluster 3115] Developmental stage/age
+sample variable, causal | Z = -2.79, q = 4.79e-02, log2FC = -2.27, 6 BioProjects, 7 findings
+Developmental stage and tissue context may change the amount of fungal-associated material in samples, causing Totiviridae read abundance to vary without indicating infection of the animal.
+
+[cluster 4717] Genotype or strain
+genetic perturbation, causal | Z = -2.78, q = 4.85e-02, log2FC = -0.44, 6 BioProjects, 6 findings
+Genetic differences may indirectly alter the host environment and fungal community, changing the abundance of totivirus-carrying fungi and thus the measured Totiviridae signal.
+
+[cluster 4963] Study-specific sample metadata group
+sample variable, not causal | Z = -2.78, q = 4.89e-02, log2FC = -1.96, 4 BioProjects, 5 findings
+Lower Totiviridae abundance in the specified groups may reflect lower abundance of their fungal or protist hosts, rather than a direct effect of the metadata attribute; sampling and sequencing differences could also contribute.
+
+[cluster 4544] Metadata-defined sample groups
+sample variable, not causal | Z = -2.78, q = 4.89e-02, log2FC = -3.65, 5 BioProjects, 6 findings
+Differences in Totiviridae abundance may reflect differences in the abundance or composition of fungal and protist hosts across sample groups, as well as correlated study or sequencing factors, rather than a direct effect of the metadata labels.
+
+[cluster 1510] age
+sample variable, not causal | Z = -2.78, q = 4.90e-02, log2FC = -1.73, 9 BioProjects, 9 findings
+Age-associated differences in fungal communities may alter the abundance of Totiviridae-host fungi, contributing to the observed differences in Totiviridae abundance; study and sample characteristics may also confound the associations.
+
+[cluster 1324] Sample metadata group
+sample variable, not causal | Z = -2.77, q = 4.91e-02, log2FC = -1.85, 9 BioProjects, 9 findings
+Samples in the flagged metadata groups may contain less fungal material or fewer Totiviridae-hosting fungi, or may differ in sample type or processing; these factors could explain their lower Totiviridae abundance without the metadata labels themselves being causal.
+
+[cluster 4750] Tissue and sample source
+sample variable, not causal | Z = -2.77, q = 4.94e-02, log2FC = -1.52, 6 BioProjects, 6 findings
+The lower Totiviridae signal in these groups may reflect differences in tissue composition or amounts of fungal and other eukaryotic host material, rather than a direct effect on the viruses; study and processing differences could also contribute.
+
+[cluster 4589] ENA/INSDC record update timestamp
+other, not causal | Z = -2.77, q = 4.95e-02, log2FC = -0.62, 6 BioProjects, 6 findings
+The shared archive-update timestamp likely identifies submission or processing batches that differ in study provenance, sample composition, or sequencing methods; these differences may explain the abundance patterns, while the timestamp itself is not a biological exposure.
+
+[cluster 2270] Age/developmental stage
+sample variable, not causal | Z = -2.77, q = 4.97e-02, log2FC = -1.04, 7 BioProjects, 8 findings
+Age-related changes in diet and microbiome composition may alter the abundance of fungal or other microbial hosts of Totiviridae, contributing to the observed differences in viral abundance.
+
+[cluster 2128] Host sex
+sample variable, causal | Z = -2.77, q = 4.99e-02, log2FC = -1.32, 8 BioProjects, 8 findings
+Sex-associated biological differences may alter fungal or protist host communities, indirectly changing Totiviridae abundance; the observed association could also reflect sample or study differences.
+
+[cluster 7653] Host identity/lineage
+sample variable, causal | Z = -2.77, q = 4.99e-02, log2FC = -1.06, 2 BioProjects, 2 findings
+Host-associated differences in fungal communities may mean fewer Totiviridae-host fungi, or fewer infected host strains, in the groups with lower Totiviridae abundance.
