@@ -1,0 +1,16 @@
+step,stage,unit,n_in,n_kept,n_dropped,dropped_label,main_path,script,note
+1,Findings with a usable effect size,findings,85326,60723,24603,"|Cohen's d| < 0.2, or undefined because the pooled standard deviation is zero",true,generate_hypotheses.ipynb,
+2,Findings with a hypothesis,findings,60723,60722,1,LLM request failed and left an empty response,true,generate_hypotheses.ipynb,"empty responses stay in the table and are still embedded, so nothing is removed here"
+3,Candidate pairs from embedding,pairs,182169,182169,0,,false,embed_findings.ipynb,60723 findings x BLOCKING_PARAM 3 nearest neighbours
+4,Pairs judged related,pairs,182169,92218,89951,LLM judged the two findings unrelated,false,link_findings.ipynb,
+5,Related pairs parsed,pairs,92218,92208,10,response was not a clear Yes or No,false,link_findings.ipynb,
+6,Unique undirected edges,pairs,92208,78176,14032,"the same pair in both directions, or a finding paired with itself",false,leiden_clustering.ipynb,
+7,Findings in a multi-finding cluster,findings,60723,53929,6794,"no related pairs, so the finding is its own cluster",true,leiden_clustering.ipynb,
+8,Multi-finding clusters,clusters,15390,8596,6794,"singleton cluster, nothing to combine",true,leiden_clustering.ipynb,"the unit changes here, from findings to the clusters they group into"
+9,Cluster hypotheses parsed,clusters,8596,8550,46,response empty or not parseable as four tab separated fields,false,cluster_hypotheses.ipynb,"44 empty responses, 2 missing a tab; this annotates clusters and does not filter them"
+10,Clusters scored,clusters,8596,8516,80,"every finding dropped as a mirror pair, leaving nothing to combine",true,cluster_significance.ipynb,2193 mirrored findings dropped in total
+11,Clusters testable across studies,clusters,8516,7769,747,"spans a single BioProject, so it gets no q-value",true,cluster_significance.ipynb,
+12,Clusters passing FDR,clusters,7769,885,6884,BH q-value >= 0.05,true,cluster_significance.ipynb,
+13,Clusters consistent across studies,clusters,885,548,337,"heterogeneity p <= 0.05, the BioProjects disagree more than chance",true,volcano_plot.ipynb,
+14,Clusters whose BioProjects agree,clusters,548,536,12,direction consistency <= 0.8 across the BioProject means,true,volcano_plot.ipynb,
+15,Significant clusters,clusters,536,517,19,"finding consistency <= 0.8, the findings inside the cluster disagree",true,volcano_plot.ipynb,
