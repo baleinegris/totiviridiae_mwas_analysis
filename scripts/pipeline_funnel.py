@@ -11,12 +11,15 @@ significant clusters lives in one CSV. Each notebook calls `record(...)` as it a
 
 `record` upserts on `step`, so re-running one notebook refreshes only its own rows and leaves the rest alone.
 
+Each virus family keeps its own funnel, in outputs/<dataset>/pipeline_funnel.csv. `record` writes to whichever
+dataset is current, so a notebook that called `use(...)` from dataset.py at the top needs nothing more here.
+
 Running this file instead rebuilds every row from the saved parquet files, without re-running any of the LLM
 steps. Use it after a full pipeline run, or to fill in the funnel for a run whose notebooks predate this file:
 
-    python scripts/pipeline_funnel.py
+    python scripts/pipeline_funnel.py --dataset narnaviridae
 
-usage: python pipeline_funnel.py [--funnel PATH] [--data DIR]
+usage: python pipeline_funnel.py [--dataset NAME] [--funnel PATH] [--data DIR]
 
 The units change along the way: findings become candidate pairs, pairs become clusters, and from the clustering
 on the funnel counts clusters. `stage` names what survives each step, `unit` says what is being counted, and `main_path` marks the single
@@ -27,9 +30,7 @@ import argparse
 import csv
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = ROOT / "data"
-FUNNEL_PATH = ROOT / "outputs" / "pipeline_funnel.csv"
+from dataset import add_dataset_argument, current, from_args
 
 COLUMNS = [
     "step",
@@ -45,16 +46,17 @@ COLUMNS = [
 ]
 
 
-def read_funnel(path=FUNNEL_PATH):
+def read_funnel(path=None):
     """The funnel rows currently on disk, keyed by step."""
+    path = current().funnel_path if path is None else path
     if not Path(path).exists():
         return {}
     with open(path, encoding="utf-8", newline="") as f:
         return {int(row["step"]): row for row in csv.DictReader(f)}
 
 
-def write_funnel(rows, path=FUNNEL_PATH):
-    path = Path(path)
+def write_funnel(rows, path=None):
+    path = current().funnel_path if path is None else Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS)
@@ -64,8 +66,12 @@ def write_funnel(rows, path=FUNNEL_PATH):
 
 
 def record(step, stage, unit, n_in, n_kept, dropped_label="", script="", note="", main_path=True,
-           path=FUNNEL_PATH):
-    """Add or replace the funnel row for this step, and return it."""
+           path=None):
+    """Add or replace the funnel row for this step, and return it.
+
+    With no path it writes the funnel of the dataset dataset.use() last selected.
+    """
+    path = current().funnel_path if path is None else path
     row = {
         "step": step,
         "stage": stage,
@@ -89,9 +95,14 @@ def record(step, stage, unit, n_in, n_kept, dropped_label="", script="", note=""
 # ── rebuilding the whole funnel from the saved data ──────────────────────────────────────────────────────────
 
 
-def rebuild(data_dir=DATA_DIR, path=FUNNEL_PATH):
+def rebuild(data_dir=None, path=None):
     """Recompute every step from the parquet files the pipeline already wrote."""
     import polars as pl
+
+    dataset = current()
+    data_dir = dataset.data_dir if data_dir is None else Path(data_dir)
+    path = dataset.funnel_path if path is None else Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
 
     def read(name):
         return pl.read_parquet(data_dir / f"{name}.parquet")
@@ -199,11 +210,16 @@ def rebuild(data_dir=DATA_DIR, path=FUNNEL_PATH):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--funnel", type=Path, default=FUNNEL_PATH, help="the CSV to write")
-    parser.add_argument("--data", type=Path, default=DATA_DIR, help="the folder holding the pipeline parquets")
+    add_dataset_argument(parser)
+    parser.add_argument("--funnel", type=Path, default=None, help="the CSV to write, by default the dataset's")
+    parser.add_argument("--data", type=Path, default=None,
+                        help="the folder holding the pipeline parquets, by default the dataset's")
     args = parser.parse_args()
-    rebuild(args.data, args.funnel)
-    print(f"\nwrote {args.funnel}")
+    dataset = from_args(args)
+    funnel = args.funnel or dataset.funnel_path
+    print(f"dataset {dataset}, reading from {args.data or dataset.data_dir}")
+    rebuild(args.data, funnel)
+    print(f"\nwrote {funnel}")
 
 
 if __name__ == "__main__":

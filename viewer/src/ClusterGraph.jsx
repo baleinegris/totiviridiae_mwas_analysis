@@ -9,7 +9,7 @@ import { formatNumber, formatP } from "./format.js";
 const SIZE_MIN = 3;
 const SIZE_MAX = 16;
 
-// diverging scale for Cohen's d, blue when the group with the attributes has less totiviridae and red when it has
+// diverging scale for Cohen's d, blue when the group with the attributes has less of the virus and red when it has
 // more, dim near zero. Fixed rather than taken from the data, near zero variance groups give |d| up to ~1e15
 const EFFECT_STOPS = ["#3d7bff", "#6f8fd6", "#4a4e63", "#d9765f", "#ff3d30"];
 const EFFECT_MAX = 2;
@@ -75,13 +75,13 @@ function buildGraph(data) {
   return graph;
 }
 
-function NodePanel({ finding, cluster }) {
+function NodePanel({ finding, cluster, virus }) {
   if (!finding) {
     return (
       <div className="node-panel empty">
         <p>Click a finding to see the comparison it came from.</p>
         <p className="legend-note">
-          Node size is −log10(p), colour is Cohen's d: <span className="swatch lower" /> lower totiviridae,{" "}
+          Node size is −log10(p), colour is Cohen's d: <span className="swatch lower" /> lower {virus},{" "}
           <span className="swatch higher" /> higher. Edges join findings the LLM judged related.
         </p>
       </div>
@@ -126,7 +126,7 @@ function NodePanel({ finding, cluster }) {
   );
 }
 
-export default function ClusterGraph({ cluster, graph: data, onClose }) {
+export default function ClusterGraph({ cluster, graph: data, virus, onClose }) {
   const containerRef = useRef(null);
   const [selected, setSelected] = useState(null);
 
@@ -171,7 +171,7 @@ export default function ClusterGraph({ cluster, graph: data, onClose }) {
           {!data && <div className="message">No graph data for this cluster.</div>}
         </div>
         <aside className="sidebar">
-          <NodePanel finding={selected} cluster={cluster} />
+          <NodePanel finding={selected} cluster={cluster} virus={virus} />
         </aside>
       </div>
     </div>

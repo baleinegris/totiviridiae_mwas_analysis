@@ -1,4 +1,4 @@
-"""Draw the pipeline funnel in outputs/pipeline_funnel.csv as a Sankey style flow diagram.
+"""Draw the pipeline funnel in outputs/<dataset>/pipeline_funnel.csv as a Sankey style flow diagram.
 
 One panel per unit, because the pipeline changes what it is counting along the way: findings become candidate
 pairs, pairs become the clusters they group into, and the significance filters then run on clusters. Each panel
@@ -7,20 +7,23 @@ has its own linear scale, so band thickness is comparable within a panel but not
 The surviving flow runs along the bottom of each panel and everything dropped peels off upwards, labelled with
 how much went and why.
 
-usage: python plot_pipeline_funnel.py [--funnel PATH] [--out PATH]
+usage: python plot_pipeline_funnel.py [--dataset NAME] [--funnel PATH] [--out PATH]
 """
 
 import argparse
 import csv
+import sys
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import Polygon
 
-ROOT = Path(__file__).resolve().parents[2]
-FUNNEL_PATH = ROOT / "outputs" / "pipeline_funnel.csv"
-OUT_PATH = Path(__file__).resolve().parent / "figures" / "pipeline_funnel.png"
+# dataset.py lives one folder up, in scripts/
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from dataset import add_dataset_argument, from_args  # noqa: E402
+
+FIGURES_DIR = Path(__file__).resolve().parent / "figures"
 
 INK = "#52514e"
 GRID = "#eeeeea"
@@ -132,14 +135,21 @@ def draw_panel(ax, title, entry_name, steps, rows, is_last_panel=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--funnel", type=Path, default=FUNNEL_PATH, help="the funnel CSV to read")
-    parser.add_argument("--out", type=Path, default=OUT_PATH, help="where to write the figure")
+    add_dataset_argument(parser)
+    parser.add_argument("--funnel", type=Path, default=None, help="the funnel CSV to read, by default the dataset's")
+    parser.add_argument("--out", type=Path, default=None, help="where to write the figure")
     args = parser.parse_args()
 
-    rows = load(args.funnel)
+    dataset = from_args(args)
+    # one figure per family, so a second family does not overwrite the first
+    funnel = args.funnel or dataset.funnel_path
+    out = args.out or FIGURES_DIR / f"pipeline_funnel_{dataset}.png"
+
+    rows = load(funnel)
     missing = [step for _, _, steps in PANELS for step in steps if step not in rows]
     if missing:
-        raise SystemExit(f"{args.funnel} has no rows for steps {missing}, run scripts/pipeline_funnel.py first")
+        raise SystemExit(f"{funnel} has no rows for steps {missing}, "
+                         f"run scripts/pipeline_funnel.py --dataset {dataset} first")
 
     fig, axes = plt.subplots(len(PANELS), 1, figsize=(13, 12))
     for i, (ax, (title, entry_name, steps)) in enumerate(zip(axes, PANELS)):
@@ -158,9 +168,9 @@ def main():
     )
     fig.tight_layout(rect=[0, 0, 1, 0.94])
 
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(args.out, dpi=200, bbox_inches="tight", facecolor="white")
-    print(f"wrote {args.out}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(out, dpi=200, bbox_inches="tight", facecolor="white")
+    print(f"wrote {out}")
 
 
 if __name__ == "__main__":

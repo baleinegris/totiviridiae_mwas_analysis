@@ -1,0 +1,633 @@
+156 clusters passing q < 0.05, heterogeneity p > 0.05, direction consistency > 0.8
+
+================================================================================
+HIGHER CORONAVIRIDAE (66 clusters)
+================================================================================
+
+[cluster 85] SARS-CoV-2 infection/exposure status
+sample condition, causal | Z = 6.73, q = 4.87e-10, log2FC = 4.30, 11 BioProjects, 11 findings
+Samples labeled as SARS-CoV-2 infected or exposed may contain replicating or otherwise detectable coronavirus material, increasing Coronaviridae abundance; study and sample differences could also contribute.
+
+[cluster 277] wastewater catchment population size
+sample variable, not causal | Z = 6.67, q = 6.92e-10, log2FC = 0.84, 3 BioProjects, 8 findings
+The reported population sizes may identify different wastewater catchments or sampling contexts with varying coronavirus prevalence, wastewater dilution, collection dates, or processing methods, leading to differences in measured coronaviridae concentrations; population size itself need not be causal.
+
+[cluster 26] Gastrointestinal sample source
+sample variable, not causal | Z = 6.37, q = 4.58e-09, log2FC = 2.11, 13 BioProjects, 13 findings
+Gastrointestinal and upper-digestive specimens may show higher Coronaviridae signal because they can contain virus shed from the gut or swallowed secretions; the pattern may also reflect differences in host, study, or processing.
+
+[cluster 905] collection_date_attrib
+sample variable, not causal | Z = 5.79, q = 1.44e-07, log2FC = 1.53, 2 BioProjects, 4 findings
+Samples collected on these dates may come from short-lived increases in coronavirus abundance across the two projects, though date may instead reflect differences in sampling location, sample type, or processing batch.
+
+[cluster 479] collection_date_attrib
+sample variable, not causal | Z = 5.78, q = 1.45e-07, log2FC = 1.72, 6 BioProjects, 6 findings
+Dates in 2020 may mark targeted coronavirus surveillance or outbreak-sampling campaigns, with differences in sample type, study, or sequencing batch explaining the higher Coronaviridae abundance; the dates themselves are likely proxies rather than causes.
+
+[cluster 1615] collection date
+sample variable, not causal | Z = 5.61, q = 3.69e-07, log2FC = 0.50, 2 BioProjects, 2 findings
+Samples collected on the flagged dates may have come from campaigns, locations, or host groups with higher coronavirus abundance, or shared processing conditions that elevated measured abundance.
+
+[cluster 1503] Collection and study context
+sample variable, not causal | Z = 5.57, q = 4.58e-07, log2FC = 0.76, 2 BioProjects, 2 findings
+The metadata-defined groups may reflect different study cohorts, specimen types, or sequencing and processing protocols, leading to differences in measured Coronaviridae abundance rather than a causal effect of collection date or location.
+
+[cluster 552] SARS-CoV-2 infection status
+sample condition, causal | Z = 5.51, q = 6.23e-07, log2FC = 5.78, 6 BioProjects, 6 findings
+SARS-CoV-2 infection or inoculation may increase Coronaviridae abundance because SARS-CoV-2 RNA contributes to the family-level signal.
+
+[cluster 14] Lung or respiratory tissue source
+sample variable, causal | Z = 5.39, q = 1.14e-06, log2FC = 1.54, 12 BioProjects, 15 findings
+Coronaviruses often infect and replicate in respiratory tissues, so lung or respiratory samples may contain more viral material than samples from other anatomical sources; study and sampling differences may also contribute.
+
+[cluster 3] collection_date_attrib
+sample variable, not causal | Z = 5.18, q = 3.33e-06, log2FC = 0.55, 3 BioProjects, 18 findings
+Samples collected during the December 2021–January 2022 Omicron surge may have come disproportionately from SARS-CoV-2-positive or high-viral-load cohorts, while collection date may also proxy for differences in study, sample type, or processing batch.
+
+[cluster 36] Coronavirus infection or challenge status
+sample condition, causal | Z = 5.10, q = 4.76e-06, log2FC = 3.08, 10 BioProjects, 12 findings
+Infected or virus-challenged samples contain more coronavirus-derived material because the infecting virus replicates or leaves residual viral RNA, increasing reads counted as Coronaviridae.
+
+[cluster 1474] Collection date
+sample variable, not causal | Z = 4.93, q = 1.10e-05, log2FC = 1.19, 2 BioProjects, 2 findings
+Samples collected during these date windows may have come from populations or settings experiencing elevated coronavirus circulation, though date may proxy for differences in location, sample type, or sequencing batch.
+
+[cluster 924] Coronavirus-infected samples
+sample condition, causal | Z = 4.93, q = 1.10e-05, log2FC = 6.70, 4 BioProjects, 4 findings
+The metadata fields may be different proxies for samples from coronavirus infection experiments or infected cell cultures; infection would account for elevated viral RNA, while study and processing differences may contribute to the observed associations.
+
+[cluster 1578] collection_date_attrib
+sample variable, not causal | Z = 4.72, q = 2.70e-05, log2FC = 0.62, 2 BioProjects, 2 findings
+Date-associated differences may reflect distinct outbreak, location, host or sample-type cohorts, or sequencing batches, rather than an effect of collection date itself.
+
+[cluster 103] Host age/developmental stage
+sample variable, causal | Z = 4.60, q = 4.82e-05, log2FC = 1.37, 6 BioProjects, 10 findings
+Age-related changes in immune function may alter coronavirus clearance or persistence, leading to higher measured abundance in some older or developing hosts.
+
+[cluster 93] Collection date
+sample variable, not causal | Z = 4.38, q = 1.23e-04, log2FC = 0.86, 11 BioProjects, 11 findings
+Sampling dates may mark periods when studies disproportionately collected coronavirus-targeted or respiratory samples from infected individuals; differences in sample composition and sequencing practices could explain the higher Coronaviridae means without the dates themselves causing them.
+
+[cluster 549] Host clinical condition and severity
+sample condition, causal | Z = 4.25, q = 2.07e-04, log2FC = 1.55, 6 BioProjects, 6 findings
+Underlying illness or severe disease may impair antiviral control or delay viral clearance, increasing detectable Coronaviridae material; collection and study differences may also contribute.
+
+[cluster 602] MHV infection status
+sample condition, causal | Z = 4.10, q = 3.93e-04, log2FC = 5.32, 5 BioProjects, 6 findings
+MHV-infected or inoculated samples may have elevated Coronaviridae abundance because murine hepatitis virus replication produces coronavirus reads; differences across studies may reflect infection timing and sample or sequencing factors.
+
+[cluster 687] Sample metadata and sequencing context
+sample variable, not causal | Z = 3.96, q = 6.58e-04, log2FC = 2.40, 4 BioProjects, 5 findings
+The abundance differences likely reflect differences in cohort composition, specimen type, or study-specific sequencing and processing workflows; the listed metadata attributes may act as proxies for these factors rather than causes of coronavirus abundance.
+
+[cluster 531] collection_date_attrib
+sample variable, not causal | Z = 3.74, q = 1.47e-03, log2FC = 0.47, 5 BioProjects, 6 findings
+The date-associated groups may represent particular sampling cohorts, sites, or sequencing batches with higher measured Coronaviridae abundance, rather than an effect of collection date itself.
+
+[cluster 20] age
+sample variable, causal | Z = 3.73, q = 1.55e-03, log2FC = 0.55, 11 BioProjects, 14 findings
+Age-related changes in immune function and mucosal defenses may alter coronavirus clearance or persistence, contributing to differences in measured Coronaviridae abundance across age groups; study, sample, and technical differences may also contribute.
+
+[cluster 702] INSDC timestamp-matched submission batch
+other, not causal | Z = 3.64, q = 2.08e-03, log2FC = 0.60, 5 BioProjects, 5 findings
+Matching INSDC public-release or update timestamps may mark submission batches or studies with different sample types, sampling purposes, or sequencing protocols, producing higher mean Coronaviridae abundance; the timestamps themselves are administrative markers rather than a cause.
+
+[cluster 97] ENA/INSDC record last-update timestamp
+other, not causal | Z = 3.61, q = 2.32e-03, log2FC = 1.65, 10 BioProjects, 11 findings
+The shared archive update timestamps likely mark submission or curation batches whose study composition, sample types, or sequencing protocols differ, producing differences in measured Coronaviridae abundance; the timestamps themselves are not biological causes.
+
+[cluster 426] collection date
+sample variable, not causal | Z = 3.58, q = 2.57e-03, log2FC = 0.51, 5 BioProjects, 7 findings
+A plausible shared explanation is that these dates mark particular sampling cohorts or campaigns with different hosts, locations, sample types, infection stages, or processing batches; these differences could yield higher mean coronavirus abundance without the dates themselves causing it.
+
+[cluster 928] collection date
+sample variable, not causal | Z = 3.41, q = 4.52e-03, log2FC = 0.57, 4 BioProjects, 4 findings
+Recorded collection dates may mark different study cohorts, locations, specimen types, or sequencing batches, whose composition and methods explain the differences in Coronaviridae abundance rather than the dates themselves.
+
+[cluster 137] Gill tissue status
+sample variable, causal | Z = 3.36, q = 5.36e-03, log2FC = 2.18, 10 BioProjects, 10 findings
+Gills’ continuous exposure to surrounding water may cause viral particles or RNA to accumulate on or in gill tissue, increasing Coronaviridae-associated reads; this does not establish infection and may be influenced by study or sampling differences.
+
+[cluster 759] Collection date
+sample variable, not causal | Z = 3.34, q = 5.65e-03, log2FC = 1.62, 5 BioProjects, 5 findings
+Exact collection dates may mark distinct study cohorts, locations, sample types, or sequencing batches with different coronavirus burdens, rather than dates themselves causing the abundance differences.
+
+[cluster 815] Animal- and waterfowl-associated sample context
+sample variable, causal | Z = 3.34, q = 5.70e-03, log2FC = 1.47, 5 BioProjects, 5 findings
+Animal or bird hosts and environments they use may carry or receive coronavirus-containing material through infection and shedding, elevating measured Coronaviridae signals in host samples and nearby water or sediment.
+
+[cluster 1212] collection date
+sample variable, not causal | Z = 3.29, q = 6.68e-03, log2FC = 0.52, 3 BioProjects, 3 findings
+Samples collected on these dates may represent distinct cohorts, locations, or study and processing batches with different coronavirus levels; the dates likely act as proxies for these differences rather than causing the abundance patterns.
+
+[cluster 872] Host species and tissue
+sample variable, not causal | Z = 3.22, q = 8.08e-03, log2FC = 4.05, 2 BioProjects, 4 findings
+species- and tissue-defined sample groups may differ in collection context, co-sampled material, or processing batch, producing elevated coronavirus-like reads through environmental material, contamination, or classification artifacts rather than true host or tissue-specific infection.
+
+[cluster 218] Collection date
+sample variable, not causal | Z = 3.19, q = 8.97e-03, log2FC = 0.88, 5 BioProjects, 8 findings
+These date-specific groups may reflect sampling campaigns, locations, hosts, or outbreak periods with more coronavirus-positive material; collection date is likely a proxy for those differences rather than a cause of the higher mean abundance.
+
+[cluster 84] collection date
+sample variable, not causal | Z = 3.19, q = 8.97e-03, log2FC = 0.25, 10 BioProjects, 11 findings
+A collection date may act as a proxy for differences in cohort composition, specimen type, and targeted coronavirus surveillance across studies, rather than directly causing the observed abundance differences.
+
+[cluster 1294] Chemical treatment
+chemical treatment, causal | Z = 3.18, q = 9.10e-03, log2FC = 1.50, 2 BioProjects, 2 findings
+Chemical treatments may alter host or microbial conditions in ways that favor coronavirus persistence or increase its relative detectability.
+
+[cluster 578] Collection date
+sample variable, not causal | Z = 3.18, q = 9.10e-03, log2FC = 2.37, 6 BioProjects, 6 findings
+Sampling dates may proxy shifts in study composition, specimen types, and SARS-CoV-2-focused sampling or sequencing, producing differences in Coronaviridae abundance rather than a general causal effect of date.
+
+[cluster 1643] collection date
+sample variable, not causal | Z = 3.13, q = 1.04e-02, log2FC = 1.09, 2 BioProjects, 2 findings
+Samples collected on these dates may represent distinct study cohorts or sampling campaigns with different locations, sample types, or sequencing protocols, making date a marker of cohort differences rather than a cause of higher coronavirus abundance.
+
+[cluster 726] replicate_attrib
+other, not causal | Z = 3.13, q = 1.04e-02, log2FC = 2.74, 5 BioProjects, 5 findings
+The replicate label may proxy for study-specific sample selection, experimental groups, time points, or processing batches that differ in coronavirus abundance; the label itself is not necessarily biologically meaningful.
+
+[cluster 568] collection date
+sample variable, not causal | Z = 3.05, q = 1.30e-02, log2FC = 1.27, 6 BioProjects, 6 findings
+Early-pandemic collection dates may mark targeted coronavirus-surveillance cohorts or particular sample types, hosts, and study protocols, leading to higher measured coronavirus abundance; the dates themselves are not necessarily the cause.
+
+[cluster 1609] collection_date_attrib
+sample variable, not causal | Z = 3.05, q = 1.30e-02, log2FC = 1.71, 2 BioProjects, 2 findings
+Each date group may reflect samples collected during a period of locally elevated coronavirus circulation or shedding, with date also potentially proxying for differences in site, host, sample type, or sequencing batch.
+
+[cluster 1295] Collection-defined cohort
+sample variable, not causal | Z = 3.03, q = 1.35e-02, log2FC = 0.75, 2 BioProjects, 2 findings
+These metadata-defined groups may represent distinct collection cohorts, with some enriched for coronavirus because of targeted sampling or differences in the sampled populations; the metadata may also track technical batch effects.
+
+[cluster 1338] Collection date
+sample variable, not causal | Z = 3.02, q = 1.40e-02, log2FC = 0.54, 2 BioProjects, 2 findings
+Samples collected on these dates may differ in study, location, host, sample type, or sequencing batch, making collection date a proxy for those differences rather than the cause of higher coronaviridae abundance.
+
+[cluster 986] Time point after treatment or exposure
+sample condition, causal | Z = 3.00, q = 1.49e-02, log2FC = 2.18, 2 BioProjects, 4 findings
+Coronaviridae abundance may change over time as host–virus dynamics respond to treatment or exposure, producing transient decreases or increases at particular sampling points.
+
+[cluster 855] Testis tissue
+sample variable, causal | Z = 2.99, q = 1.52e-02, log2FC = 1.32, 4 BioProjects, 4 findings
+Testis-specific immune regulation and cell susceptibility may alter the persistence of coronavirus RNA, with the direction and size of the effect varying across hosts and studies; the observed associations alone do not establish this mechanism.
+
+[cluster 588] Limb injury and regeneration stage
+sample condition, not causal | Z = 2.95, q = 1.68e-02, log2FC = 1.62, 2 BioProjects, 6 findings
+The differences may reflect sample composition, sequencing-batch effects, or relative-abundance measurement rather than a consistent change in coronavirus infection caused by injury or regeneration.
+
+[cluster 680] Collection date and sampling context
+sample variable, not causal | Z = 2.95, q = 1.71e-02, log2FC = 0.71, 5 BioProjects, 5 findings
+The elevated Coronaviridae abundance may reflect that samples from particular dates or outbreak sites disproportionately came from targeted respiratory cohorts or infected patients; differences in specimen type, study selection, sequencing, or processing could contribute, rather than the metadata conditions themselves causing higher abundance.
+
+[cluster 587] collection_date_attrib
+sample variable, not causal | Z = 2.93, q = 1.77e-02, log2FC = 0.42, 6 BioProjects, 6 findings
+Across these BioProjects, samples recorded on particular dates may disproportionately represent targeted coronavirus surveillance or testing cohorts, with differences in specimen type, infection status, or processing batches accounting for their higher mean Coronaviridae abundance.
+
+[cluster 1467] collection_date_attrib
+sample variable, not causal | Z = 2.85, q = 2.17e-02, log2FC = 0.69, 2 BioProjects, 2 findings
+The dates may mark distinct sampling cohorts, hosts, locations, or processing batches with higher coronavirus abundance, rather than date itself causing the differences.
+
+[cluster 778] Archive release/update timestamp batch
+other, not causal | Z = 2.84, q = 2.23e-02, log2FC = 0.79, 5 BioProjects, 5 findings
+The timestamps likely identify groups of records released or updated together, acting as proxies for differences in study composition, sample types, hosts, or sequencing and processing workflows that affect measured Coronaviridae abundance; the timestamps themselves are unlikely to cause the differences.
+
+[cluster 1023] Host/pathogen typing metadata status
+sample variable, not causal | Z = 2.84, q = 2.25e-02, log2FC = 1.84, 4 BioProjects, 4 findings
+Differences in breed, serovar, or serotype annotations may proxy for study, host, specimen, or sequencing context, which could explain the higher coronavirus abundance without a direct effect of the annotation itself.
+
+[cluster 1478] collection_date_attrib
+sample variable, not causal | Z = 2.77, q = 2.74e-02, log2FC = 0.26, 2 BioProjects, 2 findings
+Date-specific sampling cohorts or processing batches may have differed in location, host, disease stage, or sequencing methods, producing higher observed coronavirus abundance without the dates themselves causing it.
+
+[cluster 697] Collection date
+sample variable, not causal | Z = 2.76, q = 2.79e-02, log2FC = 0.83, 5 BioProjects, 5 findings
+A plausible shared explanation is that these dates mark different study cohorts, sample types, or collection and sequencing batches, some enriched for coronavirus-positive samples; the dates themselves are not necessarily responsible for the higher abundance.
+
+[cluster 913] Collection date
+sample variable, not causal | Z = 2.73, q = 2.97e-02, log2FC = 1.47, 3 BioProjects, 4 findings
+Across these projects, the date-defined groups may represent focused sampling cohorts with higher coronavirus prevalence or viral load; shared study or processing batches could also explain the elevated measurements.
+
+[cluster 1186] Brain/CNS tissue or region
+sample variable, not causal | Z = 2.69, q = 3.29e-02, log2FC = 2.48, 3 BioProjects, 3 findings
+Brain-region samples may show higher coronaviridae signal because viral RNA can be present in neural tissue or resident immune cells; the pattern may also reflect differences in study, host, or sampling.
+
+[cluster 1618] collection_date_attrib
+sample variable, not causal | Z = 2.68, q = 3.41e-02, log2FC = 1.43, 2 BioProjects, 2 findings
+Date-specific groups in both BioProjects may represent distinct sampling or sequencing cohorts, or dates recorded as placeholders, with collection date acting as a proxy for differences in host, location, sample type, or processing that affect measured coronavirus abundance.
+
+[cluster 1164] collection_date_attrib
+sample variable, not causal | Z = 2.65, q = 3.60e-02, log2FC = 1.03, 2 BioProjects, 3 findings
+Dates may mark samples drawn from different outbreaks, locations, hosts, sample types, or processing batches with higher coronavirus abundance, rather than collection date itself causing the differences.
+
+[cluster 1575] diet_attrib (chow)
+sample condition, causal | Z = 2.62, q = 3.86e-02, log2FC = 2.16, 2 BioProjects, 2 findings
+Chow may alter the host gut environment or immune activity in ways that support greater coronavirus persistence or shedding, increasing measured abundance.
+
+[cluster 274] Host sex
+sample variable, causal | Z = 2.61, q = 4.00e-02, log2FC = 1.60, 8 BioProjects, 8 findings
+Sex-associated differences in immune responses or hormone levels may influence coronavirus persistence or abundance, although study and sample characteristics could also explain the observed patterns.
+
+[cluster 460] ENA/INSDC record timestamp batch
+other, not causal | Z = 2.60, q = 4.08e-02, log2FC = 0.56, 5 BioProjects, 6 findings
+These timestamp-defined groups likely reflect archive submission or metadata-update batches that differ in study, sample composition, or sequencing protocols; those differences may explain the variation in Coronaviridae abundance, rather than the timestamps themselves.
+
+[cluster 1647] Collection date and location
+sample variable, not causal | Z = 2.59, q = 4.21e-02, log2FC = 3.23, 2 BioProjects, 2 findings
+The elevated means in both projects may be driven by a few samples with particular hosts, specimen types, or study-specific processing methods; date and location may be proxies for those factors rather than causes of increased Coronaviridae abundance.
+
+[cluster 678] Wastewater catchment population
+sample variable, not causal | Z = 2.56, q = 4.46e-02, log2FC = 0.47, 2 BioProjects, 5 findings
+These population labels may identify wastewater catchments with different local infection prevalence, dilution, sampling times, or processing conditions, producing different measured coronavirus concentrations; the population value itself need not cause the differences.
+
+[cluster 1109] Collection date
+sample variable, not causal | Z = 2.55, q = 4.61e-02, log2FC = 0.78, 3 BioProjects, 3 findings
+Samples collected on the flagged dates may disproportionately represent particular sites, studies, sample types, or processing batches with higher measured coronavirus abundance, rather than a date-specific biological effect.
+
+[cluster 1074] Collection date
+sample variable, not causal | Z = 2.53, q = 4.75e-02, log2FC = 1.09, 2 BioProjects, 3 findings
+Specific collection dates may mark cohorts, locations, or surveillance periods with higher coronavirus prevalence or viral loads; differences in sample composition or processing could also contribute.
+
+[cluster 1444] Spleen tissue/source
+sample variable, not causal | Z = 2.53, q = 4.77e-02, log2FC = 6.69, 2 BioProjects, 2 findings
+Spleen samples may show higher coronavirus abundance because systemic infection can bring viral material and virus-carrying immune cells to the spleen, which filters blood; study and sampling differences could also contribute.
+
+[cluster 210] collection date
+sample variable, not causal | Z = 2.53, q = 4.78e-02, log2FC = 0.10, 6 BioProjects, 8 findings
+These date-specific groups may reflect differences in sampling campaigns, host, location, specimen type, or sequencing and processing methods that affect measured coronavirus abundance; collection date may be a proxy for those differences rather than a cause.
+
+[cluster 58] WT/experimental-group status
+sample variable, not causal | Z = 2.52, q = 4.83e-02, log2FC = 0.65, 12 BioProjects, 12 findings
+These group labels may track differences in host, cell, treatment, or study composition that affect measured coronavirus abundance, so the associations need not reflect a consistent biological effect of WT status.
+
+[cluster 381] Host and sample context
+other, not causal | Z = 2.52, q = 4.90e-02, log2FC = 2.93, 7 BioProjects, 7 findings
+The differences may reflect metadata-defined groups having different host, tissue, disease stage, or study and sequencing characteristics, producing apparent abundance shifts through sample composition or measurement rather than one shared biological effect.
+
+[cluster 320] Missing metadata attributes
+sample variable, not causal | Z = 2.51, q = 4.99e-02, log2FC = 0.66, 4 BioProjects, 7 findings
+Missing metadata may mark differences in study design, sample composition, sequencing protocols, or reporting practices across the projects, which could explain the observed differences in Coronaviridae abundance without missingness itself having a biological effect.
+
+================================================================================
+LOWER CORONAVIRIDAE (90 clusters)
+================================================================================
+
+[cluster 765] Wastewater catchment population
+sample variable, not causal | Z = -6.82, q = 2.73e-10, log2FC = -2.97, 2 BioProjects, 5 findings
+These population values may identify different wastewater catchments or sampling programs, whose coronavirus abundance differs because of location, collection timing, wastewater dilution, or measurement methods rather than population size itself.
+
+[cluster 1114] Treatment-related timepoint
+sample condition, not causal | Z = -6.29, q = 7.40e-09, log2FC = -6.45, 3 BioProjects, 3 findings
+Specified baseline or early post-treatment timepoints may have lower measured Coronaviridae abundance than the pooled set of other timepoints, reflecting temporal or study-condition differences rather than a consistent treatment effect.
+
+[cluster 100] infection/treatment status
+sample condition, causal | Z = -5.78, q = 1.45e-07, log2FC = -10.75, 10 BioProjects, 10 findings
+Samples labeled uninfected, untreated, or CoV-negative may have only background Coronaviridae reads, while other groups may include infected or experimentally challenged samples with higher viral abundance due to replication; study and sample differences could also contribute.
+
+[cluster 1] CNS/neural sample source
+sample variable, causal | Z = -5.12, q = 4.36e-06, log2FC = -3.95, 17 BioProjects, 19 findings
+Coronaviridae abundance may be lower in brain and other CNS-derived samples than in peripheral tissues because CNS barriers and tissue-specific viral tropism limit viral entry or replication; differences in study and sample composition may also contribute.
+
+[cluster 261] Sample type and anatomical site
+sample variable, not causal | Z = -4.91, q = 1.19e-05, log2FC = -4.14, 6 BioProjects, 8 findings
+Upper-respiratory and throat swab specimens may show lower measured coronavirus abundance than other specimen types because viral shedding varies by anatomical site and swabs may collect less viral material; differences in host, study, and measurement methods may also contribute.
+
+[cluster 23] Blood versus non-blood sample type
+sample variable, not causal | Z = -4.75, q = 2.53e-05, log2FC = -1.72, 13 BioProjects, 14 findings
+Coronaviridae abundance may often be lower in blood than in tissues where coronaviruses replicate or are shed, because viral material in blood may be limited or transient; variation across studies and sample types may also contribute.
+
+[cluster 47] Wastewater catchment population
+sample variable, causal | Z = -4.73, q = 2.62e-05, log2FC = -1.82, 2 BioProjects, 12 findings
+Reported catchment population may identify particular wastewater systems where greater dilution or longer sewer transit lowers measured coronaviridae concentrations; population itself is likely a proxy rather than the direct cause.
+
+[cluster 376] Wastewater population served
+sample variable, not causal | Z = -4.73, q = 2.62e-05, log2FC = -1.79, 3 BioProjects, 7 findings
+The reported population-served values may proxy for different catchments, sampling periods, or study methods, which vary in infection prevalence and wastewater dilution and thus explain the concentration differences without population size itself causing them.
+
+[cluster 499] Sample type and library-preparation metadata
+sample variable, not causal | Z = -4.50, q = 7.49e-05, log2FC = -5.34, 5 BioProjects, 6 findings
+These metadata-defined groups may tend to include samples or protocols with less detectable coronavirus RNA—because they sample away from common infection sites, dilute viral reads with host RNA, or reflect different study designs—rather than share a single biological cause.
+
+[cluster 105] Sample source and host/environment context
+sample variable, not causal | Z = -4.45, q = 9.11e-05, log2FC = -2.81, 10 BioProjects, 10 findings
+Environmental sediment and aquatic-host samples may contain less coronavirus-bearing host material, or have lower viral shedding, than the heterogeneous comparison groups, leading to lower measured coronaviridae abundance.
+
+[cluster 1506] collection_date_attrib
+sample variable, not causal | Z = -4.34, q = 1.46e-04, log2FC = -3.65, 2 BioProjects, 2 findings
+Dates associated with lower coronaviridae abundance may identify distinct sampling cohorts with different hosts, sample types, or laboratory and measurement methods; the dates themselves may be proxies rather than causes.
+
+[cluster 7] Stool sample source
+true sample variable, causal | Z = -4.32, q = 1.57e-04, log2FC = -3.02, 7 BioProjects, 16 findings
+Coronaviridae may be less abundant in stool because many coronaviruses are more prevalent in respiratory or other tissues, while viral material in stool may be transient, diluted, or degraded during gut transit.
+
+[cluster 1649] Amlodipine exposure
+chemical treatment, causal | Z = -4.29, q = 1.75e-04, log2FC = -4.59, 2 BioProjects, 2 findings
+Amlodipine may reduce coronavirus abundance by altering host-cell calcium signaling or membrane trafficking needed for viral entry or replication.
+
+[cluster 1048] collection date
+sample variable, not causal | Z = -4.26, q = 1.97e-04, log2FC = -2.32, 2 BioProjects, 3 findings
+These date windows may mark different sampling batches or mixes of sites and hosts, whose lower coronavirus abundance could reflect sampling context or processing differences rather than a causal effect of date.
+
+[cluster 965] Delhi location
+sample variable, not causal | Z = -4.00, q = 5.73e-04, log2FC = -2.35, 2 BioProjects, 4 findings
+Delhi-labeled samples may differ from other samples in host, specimen type, study, collection period, or sequencing methods, producing the observed abundance differences through sample composition rather than a direct effect of location.
+
+[cluster 8] Liver tissue/sample
+sample variable, not causal | Z = -4.00, q = 5.77e-04, log2FC = -2.70, 16 BioProjects, 16 findings
+Coronaviridae abundance may be lower in liver-associated samples because many coronaviruses primarily replicate in respiratory or gastrointestinal tissues; however, differences in hosts, studies, sample types, and measurement methods could also explain the pattern.
+
+[cluster 476] Geographic jurisdiction
+sample variable, not causal | Z = -3.99, q = 5.97e-04, log2FC = -1.08, 3 BioProjects, 6 findings
+State-specific groups may differ in sampling periods, wastewater catchments, and sample processing, producing different measured Coronaviridae means; the pattern may reflect these sampling differences rather than an effect of location itself.
+
+[cluster 1559] Sequencing platform and aliquot
+sample variable, not causal | Z = -3.97, q = 6.47e-04, log2FC = -0.89, 2 BioProjects, 2 findings
+Across both projects, the metadata groups may represent different sample cohorts or processing batches with differences in sample source, library preparation, or background material, producing different measured coronaviridae abundance without a direct effect of the platform or aliquot label.
+
+[cluster 25] Tissue type (muscle/anatomical site)
+sample variable, causal | Z = -3.96, q = 6.64e-04, log2FC = -2.88, 10 BioProjects, 13 findings
+Coronaviridae abundance may be lower in muscle and related tissues because many coronaviruses preferentially infect respiratory or gastrointestinal tissues, where susceptible cells and conditions for viral replication are more common.
+
+[cluster 592] INSDC last-update timestamp
+other, not causal | Z = -3.88, q = 8.80e-04, log2FC = -1.42, 4 BioProjects, 6 findings
+The differing timestamps likely mark batches of records or study and processing cohorts, whose sample composition or sequencing methods differ; the timestamps themselves are not biologically causal.
+
+[cluster 1556] collection_date_attrib=2020-03-15
+sample variable, not causal | Z = -3.87, q = 9.36e-04, log2FC = -1.69, 2 BioProjects, 2 findings
+Samples collected on this date may represent a different mix of studies, sample types, or processing methods, leading to lower mean Coronaviridae abundance in both BioProjects without a date-specific biological effect.
+
+[cluster 183] Strain-annotation status
+sample variable, not causal | Z = -3.83, q = 1.09e-03, log2FC = -4.27, 6 BioProjects, 9 findings
+Recorded strain annotations (and related analysis-use metadata) may mark differences in study selection, sample type, or sequencing workflow; targeted coronavirus studies may therefore have different Coronaviridae abundance from broader surveys, without the metadata status itself causing the difference.
+
+[cluster 776] collection date
+sample variable, not causal | Z = -3.82, q = 1.14e-03, log2FC = -0.75, 5 BioProjects, 5 findings
+Different collection dates may mark distinct sample cohorts, locations, hosts, specimen types, or processing workflows, producing differing coronaviridae means through sample-composition or technical differences rather than a date effect.
+
+[cluster 631] collection_date_attrib
+sample variable, not causal | Z = -3.81, q = 1.15e-03, log2FC = -3.06, 5 BioProjects, 5 findings
+Collection dates may mark differences in study cohort, location, specimen type, or sequencing and processing protocols that account for the lower coronavirus abundance, rather than date itself causing it.
+
+[cluster 554] collection date
+sample variable, not causal | Z = -3.81, q = 1.15e-03, log2FC = -0.99, 5 BioProjects, 6 findings
+Differences in Coronaviridae abundance may reflect cohort, sample composition, or sequencing-batch differences associated with collection dates, rather than an effect of the dates themselves.
+
+[cluster 107] Wastewater catchment population
+sample variable, not causal | Z = -3.80, q = 1.18e-03, log2FC = -1.82, 2 BioProjects, 10 findings
+Reported catchment population may proxy for site-specific wastewater dilution, collection timing, or measurement practices that influence measured Coronaviridae concentration; the population value itself is not established as causal.
+
+[cluster 579] Endothelial cell or tissue type
+sample variable, not causal | Z = -3.74, q = 1.47e-03, log2FC = -6.94, 6 BioProjects, 6 findings
+Endothelial samples may differ in coronavirus abundance mainly because sample context varies: cultured endothelial cells are often uninfected and may contain little viral material, while vascular tissue can include circulating viral RNA; comparison groups may also include infected, high-abundance samples.
+
+[cluster 963] collection date
+sample variable, not causal | Z = -3.66, q = 1.93e-03, log2FC = -4.39, 4 BioProjects, 4 findings
+Date-specific samples may come from different cohorts, sample types, or sequencing protocols, producing differences in measured coronaviridae abundance without a causal effect of the date.
+
+[cluster 145] Wastewater catchment population
+sample variable, not causal | Z = -3.63, q = 2.15e-03, log2FC = -0.84, 4 BioProjects, 9 findings
+Reported catchment population may act as a proxy for site-specific prevalence, wastewater dilution, sampling periods, or measurement methods, which together could explain the differing coronavirus concentrations.
+
+[cluster 195] collection date
+sample variable, not causal | Z = -3.57, q = 2.64e-03, log2FC = -1.68, 7 BioProjects, 8 findings
+Different collection dates may mark distinct sampling cohorts, sample types, locations, hosts, or processing batches with different coronavirus abundances; the dates themselves are not established as the cause.
+
+[cluster 668] collection_date_attrib
+sample variable, not causal | Z = -3.56, q = 2.70e-03, log2FC = -4.42, 4 BioProjects, 5 findings
+Specific collection dates may mark different cohorts, hosts, specimen types, or processing and sequencing protocols, so differences in Coronaviridae abundance may reflect sample composition or measurement rather than an effect of the dates themselves.
+
+[cluster 170] Gill tissue
+sample variable, causal | Z = -3.48, q = 3.65e-03, log2FC = -2.32, 7 BioProjects, 9 findings
+Gill tissue may support less coronavirus persistence or replication because its mucosal defenses and exposure to flowing water limit viral material; host and study differences may also contribute.
+
+[cluster 936] NHBE/GEX host-focused samples
+sample variable, not causal | Z = -3.47, q = 3.75e-03, log2FC = -7.52, 2 BioProjects, 4 findings
+These findings may reflect host-cell or gene-expression-focused sample and sequencing designs that yield fewer detectable coronavirus reads than other sample types or protocols, without necessarily indicating lower biological viral load.
+
+[cluster 1421] collection date
+sample variable, not causal | Z = -3.40, q = 4.77e-03, log2FC = -1.89, 2 BioProjects, 2 findings
+A date-specific sampling or sequencing cohort may have differed in specimen mix, location, infection stage, or processing, producing lower measured Coronaviridae abundance; the date itself is not necessarily causal.
+
+[cluster 192] Collection or archive date
+sample variable, not causal | Z = -3.39, q = 4.90e-03, log2FC = -2.10, 4 BioProjects, 8 findings
+Observed date-specific differences likely reflect cohort composition, study/site/host differences, or sequencing and processing batches rather than a causal effect of the date on Coronaviridae abundance.
+
+[cluster 567] U.S. state or wastewater jurisdiction
+sample variable, not causal | Z = -3.38, q = 5.10e-03, log2FC = -1.15, 5 BioProjects, 6 findings
+State-labeled groups may differ in host or sample type, collection timing, site, and study or processing methods, producing different coronaviridae means without geography itself causing the differences.
+
+[cluster 565] Geographic location metadata
+sample variable, not causal | Z = -3.36, q = 5.36e-03, log2FC = -1.07, 6 BioProjects, 6 findings
+Differences in Coronaviridae abundance likely reflect variation in the hosts, sample types, collection times, and study or sequencing methods represented at each location, rather than a direct effect of geography.
+
+[cluster 32] Wastewater catchment population served
+sample variable, not causal | Z = -3.34, q = 5.70e-03, log2FC = -1.37, 2 BioProjects, 13 findings
+Reported population served may proxy different catchments, sampling periods, and wastewater or sequencing conditions; variation in those factors could explain the abundance differences rather than population size itself.
+
+[cluster 1465] Cell-line/sample source
+sample variable, not causal | Z = -3.24, q = 7.61e-03, log2FC = -1.95, 2 BioProjects, 2 findings
+Defined cell-culture samples may show lower measured Coronaviridae abundance than heterogeneous comparison samples because cell type, host-material fraction, and culture or infection conditions affect viral signal; study and measurement differences could also explain the pattern.
+
+[cluster 230] Wastewater catchment population served
+sample variable, causal | Z = -3.24, q = 7.61e-03, log2FC = -0.90, 2 BioProjects, 8 findings
+Catchment population may proxy for differences in wastewater flow, infiltration, and catchment mixing that dilute or concentrate measured coronaviridae; population size itself need not cause the differences.
+
+[cluster 50] A549 cell-line and infection condition
+sample condition, causal | Z = -3.22, q = 8.24e-03, log2FC = -3.10, 8 BioProjects, 12 findings
+A549-derived samples, especially mock or control cultures, may have lower coronaviridae abundance because they lack viral exposure or support less replication than infected or more permissive samples.
+
+[cluster 658] Wastewater sampling metadata
+sample variable, not causal | Z = -3.21, q = 8.50e-03, log2FC = -1.00, 3 BioProjects, 5 findings
+These attributes may proxy for differences in wastewater site, dilution, sample matrix, collection protocol, or measurement and reporting methods, which could explain the lower measured concentrations without the attributes themselves causing them.
+
+[cluster 600] collection date
+sample variable, not causal | Z = -3.19, q = 8.97e-03, log2FC = -1.07, 5 BioProjects, 6 findings
+Samples collected on the specified dates may differ in cohort composition, specimen type, disease stage, location, or sequencing methods, making date a proxy for lower measured coronaviridae abundance rather than its cause.
+
+[cluster 1125] Sample provenance metadata
+sample variable, not causal | Z = -3.18, q = 9.10e-03, log2FC = -0.93, 3 BioProjects, 3 findings
+Differences in Coronaviridae abundance may reflect varying sample composition or collection and sequencing protocols across provenance groups, rather than effects of the recorded collector or date.
+
+[cluster 615] collection_date
+sample variable, not causal | Z = -3.17, q = 9.24e-03, log2FC = -1.85, 5 BioProjects, 5 findings
+A specific collection date may mark a distinct sampling campaign or sample composition, with differences in host, specimen type, study, or sequencing protocol explaining the lower coronavirus abundance rather than the date itself.
+
+[cluster 826] Collection date
+sample variable, not causal | Z = -3.17, q = 9.36e-03, log2FC = -4.13, 4 BioProjects, 5 findings
+Sampling dates may proxy for differences in study purpose, host, specimen type, and sequencing protocols; coronavirus-focused or outbreak-related sampling in some comparison groups could elevate mean abundance, while date itself need not cause the differences.
+
+[cluster 62] Chicken/poultry-associated sample type
+sample variable, not causal | Z = -3.15, q = 9.71e-03, log2FC = -1.01, 4 BioProjects, 11 findings
+Samples labeled as chicken or poultry may have lower measured Coronaviridae abundance because they often represent environmental material, muscle, or processed products rather than tissues or specimens with active infection; differences in study and sequencing composition may also contribute.
+
+[cluster 925] Sample type and metadata completeness
+sample variable, not causal | Z = -3.07, q = 1.23e-02, log2FC = -4.04, 4 BioProjects, 4 findings
+The groups may differ in sample composition and study design: cell-line or broadly labeled metagenomic samples, and samples from particular submitting centers, may be less likely to contain coronavirus-rich material than the comparison groups. The metadata pattern may therefore proxy for sample type, infection status, and study or measurement practices rather than cause the abundance difference.
+
+[cluster 1110] Collection date
+sample variable, not causal | Z = -3.07, q = 1.23e-02, log2FC = -1.32, 2 BioProjects, 3 findings
+The date groups may mark distinct sampling cohorts or processing batches with different sample types, locations, hosts, or sequencing practices, producing the abundance differences without the dates themselves causing them.
+
+[cluster 352] collection date
+sample variable, not causal | Z = -3.06, q = 1.28e-02, log2FC = -1.46, 6 BioProjects, 7 findings
+A collection date may proxy for differences in sampling cohorts, hosts, specimen types, locations, or sequencing batches across studies, which could explain the abundance differences without the date itself causing them.
+
+[cluster 404] Subject/patient identifier
+sample variable, not causal | Z = -3.05, q = 1.30e-02, log2FC = -4.54, 3 BioProjects, 7 findings
+Subject-specific differences in infection stage or sample-collection context could explain the abundance patterns; the identifier itself is not a biological cause.
+
+[cluster 153] Metadata completeness
+other, not causal | Z = -3.04, q = 1.33e-02, log2FC = -1.16, 7 BioProjects, 9 findings
+Metadata completeness likely proxies for study design, sample selection, sample type, and sequencing or measurement methods, which can explain the abundance differences without metadata missingness itself affecting coronavirus levels.
+
+[cluster 154] SRA record update timestamp
+other, not causal | Z = -2.98, q = 1.58e-02, log2FC = -5.05, 5 BioProjects, 9 findings
+The exact ENA/INSDC update timestamps likely identify batches of records with differing study composition, sample types, hosts, or sequencing workflows, making the timestamps proxies for factors associated with coronavirus abundance rather than causes of it.
+
+[cluster 102] Metagenome sample designation
+sample variable, not causal | Z = -2.98, q = 1.59e-02, log2FC = -3.35, 7 BioProjects, 10 findings
+Metagenome-related labels may mark broad surveys with different sample sources and sequencing workflows than targeted or virus-enriched studies, making Coronaviridae a smaller share of measured abundance; the labels likely proxy for these differences rather than cause them.
+
+[cluster 1521] Animal breed
+sample variable, causal | Z = -2.96, q = 1.64e-02, log2FC = -0.76, 2 BioProjects, 2 findings
+Certain breeds may have host genetic or immune traits that reduce coronavirus susceptibility or shedding.
+
+[cluster 351] Collection date
+sample variable, not causal | Z = -2.95, q = 1.71e-02, log2FC = -2.01, 5 BioProjects, 7 findings
+Samples collected on these dates may represent different sampling campaigns, locations, sample types, or sequencing batches, which could explain the abundance differences; the dates themselves are unlikely to be causal.
+
+[cluster 202] Host age metadata
+sample variable, not causal | Z = -2.95, q = 1.71e-02, log2FC = -3.05, 7 BioProjects, 8 findings
+Age-labeled samples may have lower measured Coronaviridae abundance because age groups differ in study, host, specimen type, health status, or sequencing context, rather than because age itself reduces abundance.
+
+[cluster 840] Submitter/collector institution
+sample variable, not causal | Z = -2.93, q = 1.79e-02, log2FC = -0.23, 4 BioProjects, 4 findings
+Differences in coronavirus abundance likely reflect the mix of samples and studies associated with each institution—such as host, specimen type, study focus, and sequencing methods—rather than an effect of the institution itself.
+
+[cluster 1252] ENA first-public/last-update date
+other, not causal | Z = -2.93, q = 1.79e-02, log2FC = -0.53, 2 BioProjects, 2 findings
+These dates may mark distinct submission batches whose sample composition or sequencing methods differed, producing lower mean Coronaviridae abundance; the dates themselves are unlikely to be causal.
+
+[cluster 1141] collection_date_attrib
+sample variable, not causal | Z = -2.89, q = 1.99e-02, log2FC = -1.86, 2 BioProjects, 3 findings
+The date groups may represent different sampling campaigns, locations, sample types, or processing batches with lower Coronaviridae abundance, rather than a causal effect of the dates themselves.
+
+[cluster 559] Disease and tissue status
+sample condition, not causal | Z = -2.88, q = 2.03e-02, log2FC = -1.78, 6 BioProjects, 6 findings
+Differences in Coronaviridae signal may reflect the mix of disease states, tissue types, infection status, and study or processing methods across groups, rather than a direct effect of any one condition.
+
+[cluster 1122] Wastewater catchment population
+sample variable, not causal | Z = -2.87, q = 2.07e-02, log2FC = -1.70, 2 BioProjects, 3 findings
+Different catchments or sampling contexts may have had different infection prevalence, wastewater dilution, or measurement conditions, producing lower mean Coronaviridae concentrations in the specified population groups; population size itself need not be causal.
+
+[cluster 220] Geographic location
+sample variable, not causal | Z = -2.87, q = 2.07e-02, log2FC = -1.04, 5 BioProjects, 8 findings
+SRA geographic labels may proxy differences in host and sample type, collection period, study design, and sequencing methods; these sampling differences could explain the varying Coronaviridae means without a causal effect of location.
+
+[cluster 666] Mock-inoculation condition (compound_attrib)
+sample condition, causal | Z = -2.86, q = 2.14e-02, log2FC = -10.90, 2 BioProjects, 5 findings
+Mock-labeled samples may be untreated or mock-inoculated controls, so they lack the coronavirus inoculum present in the comparison samples and have much lower viral abundance.
+
+[cluster 665] collection date
+sample variable, not causal | Z = -2.86, q = 2.14e-02, log2FC = -3.35, 2 BioProjects, 5 findings
+Dates with lower coronaviridae means may mark distinct sampling cohorts or processing batches that differ in location, host, sample type, or sequencing protocol; the date itself is not necessarily responsible for the differences.
+
+[cluster 1328] Geographic location
+sample variable, not causal | Z = -2.85, q = 2.22e-02, log2FC = -1.18, 2 BioProjects, 2 findings
+Geographic location may proxy differences in host, specimen type, collection period, or study and sequencing methods, which could explain the abundance differences without a causal effect of location.
+
+[cluster 1051] collection date
+sample variable, not causal | Z = -2.83, q = 2.30e-02, log2FC = -1.41, 2 BioProjects, 3 findings
+A likely explanation is that these dates mark differences in sampled populations, locations, specimen types, or collection/sequencing batches, which could account for the lower coronaviridae means rather than a causal effect of date.
+
+[cluster 327] Disease stage / sampling time
+sample condition, causal | Z = -2.83, q = 2.33e-02, log2FC = -1.19, 6 BioProjects, 7 findings
+Differences in illness stage or collection time may explain the varying Coronaviridae measurements: samples collected nearer peak viral replication may have higher abundance, while later samples may show declining viral levels even when severe disease persists.
+
+[cluster 211] SRA record update timestamp
+other, not causal | Z = -2.81, q = 2.40e-02, log2FC = -0.34, 7 BioProjects, 8 findings
+Matching ENA/INSDC timestamps likely mark batches of records updated or processed together; any abundance differences may reflect batch-specific sample composition or analysis workflows rather than a biological effect of the timestamps.
+
+[cluster 1064] Collection date
+sample variable, not causal | Z = -2.77, q = 2.72e-02, log2FC = -10.88, 3 BioProjects, 3 findings
+Sample groups defined by specific collection dates may differ in study, sample type, or sequencing and processing methods, producing the abundance contrasts; the dates themselves are unlikely to be causal.
+
+[cluster 1112] Wastewater catchment population
+sample variable, not causal | Z = -2.76, q = 2.79e-02, log2FC = -2.77, 2 BioProjects, 3 findings
+The population values may identify different wastewater catchments or sampling programs with different infection levels, sampling periods, or dilution, explaining their lower measured coronavirus concentrations.
+
+[cluster 1263] 30-µg mRNA-1273 vaccination
+chemical treatment, causal | Z = -2.75, q = 2.87e-02, log2FC = -5.31, 2 BioProjects, 2 findings
+Pre-challenge vaccination may prime immunity that reduces coronavirus replication or shedding, leading to lower measured Coronaviridae abundance in vaccinated samples.
+
+[cluster 933] INSDC release/update timestamp batch
+other, not causal | Z = -2.73, q = 2.98e-02, log2FC = -0.69, 3 BioProjects, 4 findings
+Matching first-public and last-update timestamps may mark batches of records whose sample types, hosts, or sequencing methods differ from other records, explaining the abundance differences; the timestamps themselves are not causal.
+
+[cluster 1391] collection_date
+sample variable, not causal | Z = -2.73, q = 2.99e-02, log2FC = -1.29, 2 BioProjects, 2 findings
+A date-specific shift in cohort composition or sequencing procedures may explain the lower coronaviridae abundance observed in the specified date groups across both BioProjects; the dates may be proxies for these differences rather than causal factors.
+
+[cluster 1441] collection date
+sample variable, not causal | Z = -2.72, q = 3.08e-02, log2FC = -8.86, 2 BioProjects, 2 findings
+Specific collection dates may mark distinct cohorts or sequencing batches with different sample types, host characteristics, or processing workflows, rather than dates causing differences in coronavirus abundance.
+
+[cluster 414] age_attrib / host_age_attrib
+sample variable, not causal | Z = -2.71, q = 3.11e-02, log2FC = -2.58, 6 BioProjects, 7 findings
+Age labels may proxy for differences in study cohort, specimen type, disease status, or measurement methods, rather than an age-driven change in Coronaviridae abundance.
+
+[cluster 856] sample source / tissue type
+sample variable, not causal | Z = -2.71, q = 3.18e-02, log2FC = -5.12, 4 BioProjects, 4 findings
+Coronavirus RNA may be more abundant in infected respiratory or epithelial tissues than in plasma or lymphocyte-rich samples because infection is often localized to epithelial sites; differences in study and measurement methods could also contribute.
+
+[cluster 114] sampling timepoint
+sample variable, not causal | Z = -2.70, q = 3.21e-02, log2FC = -2.18, 10 BioProjects, 10 findings
+Differences in sampling time may capture different stages of infection or an experimental course, when viral replication and clearance produce varying coronavirus abundance; timepoint labels are study-specific, so the direction need not be consistent across projects.
+
+[cluster 789] Sampling location (latitude/longitude)
+sample variable, not causal | Z = -2.68, q = 3.38e-02, log2FC = -0.50, 5 BioProjects, 5 findings
+The coordinate-associated differences in Coronaviridae abundance may reflect differences in host, sample type, collection period, or study methods among the samples, rather than an effect of location itself.
+
+[cluster 884] Wastewater catchment population
+sample variable, not causal | Z = -2.68, q = 3.41e-02, log2FC = -1.44, 2 BioProjects, 4 findings
+These population labels may identify catchments or sampling contexts with lower measured coronavirus concentrations, due to differences in infection prevalence, wastewater dilution, or sampling and measurement conditions; the population attribute itself may simply mark those contexts.
+
+[cluster 1318] collection_date_attrib
+sample variable, not causal | Z = -2.67, q = 3.45e-02, log2FC = -9.25, 2 BioProjects, 2 findings
+The dates may mark distinct sampling cohorts or processing batches with different hosts, specimens, sequencing depth, or protocols, rather than a date-driven change in coronavirus abundance.
+
+[cluster 366] Collection date
+sample variable, not causal | Z = -2.64, q = 3.75e-02, log2FC = -6.40, 5 BioProjects, 7 findings
+These date-specific groups likely mark different sampling cohorts, hosts, locations, specimen types, or sequencing workflows; differences in sample composition or measurement, rather than collection date itself, may explain the varying coronavirus abundance.
+
+[cluster 86] Kidney tissue/source
+sample variable, causal | Z = -2.61, q = 3.96e-02, log2FC = -3.32, 10 BioProjects, 11 findings
+Kidney-derived samples often have lower Coronaviridae abundance because many coronaviruses replicate more readily in respiratory or gastrointestinal tissues; study and sample differences may explain exceptions.
+
+[cluster 982] Wastewater catchment population
+sample variable, not causal | Z = -2.60, q = 4.04e-02, log2FC = -1.88, 2 BioProjects, 4 findings
+The population attribute may identify distinct wastewater catchments with different sampling periods, flow, or community coronavirus activity, leading to lower measured Coronaviridae concentrations in the tagged groups; the association does not show that catchment population itself causes the difference.
+
+[cluster 1635] EGFP transfection or treatment
+sample condition, causal | Z = -2.59, q = 4.21e-02, log2FC = -3.62, 2 BioProjects, 2 findings
+EGFP-related experimental conditions may reduce coronavirus abundance by triggering antiviral responses in cells, with the different study contexts contributing to the observed differences.
+
+[cluster 1210] Remdesivir treatment
+chemical treatment, causal | Z = -2.55, q = 4.61e-02, log2FC = -4.83, 3 BioProjects, 3 findings
+Remdesivir may suppress coronavirus replication, reducing measured Coronaviridae abundance across the sampled systems.
+
+[cluster 1007] collection date
+sample variable, not causal | Z = -2.53, q = 4.77e-02, log2FC = -6.43, 3 BioProjects, 4 findings
+Specific collection dates may correspond to different studies, sample types, or sequencing batches with lower coronavirus abundance, while the comparison groups include heterogeneous samples and possibly a few high-abundance outliers; date is likely a proxy for these differences rather than a cause.
+
+[cluster 1592] Sample taxonomy and host metadata
+sample variable, not causal | Z = -2.52, q = 4.83e-02, log2FC = -2.49, 2 BioProjects, 2 findings
+The metadata-defined groups may represent different study populations, sample types, or collection and processing workflows, producing differences in measured coronaviridae concentration rather than a direct effect of the labels themselves.
+
+[cluster 454] collection_date_attrib
+sample variable, not causal | Z = -2.52, q = 4.83e-02, log2FC = -1.96, 5 BioProjects, 6 findings
+Collection dates may proxy for differences in study, site, host, specimen type, or sequencing workflow; these cohort and measurement differences could explain the abundance contrasts rather than a causal effect of the dates themselves.
+
+[cluster 242] collection location/jurisdiction
+sample variable, not causal | Z = -2.51, q = 4.95e-02, log2FC = -1.56, 6 BioProjects, 8 findings
+Regional differences in the mix of sampling sites, dates, hosts or specimen types, and methods could explain the abundance patterns without a direct effect of location.

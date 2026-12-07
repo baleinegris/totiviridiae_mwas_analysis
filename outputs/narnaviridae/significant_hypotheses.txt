@@ -1,0 +1,2249 @@
+560 clusters passing q < 0.05, heterogeneity p > 0.05, direction consistency > 0.8
+
+================================================================================
+HIGHER NARNAVIRIDAE (268 clusters)
+================================================================================
+
+[cluster 6687] RNA extraction and processing workflow
+other, causal | Z = 5.53, q = 2.52e-06, log2FC = 0.93, 3 BioProjects, 3 findings
+RNA-focused extraction and processing workflows may preferentially recover or retain Narnaviridae RNA, increasing its measured abundance across these studies without necessarily increasing its true abundance.
+
+[cluster 350] Peanut species, cultivar, and provenance
+sample variable, not causal | Z = 5.34, q = 6.60e-06, log2FC = 2.32, 7 BioProjects, 13 findings
+Peanut-associated metadata may track differences in fungal communities that host narnaviruses, leading to variation in measured narnavirus abundance; the association may also reflect sampling or sequencing differences.
+
+[cluster 80] Root tissue
+sample variable, causal | Z = 5.30, q = 8.00e-06, log2FC = 2.63, 17 BioProjects, 17 findings
+Root samples may contain more or different narnavirus-hosting fungi than non-root samples, leading to higher measured narnaviridae abundance.
+
+[cluster 56] Drought stress
+sample condition, causal | Z = 5.30, q = 8.14e-06, log2FC = 0.68, 18 BioProjects, 18 findings
+Drought stress may alter the abundance or physiology of fungal hosts, favoring Narnaviridae-carrying fungi or increasing viral replication within them, thereby raising measured Narnaviridae abundance.
+
+[cluster 8] Colon-associated sample type
+sample variable, causal | Z = 5.29, q = 8.60e-06, log2FC = 1.84, 20 BioProjects, 21 findings
+Colon-associated samples may contain more or different fungi carrying narnaviruses, leading to higher detected narnaviridae abundance; the pattern may also reflect study or processing differences.
+
+[cluster 41] shoot tissue
+sample variable, causal | Z = 5.13, q = 1.79e-05, log2FC = 1.43, 20 BioProjects, 20 findings
+Shoot samples may contain more or different narnavirus-carrying fungi, producing a higher measured Narnaviridae signal.
+
+[cluster 488] Triticum-associated samples
+sample variable, not causal | Z = 5.13, q = 1.79e-05, log2FC = 1.49, 12 BioProjects, 12 findings
+Triticum-associated samples may contain different or greater abundances of narnavirus-carrying fungi, explaining the elevated narnaviridae signal without implying infection of the plant itself; study and sequencing differences may also contribute.
+
+[cluster 14] Brain tissue
+sample variable, not causal | Z = 5.12, q = 1.86e-05, log2FC = 1.77, 21 BioProjects, 21 findings
+Fungal material carrying narnaviruses is more abundant or more readily captured in brain-derived samples; the association may also reflect differences in study or sample processing rather than viral infection of brain cells.
+
+[cluster 195] biological replicate 3
+sample variable, not causal | Z = 5.07, q = 2.37e-05, log2FC = 1.10, 15 BioProjects, 15 findings
+Replicate-3 labels may proxy for differences in fungal host abundance or narnavirus infection, as well as sample-processing or sequencing batches; these factors could explain the generally higher observed abundance without replicate number itself causing it.
+
+[cluster 4863] (no LLM name)
+unclassified, unknown | Z = 5.06, q = 2.57e-05, log2FC = 1.04, 5 BioProjects, 5 findings
+(no hypothesis)
+
+[cluster 643] Flower-bud tissue or developmental stage
+sample variable, causal | Z = 4.99, q = 3.45e-05, log2FC = 1.69, 11 BioProjects, 11 findings
+Flower buds may support more abundant or more active fungi carrying narnaviruses, raising the measured narnaviridae signal; this may reflect viruses in fungal hosts rather than infection of plant cells.
+
+[cluster 86] Lung-associated sample type
+sample variable, not causal | Z = 4.95, q = 4.22e-05, log2FC = 1.62, 17 BioProjects, 17 findings
+Lung-designated samples may contain more RNA from narnavirus-carrying fungi, raising measured narnaviridae abundance without implying infection of lung cells.
+
+[cluster 3527] Collection date
+sample variable, not causal | Z = 4.91, q = 5.12e-05, log2FC = 1.45, 5 BioProjects, 6 findings
+These date-associated differences may reflect distinct sampling cohorts, locations, host or fungal communities, or sequencing and processing batches; dates may therefore mark shared biological or technical contexts rather than directly causing changes in narnaviridae abundance.
+
+[cluster 403] Stem tissue
+sample variable, causal | Z = 4.89, q = 5.44e-05, log2FC = 1.92, 13 BioProjects, 13 findings
+Stem samples may contain more narnavirus-carrying fungi or other microbial hosts, producing higher narnaviridae abundance; the association may also reflect differences in sampling or study composition.
+
+[cluster 4641] Minnesota geographic origin
+sample variable, not causal | Z = 4.88, q = 5.68e-05, log2FC = 2.04, 4 BioProjects, 5 findings
+Samples labeled as originating in Minnesota may contain more narnavirus-carrying fungi or yeasts because of differences in sampled habitats or food types; the geographic label may also proxy for sample composition or sequencing differences.
+
+[cluster 378] Pollen/anther tissue and developmental stage
+sample condition, not causal | Z = 4.85, q = 6.40e-05, log2FC = 1.47, 12 BioProjects, 13 findings
+Pollen and anthers may carry more fungi that host Narnaviridae, leading to higher measured viral abundance; this signal may reflect associated fungi rather than infection of the plant itself.
+
+[cluster 549] Root tissue
+sample variable, causal | Z = 4.81, q = 7.36e-05, log2FC = 1.44, 11 BioProjects, 11 findings
+Root samples may have higher Narnaviridae abundance because they contain more or different fungal hosts carrying these viruses.
+
+[cluster 226] Stage 4 / late-stage status
+sample condition, not causal | Z = 4.80, q = 7.75e-05, log2FC = 1.23, 14 BioProjects, 14 findings
+Stage-associated changes may favor fungi carrying narnaviruses, or increase their representation in samples, producing a higher measured narnaviridae signal; sample composition and measurement effects may also contribute.
+
+[cluster 2152] (no LLM name)
+unclassified, unknown | Z = 4.74, q = 9.82e-05, log2FC = 1.99, 7 BioProjects, 8 findings
+(no hypothesis)
+
+[cluster 1880] Collection date
+sample variable, not causal | Z = 4.70, q = 1.15e-04, log2FC = 1.08, 4 BioProjects, 8 findings
+These date-associated groups may represent distinct sampling cohorts with different fungal-host abundance or infection levels, while collection date may also proxy for site, sample type, or sequencing and processing batches that influence measured Narnaviridae abundance.
+
+[cluster 3751] Collection date
+sample variable, not causal | Z = 4.70, q = 1.15e-04, log2FC = 2.05, 6 BioProjects, 6 findings
+A collection date may mark a shared sampling context—such as site, host, or campaign—with differing abundance of narnavirus-carrying fungi; date may also proxy technical batch effects rather than cause the abundance difference.
+
+[cluster 600] Sample metadata identifiers
+other, not causal | Z = 4.65, q = 1.42e-04, log2FC = 0.98, 5 BioProjects, 11 findings
+These labels likely mark different sample sources, groups, or processing batches whose fungal host composition or sequencing workflows differ, producing variation in measured narnaviridae abundance; the labels themselves are not necessarily biologically meaningful.
+
+[cluster 3546] Pine-associated sample identity
+sample variable, causal | Z = 4.62, q = 1.58e-04, log2FC = 0.86, 5 BioProjects, 6 findings
+Pine-associated samples may contain more or different fungi that host narnaviruses, contributing to their higher measured narnaviridae abundance.
+
+[cluster 144] Health/disease status
+sample condition, not causal | Z = 4.51, q = 2.46e-04, log2FC = 1.19, 16 BioProjects, 16 findings
+Narnaviridae abundance may track the abundance and composition of fungi that host these viruses; differences across health-status groups could therefore reflect shifts in fungal communities or sampling factors, rather than a direct effect of narnaviruses on health.
+
+[cluster 7881] Metadata value 108
+sample variable, not causal | Z = 4.47, q = 2.87e-04, log2FC = 2.30, 2 BioProjects, 2 findings
+Samples labeled 108 may come from sources or groups with more Narnaviridae-host fungi, explaining the higher abundance across both studies; the label itself need not cause the difference.
+
+[cluster 2675] Needle tissue status
+sample variable, not causal | Z = 4.46, q = 3.02e-04, log2FC = 3.13, 7 BioProjects, 7 findings
+Needle samples may contain more narnavirus-carrying fungal endophytes or pathogens, with higher fungal abundance in infected or symptomatic needles contributing to the measured narnaviridae signal.
+
+[cluster 4816] Aerial/aboveground tissue
+sample variable, causal | Z = 4.42, q = 3.63e-04, log2FC = 1.84, 5 BioProjects, 5 findings
+Aerial and aboveground plant tissues may harbor more or different narnavirus-carrying fungi, producing higher detected Narnaviridae abundance; this reflects a possible fungal-host mechanism rather than direct viral preference for plant tissue.
+
+[cluster 1233] Populus host identity (taxon or cultivar)
+sample variable, not causal | Z = 4.41, q = 3.66e-04, log2FC = 2.68, 8 BioProjects, 9 findings
+Different Populus taxa or cultivars may harbor different fungal communities, changing the abundance of fungi that carry narnaviruses; sampling and sequencing differences could also contribute.
+
+[cluster 116] Metadata completeness
+sample variable, not causal | Z = 4.38, q = 4.22e-04, log2FC = 1.95, 16 BioProjects, 16 findings
+Samples missing multiple metadata fields may disproportionately come from particular studies, sample types, or sequencing workflows, including fungal-rich samples. Greater fungal host material or differences in library preparation and measurement could explain the higher narnaviridae abundance; missing metadata is likely a proxy rather than a cause.
+
+[cluster 530] Stem tissue
+sample variable, not causal | Z = 4.38, q = 4.24e-04, log2FC = 1.77, 12 BioProjects, 12 findings
+Stem samples may contain more narnavirus-carrying fungi or other microbial hosts, elevating detected narnaviridae abundance; this association may also reflect differences in species, sampling, or sequencing.
+
+[cluster 189] Bone marrow sample type
+sample variable, not causal | Z = 4.32, q = 5.41e-04, log2FC = 1.39, 13 BioProjects, 15 findings
+Marrow-labeled samples may contain more fungal material carrying narnaviruses, or may share processing or sequencing factors that increase detection; this does not imply narnaviruses infect marrow cells.
+
+[cluster 1101] Soil metagenome
+sample condition, causal | Z = 4.30, q = 5.78e-04, log2FC = 0.97, 10 BioProjects, 10 findings
+Soil environments may support more abundant or diverse fungal hosts, including narnavirus-carrying fungi, leading to higher narnaviridae levels in soil samples.
+
+[cluster 2326] Fungal-associated condition
+sample condition, causal | Z = 4.29, q = 5.85e-04, log2FC = 1.69, 6 BioProjects, 8 findings
+These conditions may alter the abundance or composition of fungi that host narnaviruses, changing the amount of narnaviridae detected. Thus, differences in fungal biomass or host prevalence could explain the findings without requiring a direct effect on the viruses.
+
+[cluster 5723] collection_date_attrib
+sample variable, not causal | Z = 4.28, q = 6.13e-04, log2FC = 2.09, 4 BioProjects, 4 findings
+Collection dates may mark distinct sampling cohorts, sites, or processing batches with different abundance of narnavirus-associated fungi, producing the observed differences in Narnaviridae abundance; the dates themselves are not necessarily causal.
+
+[cluster 8294] Bern location and collection date
+sample variable, not causal | Z = 4.23, q = 7.36e-04, log2FC = 5.44, 2 BioProjects, 2 findings
+Bern samples, including those collected on 2016-04-21, may have contained more narnavirus-carrying fungal hosts, producing elevated abundance; this may reflect sample composition rather than a causal effect of location or date.
+
+[cluster 1304] (no LLM name)
+unclassified, unknown | Z = 4.22, q = 7.79e-04, log2FC = 1.21, 8 BioProjects, 9 findings
+(no hypothesis)
+
+[cluster 7909] SRA public-release metadata
+other, not causal | Z = 4.20, q = 8.08e-04, log2FC = 2.30, 2 BioProjects, 2 findings
+A shared study or sequencing batch may have included more fungal-associated material or used methods that captured fungal viral RNA more effectively; the release timestamps are likely proxies for those differences rather than causes.
+
+[cluster 7604] L. maculans presence or culture
+sample condition, causal | Z = 4.20, q = 8.08e-04, log2FC = 4.23, 2 BioProjects, 2 findings
+L. maculans may carry a narnavirus, so samples containing the fungus—whether inoculated or grown axenically—would contain more viral RNA.
+
+[cluster 4144] Host strain, genotype, and RNA preparation
+sample variable, causal | Z = 4.20, q = 8.11e-04, log2FC = 4.76, 5 BioProjects, 6 findings
+Host genetic background and cellular state may affect narnavirus replication or persistence, while cytoplasmic RNA preparation may enrich its RNA and increase measured abundance.
+
+[cluster 68] Embryo status
+sample variable, causal | Z = 4.16, q = 9.35e-04, log2FC = 1.38, 18 BioProjects, 18 findings
+Embryo-associated samples may contain more narnavirus-carrying fungi or fungal material, potentially maternally transferred, which contributes to the higher measured narnaviridae abundance without implying infection of embryo cells.
+
+[cluster 3014] Grapevine-associated sample attributes
+sample variable, causal | Z = 4.16, q = 9.35e-04, log2FC = 0.64, 6 BioProjects, 7 findings
+Grapevine host, disease status, and tissue or culture conditions may alter the abundance or composition of fungi carrying narnaviruses, changing the measured Narnaviridae signal.
+
+[cluster 542] PBMC sample status
+sample variable, not causal | Z = 4.15, q = 9.60e-04, log2FC = 1.06, 12 BioProjects, 12 findings
+PBMC-associated narnavirus signal may reflect fungal material or fungal RNA co-isolated with the blood-cell fraction, with differences in sample processing or sequencing also contributing.
+
+[cluster 1742] (no LLM name)
+unclassified, unknown | Z = 4.15, q = 9.72e-04, log2FC = 0.90, 8 BioProjects, 8 findings
+(no hypothesis)
+
+[cluster 1939] Host age/developmental stage
+sample variable, causal | Z = 4.12, q = 1.05e-03, log2FC = 0.93, 8 BioProjects, 8 findings
+Age-related changes in fungal host abundance or composition may alter Narnaviridae levels, with the direction and size of the association varying across developmental stages and study contexts.
+
+[cluster 1763] (no LLM name)
+unclassified, unknown | Z = 4.11, q = 1.09e-03, log2FC = 1.78, 8 BioProjects, 8 findings
+(no hypothesis)
+
+[cluster 1207] sex/gender
+sample variable, causal | Z = 4.11, q = 1.09e-03, log2FC = 1.02, 9 BioProjects, 9 findings
+Sex-associated physiology may alter fungal host communities, indirectly changing Narnaviridae abundance; differences across studies may also reflect sample and sequencing factors.
+
+[cluster 602] sex_attrib=female
+sample variable, not causal | Z = 4.10, q = 1.15e-03, log2FC = 2.61, 11 BioProjects, 11 findings
+Female-labeled samples may contain more Narnaviridae-hosting fungi, or differ in sample type or study composition, producing a higher measured viral signal without implying a direct effect of sex.
+
+[cluster 10] Heart tissue/source
+sample variable, not causal | Z = 4.07, q = 1.25e-03, log2FC = 1.32, 20 BioProjects, 21 findings
+Heart-labeled samples may contain more RNA from fungi carrying narnaviruses, raising measured Narnaviridae abundance; this may reflect fungal material or study and processing differences rather than infection of heart cells.
+
+[cluster 716] Female-associated metadata label
+sample variable, not causal | Z = 4.06, q = 1.28e-03, log2FC = 2.12, 11 BioProjects, 11 findings
+Female-labeled samples may have higher narnaviridae abundance because they contain more or different fungi that host narnaviruses, or because sample type, study, and sequencing differences are unevenly distributed between groups; this need not reflect a direct effect of sex.
+
+[cluster 372] Sex (female vs other)
+sample variable, causal | Z = 4.05, q = 1.30e-03, log2FC = 1.26, 13 BioProjects, 13 findings
+Female-associated physiology may alter fungal host abundance or composition, indirectly increasing Narnaviridae signal; study and sample-type differences could also contribute.
+
+[cluster 3272] Sampling depth
+sample variable, causal | Z = 4.04, q = 1.37e-03, log2FC = 0.55, 6 BioProjects, 7 findings
+Depth-associated environmental conditions may alter the abundance or activity of fungal hosts, contributing to differences in Narnaviridae abundance; the direction may vary by habitat and site.
+
+[cluster 94] fruit tissue/sample
+sample variable, causal | Z = 4.02, q = 1.45e-03, log2FC = 1.08, 17 BioProjects, 17 findings
+Fruit samples may support greater abundance of fungi that host narnaviruses, increasing the viral signal detected in those samples; this association could also reflect sampling or sequencing differences.
+
+[cluster 985] UK location or lineage metadata
+sample variable, not causal | Z = 3.99, q = 1.62e-03, log2FC = 1.46, 10 BioProjects, 10 findings
+The pattern may reflect differences in sample composition and study or sequencing workflows: UK-labeled groups may include more fungal material or narnavirus-carrying fungi, while Uk-1 samples may include less, without the metadata labels themselves causing the abundance differences.
+
+[cluster 490] tissue type (leaf vs. non-leaf)
+sample variable, causal | Z = 3.96, q = 1.81e-03, log2FC = 0.96, 12 BioProjects, 12 findings
+Leaf samples may contain more narnavirus-carrying fungi, whose greater abundance could produce higher measured narnaviridae levels.
+
+[cluster 2818] Rust-associated fungal samples
+sample condition, not causal | Z = 3.96, q = 1.83e-03, log2FC = 2.29, 5 BioProjects, 7 findings
+Narnaviridae abundance may track the amount and composition of rust-associated fungal material, including whether the fungi carry narnaviruses; this could explain the associations across different rust pathogens, hosts, and sample types.
+
+[cluster 5529] age_attrib
+sample variable, not causal | Z = 3.95, q = 1.90e-03, log2FC = 1.81, 5 BioProjects, 5 findings
+Age-associated differences in fungal host abundance or composition may lead to higher narnaviridae signals; the associations could also reflect differences in sample type, study, or sequencing batch.
+
+[cluster 4984] Metadata missingness pattern
+other, not causal | Z = 3.94, q = 1.99e-03, log2FC = 1.90, 5 BioProjects, 5 findings
+Missing metadata may mark different cohorts, sample types, or sequencing batches with more fungal material or better recovery of fungal and viral RNA, producing higher measured Narnaviridae abundance; the association need not be caused by the missingness itself.
+
+[cluster 1991] T1 timepoint or developmental-stage label
+sample condition, not causal | Z = 3.94, q = 1.99e-03, log2FC = 1.60, 8 BioProjects, 8 findings
+T1-labeled samples may represent biological stages or sampling points where fungal hosts of Narnaviridae are more abundant or active, increasing measured viral abundance; the labels may differ in meaning across studies, and other sample or technical factors could also explain the associations.
+
+[cluster 1042] collection timing and sampling context
+sample variable, not causal | Z = 3.92, q = 2.10e-03, log2FC = 1.12, 9 BioProjects, 10 findings
+Seasonal or site-specific differences in fungal host abundance or composition may increase detected Narnaviridae, though the metadata may also proxy for study, sample-type, or sequencing differences.
+
+[cluster 4155] biliary disease or tissue status
+sample condition, not causal | Z = 3.92, q = 2.10e-03, log2FC = 2.15, 6 BioProjects, 6 findings
+Altered biliary and tumor environments may be associated with changes in fungi carrying narnaviruses, causing the higher measured signal to reflect fungal material rather than infection of human cells.
+
+[cluster 46] drought stress
+sample condition, causal | Z = 3.91, q = 2.18e-03, log2FC = 1.34, 19 BioProjects, 19 findings
+Drought may alter fungal host communities or host physiology, increasing Narnaviridae abundance through shifts toward infected fungal taxa or greater viral replication; observed differences may also reflect sample composition or measurement effects.
+
+[cluster 4130] Developmental stage and growth conditions
+sample variable, causal | Z = 3.91, q = 2.19e-03, log2FC = 0.74, 6 BioProjects, 6 findings
+Developmental stage or cultivation conditions may alter the abundance or activity of fungal hosts, indirectly changing narnavirus abundance.
+
+[cluster 860] Tissue type
+sample variable, causal | Z = 3.90, q = 2.21e-03, log2FC = 1.35, 10 BioProjects, 10 findings
+Root samples may contain more fungal biomass or more Narnaviridae-carrying fungi than other tissues, leading to higher measured Narnaviridae abundance.
+
+[cluster 72] Root tissue/root-associated sample
+sample variable, not causal | Z = 3.89, q = 2.28e-03, log2FC = 2.01, 18 BioProjects, 18 findings
+Fungal biomass or the abundance of narnavirus-carrying fungi may be higher in root-associated samples, yielding more detected Narnaviridae; this association may also reflect study or sequencing differences.
+
+[cluster 1426] sampling depth
+sample variable, not causal | Z = 3.88, q = 2.37e-03, log2FC = 0.88, 6 BioProjects, 9 findings
+Depth-associated environmental gradients may alter the abundance or composition of fungal hosts, contributing to differences in narnaviridae abundance; study and sequencing differences could also contribute.
+
+[cluster 6492] Subject identity (subject ID)
+sample variable, causal | Z = 3.87, q = 2.43e-03, log2FC = 5.90, 3 BioProjects, 3 findings
+Subject-associated differences in fungal host abundance or composition may explain the higher narnaviridae signal across these findings; the IDs themselves may instead proxy for sample or processing differences.
+
+[cluster 1220] Synchronized ENA/INSDC last-update timestamp
+other, not causal | Z = 3.87, q = 2.46e-03, log2FC = 0.80, 8 BioProjects, 9 findings
+The shared timestamps likely mark record-submission or metadata-update batches that are proxies for differences in study composition, sample types, or sequencing and processing workflows. Those differences may affect fungal material or viral-RNA detection, explaining the higher Narnaviridae means; the timestamps themselves are unlikely to cause the abundance differences.
+
+[cluster 1950] Tissue histology/status
+sample condition, not causal | Z = 3.86, q = 2.50e-03, log2FC = 1.66, 6 BioProjects, 8 findings
+Variation in tissue state and sample composition may be associated with changes in fungi that host Narnaviridae, so the measured signal may reflect fungal abundance or community differences rather than direct infection of animal cells.
+
+[cluster 4227] (no LLM name)
+unclassified, unknown | Z = 3.86, q = 2.53e-03, log2FC = 1.20, 6 BioProjects, 6 findings
+(no hypothesis)
+
+[cluster 6637] Subject/source-material identifier
+sample variable, not causal | Z = 3.84, q = 2.70e-03, log2FC = 5.81, 3 BioProjects, 3 findings
+Samples linked to particular subjects or source materials may contain more narnavirus-infected fungi, producing higher narnaviridae signals; sample-processing or sequencing-batch effects could also contribute.
+
+[cluster 30] Muscle tissue
+sample variable, not causal | Z = 3.83, q = 2.76e-03, log2FC = 1.38, 20 BioProjects, 20 findings
+The higher narnaviridae signal in muscle-labeled samples may reflect differences in fungal abundance or composition, since narnaviruses are commonly associated with fungi, rather than infection of muscle cells; host, sampling, and sequencing differences may also contribute.
+
+[cluster 1791] collection date
+sample variable, not causal | Z = 3.83, q = 2.79e-03, log2FC = 1.53, 8 BioProjects, 8 findings
+Sampling dates may proxy differences in season, location, host or study/batch that affect fungal-host abundance and therefore narnavirus levels; the dates themselves are not established as causal.
+
+[cluster 3096] Sampling site/location
+sample variable, not causal | Z = 3.81, q = 2.98e-03, log2FC = 1.50, 6 BioProjects, 7 findings
+Site-specific environmental conditions may shape fungal host abundance or community composition, leading to differences in Narnaviridae abundance across the sampled groups.
+
+[cluster 142] biological replicate 1 status
+sample variable, not causal | Z = 3.80, q = 3.08e-03, log2FC = 0.98, 16 BioProjects, 16 findings
+The replicate label may be associated with study-specific biological conditions or processing batches that differ in fungal host abundance or narnavirus infection, producing the observed abundance differences; the label itself is not causal.
+
+[cluster 3577] sex_attrib
+sample variable, causal | Z = 3.80, q = 3.08e-03, log2FC = 0.91, 6 BioProjects, 6 findings
+Male-associated biological factors, such as hormonal or immune differences, may alter fungal communities and increase the abundance of fungi carrying narnaviruses; study and sample differences could also contribute.
+
+[cluster 2437] Sample metadata context
+sample variable, not causal | Z = 3.74, q = 3.70e-03, log2FC = 1.39, 6 BioProjects, 7 findings
+Higher narnaviridae abundance in these metadata-defined groups may reflect greater co-occurrence or carryover of narnavirus-bearing fungi or yeast, potentially correlated with sample handling or sequencing batch, rather than effects of the named cell types or treatments.
+
+[cluster 364] Biological replicate 3
+sample variable, not causal | Z = 3.73, q = 3.83e-03, log2FC = 1.25, 13 BioProjects, 13 findings
+Samples labeled biological replicate 3 may contain more narnavirus-carrying fungal biomass or differ in processing, making the replicate label a marker rather than a cause of higher measured abundance.
+
+[cluster 1072] developmental stage (adult vs. other)
+sample variable, causal | Z = 3.73, q = 3.86e-03, log2FC = 2.89, 10 BioProjects, 10 findings
+Adult samples may harbor more or different narnavirus-carrying fungi, increasing the measured Narnaviridae signal; sample and study differences may also contribute.
+
+[cluster 832] treatment status
+sample condition, causal | Z = 3.72, q = 3.94e-03, log2FC = 1.05, 10 BioProjects, 10 findings
+Treatments may indirectly reduce the abundance or activity of fungal hosts, lowering Narnaviridae abundance in treated samples.
+
+[cluster 383] Young leaf / early developmental stage
+sample condition, not causal | Z = 3.69, q = 4.43e-03, log2FC = 1.36, 13 BioProjects, 13 findings
+Young or actively developing leaves may support a different or more abundant community of narnavirus-hosting fungi, increasing measured Narnaviridae abundance; the association may reflect fungal abundance and sampling differences rather than direct plant infection.
+
+[cluster 1366] sex
+sample variable, causal | Z = 3.69, q = 4.45e-03, log2FC = 1.41, 9 BioProjects, 9 findings
+Female-associated physiological or immune differences may alter fungal host abundance or composition, indirectly changing Narnaviridae abundance; the pattern may also reflect confounding factors such as sample type or processing.
+
+[cluster 802] Root tissue
+sample variable, causal | Z = 3.68, q = 4.50e-03, log2FC = 2.03, 10 BioProjects, 10 findings
+The higher narnaviridae signal in root samples may arise because roots harbor more or different narnavirus-carrying fungi than other tissues.
+
+[cluster 3473] Tissue type
+sample variable, not causal | Z = 3.67, q = 4.76e-03, log2FC = 1.11, 6 BioProjects, 6 findings
+Tissue-specific differences in fungal communities or fungal-host abundance may explain the higher narnavirus levels across these tissue groups, since narnaviruses are commonly associated with fungi.
+
+[cluster 210] Biological replicate 2
+sample variable, not causal | Z = 3.65, q = 4.99e-03, log2FC = 1.54, 15 BioProjects, 15 findings
+Replicate-2 samples may contain more Narnaviridae-carrying fungal hosts, or higher viral loads in those hosts, making the replicate label a proxy for sample composition rather than a cause.
+
+[cluster 4965] Inoculation status
+sample condition, causal | Z = 3.65, q = 4.99e-03, log2FC = 0.61, 5 BioProjects, 5 findings
+Inoculation may introduce Narnaviridae-carrying fungi or favor their growth, increasing the measured viral abundance across these studies.
+
+[cluster 1673] Plate/batch metadata
+other, not causal | Z = 3.65, q = 4.99e-03, log2FC = 2.01, 7 BioProjects, 8 findings
+The associations may reflect differences in sample composition, fungal biomass, or processing and sequencing effects across plates, rather than a direct biological effect of the plate labels.
+
+[cluster 2831] Twig tissue and damage status
+sample condition, causal | Z = 3.64, q = 5.07e-03, log2FC = 1.17, 7 BioProjects, 7 findings
+Woody twig tissues, especially when damaged, may favor narnavirus-carrying fungi; greater abundance of those fungi could explain the higher narnaviridae signal across these samples.
+
+[cluster 6315] collection date
+sample variable, not causal | Z = 3.64, q = 5.10e-03, log2FC = 0.79, 4 BioProjects, 4 findings
+Different collection dates may mark sampling campaigns with different host, location, or sample-type composition—or different processing batches—leading to varying fungal-host representation and measured narnaviridae abundance.
+
+[cluster 596] Synchronized ENA/INSDC last-update timestamp
+other, not causal | Z = 3.64, q = 5.17e-03, log2FC = 1.56, 11 BioProjects, 11 findings
+The shared timestamp likely marks records updated or submitted in administrative batches that differ in sample composition, sequencing workflows, or processing, making it a proxy for factors associated with Narnaviridae abundance rather than a biological cause.
+
+[cluster 8092] Missing SRA metadata
+other, not causal | Z = 3.62, q = 5.47e-03, log2FC = 5.73, 2 BioProjects, 2 findings
+A shared explanation is that samples with missing SRA metadata represent distinct submission cohorts, batches, or study types enriched for fungal material or RNA-sequencing protocols that capture viral RNA; the missingness is a proxy for these factors rather than the cause of higher narnaviridae abundance.
+
+[cluster 51] Root tissue
+sample variable, causal | Z = 3.60, q = 5.74e-03, log2FC = 1.41, 19 BioProjects, 19 findings
+Root samples may contain more or different narnavirus-hosting fungi, whose viral RNA contributes to higher measured Narnaviridae abundance.
+
+[cluster 3749] Temperature
+sample condition, causal | Z = 3.60, q = 5.84e-03, log2FC = 1.48, 6 BioProjects, 6 findings
+Temperature may alter the abundance or activity of fungal hosts of Narnaviridae, or viral replication within those hosts, changing measured narnavirus abundance; the observed associations may also reflect differences among samples.
+
+[cluster 3123] (no LLM name)
+unclassified, unknown | Z = 3.59, q = 6.03e-03, log2FC = 1.09, 7 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 3767] Collection date
+sample variable, not causal | Z = 3.55, q = 6.81e-03, log2FC = 0.83, 6 BioProjects, 6 findings
+Sampling dates may mark distinct cohorts, sites, or processing batches with different fungal-host abundance, producing higher Narnaviridae levels; the dates themselves are not established as causal.
+
+[cluster 2939] Sampling time and individual
+sample variable, causal | Z = 3.55, q = 6.87e-03, log2FC = 3.09, 6 BioProjects, 7 findings
+Fungal host abundance or community composition varied across the sampled dates and individuals, producing higher narnaviridae abundance in those groups.
+
+[cluster 4715] Plant tissue/host context
+sample variable, causal | Z = 3.54, q = 6.95e-03, log2FC = 2.46, 4 BioProjects, 5 findings
+Plant-associated samples, particularly Primula veris leaves and early-germinating seeds, may contain more abundant or active narnavirus-carrying fungi, raising the measured narnaviridae signal without implying infection of the plant itself.
+
+[cluster 3239] Sample provenance and context
+sample variable, not causal | Z = 3.54, q = 7.14e-03, log2FC = 1.01, 5 BioProjects, 7 findings
+Differences in sample types, fungal material, and collection or processing workflows associated with these metadata attributes may alter detection of fungi-associated narnaviruses; the attributes may therefore mark cohort and measurement differences rather than cause the abundance differences.
+
+[cluster 222] Genotype or ecotype
+genetic perturbation, not causal | Z = 3.53, q = 7.20e-03, log2FC = 1.08, 14 BioProjects, 14 findings
+Fungal-host abundance or physiology may differ across genotype or ecotype groups, indirectly changing the abundance of fungi-associated narnaviruses; the observed association may also reflect differences in sample composition or sequencing.
+
+[cluster 2461] SRA metadata update timestamp
+other, not causal | Z = 3.50, q = 7.90e-03, log2FC = 0.43, 7 BioProjects, 7 findings
+The timestamp may tag records updated in batches that differ in study, sample source, fungal content, or sequencing and processing methods; these differences could explain the varying narnaviridae abundance, rather than the timestamp itself.
+
+[cluster 2705] Sample metadata group
+sample variable, not causal | Z = 3.49, q = 8.12e-03, log2FC = 0.74, 6 BioProjects, 7 findings
+These metadata groups may proxy differences in fungal host abundance or host composition, which could in turn explain differences in narnavirus abundance; the labels themselves are not established causes.
+
+[cluster 2315] age/developmental stage
+sample variable, not causal | Z = 3.47, q = 8.65e-03, log2FC = 1.93, 8 BioProjects, 8 findings
+Age-related changes in feeding and microbial maturation may alter the abundance of fungal hosts carrying Narnaviridae, producing the observed differences in viral signal; study and sample differences may also contribute.
+
+[cluster 5543] Peyer’s patch tissue
+sample variable, causal | Z = 3.47, q = 8.66e-03, log2FC = 0.87, 4 BioProjects, 5 findings
+Peyer’s patches may contain or capture more RNA from gut-associated fungi that carry narnaviruses, elevating the measured narnaviridae signal without implying direct infection of mammalian tissue.
+
+[cluster 3981] replicate_attrib
+sample variable, not causal | Z = 3.47, q = 8.74e-03, log2FC = 1.99, 6 BioProjects, 6 findings
+Replicate annotation may proxy for differences in study, sample composition, or sequencing protocols that affect detection of fungal-associated narnaviruses, rather than directly affecting abundance.
+
+[cluster 1199] Host genotype/cultivar
+genetic perturbation, causal | Z = 3.45, q = 9.10e-03, log2FC = 1.13, 8 BioProjects, 9 findings
+Genetic background may alter the abundance or composition of fungi that host narnaviruses, changing the measured narnaviridae signal; study and sequencing differences could also contribute.
+
+[cluster 1064] Missing phenotype or xenograft-source metadata
+sample variable, not causal | Z = 3.45, q = 9.20e-03, log2FC = 1.80, 9 BioProjects, 10 findings
+Missing metadata may mark differences in sample types, fungal content, study design, or sequencing methods; these factors could explain variation in narnaviridae abundance rather than the missing annotation itself.
+
+[cluster 36] Kidney-related sample type
+sample variable, causal | Z = 3.43, q = 9.58e-03, log2FC = 1.70, 19 BioProjects, 20 findings
+Kidney-related samples may contain more RNA from fungi carrying narnaviruses, increasing the measured narnaviridae signal without implying infection of kidney cells.
+
+[cluster 2281] male sex attribute
+sample variable, not causal | Z = 3.43, q = 9.58e-03, log2FC = 2.59, 8 BioProjects, 8 findings
+Male-labeled samples may differ in fungal abundance or fungal community composition, or in study, specimen type, and processing factors that affect fungal material; because narnaviruses are primarily associated with fungi, these differences could explain the higher measured signal without a direct effect of sex.
+
+[cluster 674] Control status
+sample condition, causal | Z = 3.43, q = 9.59e-03, log2FC = 0.78, 11 BioProjects, 11 findings
+Across these studies, disease or experimental conditions may alter the abundance of fungal hosts carrying Narnaviridae, changing the measured narnavirus signal; differences in sample and study context may also contribute.
+
+[cluster 4598] (no LLM name)
+unclassified, unknown | Z = 3.42, q = 9.77e-03, log2FC = 1.49, 6 BioProjects, 6 findings
+(no hypothesis)
+
+[cluster 6357] Avocado-associated sample context
+sample variable, causal | Z = 3.42, q = 9.92e-03, log2FC = 0.89, 4 BioProjects, 4 findings
+Avocado-associated tissues or growth conditions may favor fungi that host narnaviruses, increasing measured narnaviridae abundance without implying infection of the avocado itself.
+
+[cluster 1690] Grain tissue or developmental stage
+sample variable, not causal | Z = 3.39, q = 1.07e-02, log2FC = 1.26, 8 BioProjects, 8 findings
+Grain-related tissues and developmental stages may differ in fungal abundance or community composition, shifting measured Narnaviridae levels; the mixed directions may also reflect study or sequencing differences.
+
+[cluster 447] Hippocampus
+sample variable, not causal | Z = 3.39, q = 1.07e-02, log2FC = 1.36, 10 BioProjects, 12 findings
+Hippocampus-labelled samples may contain more RNA from fungi that host Narnaviridae, producing higher measured viral abundance; the pattern may also reflect study or processing differences rather than a direct effect of hippocampal tissue.
+
+[cluster 1721] Biological replicate 3
+sample variable, not causal | Z = 3.39, q = 1.08e-02, log2FC = 1.15, 8 BioProjects, 8 findings
+Replicate-3 labels may proxy differences in fungal host abundance or infection status, or shared processing batches, rather than replicate number itself causing higher Narnaviridae abundance.
+
+[cluster 5530] collection date
+sample variable, not causal | Z = 3.37, q = 1.15e-02, log2FC = 0.93, 5 BioProjects, 5 findings
+Sampling dates may proxy for differences in host, location, sample type, or processing batch that affect the abundance of fungi carrying narnaviruses; the dates themselves are not necessarily causal.
+
+[cluster 8234] collection date
+sample variable, not causal | Z = 3.35, q = 1.22e-02, log2FC = 1.58, 2 BioProjects, 2 findings
+Across both projects, the dated samples may represent particular collection events, sites, or sample groups with more abundant narnavirus-hosting fungi; collection date may also proxy for study or sequencing-batch differences rather than cause the higher abundance.
+
+[cluster 3208] ENA/INSDC last-update timestamp
+other, not causal | Z = 3.35, q = 1.22e-02, log2FC = 1.00, 6 BioProjects, 7 findings
+Shared archive update timestamps may identify batches of records with different sample composition or sequencing workflows, including differences in fungal material or viral-RNA detection, rather than a biological effect of the timestamps themselves.
+
+[cluster 1961] Replicate status
+sample variable, not causal | Z = 3.34, q = 1.24e-02, log2FC = 2.21, 8 BioProjects, 8 findings
+Samples labeled as replicate 2 may be enriched for fungal hosts carrying narnaviruses, or differ in sample processing and sequencing, leading to higher measured narnaviridae abundance; the replicate label itself need not cause the difference.
+
+[cluster 3618] Geographic location
+sample variable, causal | Z = 3.34, q = 1.24e-02, log2FC = 2.29, 6 BioProjects, 6 findings
+Regional environmental conditions may favor fungal hosts or fungal communities with higher narnavirus prevalence, increasing measured narnaviridae abundance.
+
+[cluster 6126] Leaf tissue/sample type
+sample variable, not causal | Z = 3.34, q = 1.25e-02, log2FC = 1.00, 4 BioProjects, 4 findings
+Leaf-associated samples may contain more narnavirus-carrying fungi, increasing detected narnavirus RNA; this association could also reflect differences in sampling or sequencing.
+
+[cluster 745] Fat-related tissue and sample attributes
+sample variable, not causal | Z = 3.33, q = 1.25e-02, log2FC = 0.62, 10 BioProjects, 11 findings
+Fat-related sample labels may track differences in fungal host abundance or composition, which could explain variation in narnaviridae measurements without implying a consistent causal effect of adipose tissue itself.
+
+[cluster 4522] Missing geographic metadata
+sample variable, not causal | Z = 3.32, q = 1.32e-02, log2FC = 1.16, 6 BioProjects, 6 findings
+Missing geographic metadata may mark differences in study composition, sample type, fungal content, or sequencing methods that influence observed Narnaviridae abundance, rather than directly affecting abundance.
+
+[cluster 4191] age
+sample variable, not causal | Z = 3.32, q = 1.32e-02, log2FC = 2.12, 6 BioProjects, 6 findings
+Ages 61–64 may be associated with differences in fungal communities or fungal-host abundance, which could alter narnaviridae levels; cohort, sample-type, or sequencing differences could also explain the pattern.
+
+[cluster 6635] Floral tissue type
+sample variable, causal | Z = 3.31, q = 1.36e-02, log2FC = 1.40, 3 BioProjects, 3 findings
+Floral tissues, including cleistogamous inflorescences, may harbor more fungi carrying narnaviruses than other tissues, leading to higher measured Narnaviridae abundance.
+
+[cluster 2573] collection_date_attrib
+sample variable, not causal | Z = 3.30, q = 1.38e-02, log2FC = 2.30, 6 BioProjects, 7 findings
+Collection dates may proxy for differences in sampling location, host or fungal community, season, or sequencing batch; these factors could explain the varying narnaviridae abundances across dates rather than the dates themselves causing the differences.
+
+[cluster 8218] collection_date_attrib
+sample variable, not causal | Z = 3.30, q = 1.38e-02, log2FC = 1.34, 2 BioProjects, 2 findings
+Different collection dates may mark sampling campaigns with distinct host, location, or sample-type composition, leading to differences in fungal biomass or narnavirus prevalence; shared processing batches could also contribute.
+
+[cluster 95] Leaf tissue
+sample variable, causal | Z = 3.29, q = 1.39e-02, log2FC = 0.91, 17 BioProjects, 17 findings
+Leaf samples may contain more abundant or different narnavirus-carrying fungi, increasing the measured Narnaviridae signal.
+
+[cluster 5391] collection date
+sample variable, not causal | Z = 3.29, q = 1.40e-02, log2FC = 0.89, 5 BioProjects, 5 findings
+Samples collected on the highlighted dates may come from distinct sites, host groups, or sampling and processing batches with more fungal material or more fungi carrying Narnaviridae; the dates likely mark these cohort differences rather than a shared causal effect.
+
+[cluster 455] developmental stage/maturity
+sample condition, causal | Z = 3.27, q = 1.51e-02, log2FC = 1.42, 11 BioProjects, 12 findings
+Mature samples may contain more abundant or established fungal communities carrying Narnaviridae, leading to higher measured viral abundance.
+
+[cluster 525] Human-derived sample status
+sample variable, not causal | Z = 3.27, q = 1.52e-02, log2FC = 1.55, 11 BioProjects, 12 findings
+Human-labeled samples may contain or recover more RNA from fungi carrying narnaviruses; the association may also reflect differences in specimen type or sequencing and processing methods.
+
+[cluster 2663] Sample age or developmental time
+sample variable, causal | Z = 3.26, q = 1.53e-02, log2FC = 1.32, 7 BioProjects, 7 findings
+Age-related changes in the host or environment may shift the abundance or activity of narnavirus-carrying fungi, leading to higher narnaviridae levels at the sampled ages.
+
+[cluster 730] Root-associated sample type
+sample variable, causal | Z = 3.26, q = 1.54e-02, log2FC = 1.16, 11 BioProjects, 11 findings
+Root-associated samples may contain more or different Narnaviridae-hosting fungi, increasing the measured viral abundance; variation in fungal communities could also explain the grafted-root exception.
+
+[cluster 4933] Plant sample context (tissue, species, or developmental stage)
+sample variable, not causal | Z = 3.26, q = 1.55e-02, log2FC = 3.03, 5 BioProjects, 5 findings
+These metadata-defined plant sample groups may differ in the amount or activity of narnavirus-carrying fungi, leading to higher narnavirus signal without implying infection of the plant itself.
+
+[cluster 7031] Recorded age
+sample variable, not causal | Z = 3.25, q = 1.57e-02, log2FC = 2.05, 3 BioProjects, 3 findings
+Ages 61 and 67 may identify cohorts with greater abundance or activity of fungi hosting Narnaviridae, or with different sample and sequencing characteristics, rather than age itself directly increasing viral abundance.
+
+[cluster 1309] Host genotype/wild-type status
+genetic perturbation, causal | Z = 3.25, q = 1.58e-02, log2FC = 1.12, 9 BioProjects, 9 findings
+Host genetic background or condition may indirectly alter the abundance or composition of narnavirus-carrying fungi, producing differences in measured narnaviridae abundance.
+
+[cluster 5495] INSDC/ENA last-update timestamp
+other, not causal | Z = 3.24, q = 1.59e-02, log2FC = 2.10, 5 BioProjects, 5 findings
+These timestamps likely mark record-update batches that differ in study composition, host or sample type, and sequencing or processing methods; those differences may affect detected narnaviridae abundance, while the timestamps themselves are not causal.
+
+[cluster 2149] (no LLM name)
+unclassified, unknown | Z = 3.24, q = 1.60e-02, log2FC = 1.09, 8 BioProjects, 8 findings
+(no hypothesis)
+
+[cluster 1054] Geographic location (USA vs non-USA)
+sample variable, not causal | Z = 3.24, q = 1.62e-02, log2FC = 1.58, 10 BioProjects, 10 findings
+USA-labeled samples may contain a different mix of fungal hosts and environments in which narnaviruses are common, leading to different measured abundance; sample type, study, or sequencing differences could also explain the pattern.
+
+[cluster 755] Normal vs non-normal status
+sample condition, causal | Z = 3.23, q = 1.63e-02, log2FC = 1.57, 11 BioProjects, 11 findings
+Health or disease status may alter the abundance or composition of fungi that host Narnaviridae, thereby changing the measured viral abundance.
+
+[cluster 390] Lung cancer/tumor status
+sample condition, not causal | Z = 3.22, q = 1.69e-02, log2FC = 1.66, 10 BioProjects, 13 findings
+Lung tumor samples may contain a different fungal community, including more fungi carrying narnaviruses, so the higher measured narnaviridae signal may reflect fungal abundance or composition rather than infection of tumor cells; technical and sampling differences could also contribute.
+
+[cluster 2236] Diet and feeding condition
+sample condition, causal | Z = 3.22, q = 1.71e-02, log2FC = 0.93, 8 BioProjects, 8 findings
+Dietary or feeding states may alter the gut environment, changing the abundance or activity of fungal hosts and thereby changing measured narnaviridae levels.
+
+[cluster 4764] collection_date_attrib
+sample variable, not causal | Z = 3.20, q = 1.77e-02, log2FC = 1.89, 5 BioProjects, 5 findings
+Dates associated with higher narnaviridae abundance may mark project-specific sampling campaigns, sites, or batches with more abundant or infected fungal hosts; the dates themselves are likely proxies rather than causes.
+
+[cluster 8006] sample_number_attrib
+sample variable, not causal | Z = 3.20, q = 1.78e-02, log2FC = 1.47, 2 BioProjects, 2 findings
+Sample-number groups may proxy for cohorts or processing batches with greater fungal content or different fungal hosts, leading to higher measured narnaviridae abundance.
+
+[cluster 5368] (no LLM name)
+unclassified, unknown | Z = 3.20, q = 1.78e-02, log2FC = 1.63, 5 BioProjects, 5 findings
+(no hypothesis)
+
+[cluster 7544] C2 metadata status
+sample variable, causal | Z = 3.20, q = 1.79e-02, log2FC = 1.31, 2 BioProjects, 2 findings
+C2 may mark samples or isolates with more abundant or more permissive fungal hosts that support Narnaviridae, leading to higher viral abundance.
+
+[cluster 4328] U.S. Carolinas location
+sample variable, not causal | Z = 3.19, q = 1.82e-02, log2FC = 1.36, 6 BioProjects, 6 findings
+Samples from the Carolinas may differ in narnaviridae abundance because they contain different fungal communities or host types; the observed pattern may also reflect differences in sample composition or study and sequencing methods, rather than a causal effect of location.
+
+[cluster 1277] age_attrib
+sample variable, not causal | Z = 3.19, q = 1.85e-02, log2FC = 2.62, 9 BioProjects, 9 findings
+Age labels may be associated with differences in fungal host abundance or composition, producing higher measured Narnaviridae levels; the pattern may also reflect study, sample-type, or batch differences rather than an effect of age itself.
+
+[cluster 4854] collection_date_attrib
+sample variable, not causal | Z = 3.19, q = 1.87e-02, log2FC = 0.75, 5 BioProjects, 5 findings
+Date-specific samples may come from distinct sites, hosts, or sampling and processing batches with different fungal communities or fungal biomass, leading to differences in narnavirus abundance; the dates themselves need not cause the differences.
+
+[cluster 4420] Wastewater jurisdiction/location
+sample variable, causal | Z = 3.18, q = 1.88e-02, log2FC = 0.94, 3 BioProjects, 6 findings
+Geographic differences in catchment conditions and seasonal inputs may change the amount of narnavirus-hosting fungal material entering wastewater, contributing to the observed abundance differences.
+
+[cluster 2363] Swab sample type
+sample variable, not causal | Z = 3.18, q = 1.88e-02, log2FC = 1.96, 7 BioProjects, 7 findings
+Swab samples may capture different amounts or communities of fungi that host Narnaviridae, producing differing viral abundance across sampled sites; the pattern may also reflect study or technical differences rather than swabbing itself.
+
+[cluster 5194] Host genotype or line designation
+sample variable, causal | Z = 3.18, q = 1.88e-02, log2FC = 1.17, 5 BioProjects, 5 findings
+Host genetic background may alter the abundance or composition of fungi that host Narnaviridae, thereby changing viral abundance across samples.
+
+[cluster 131] Biological replicate 2
+sample variable, not causal | Z = 3.17, q = 1.91e-02, log2FC = 0.89, 16 BioProjects, 16 findings
+Second biological replicates may differ in fungal host abundance or narnavirus infection, while replicate labels may also track study conditions or processing batches; these underlying differences could explain the varying narnaviridae levels.
+
+[cluster 1858] developmental or disease stage
+sample variable, not causal | Z = 3.17, q = 1.91e-02, log2FC = 0.59, 7 BioProjects, 8 findings
+Stage-related changes in fungal community composition or activity may alter the abundance of fungi carrying narnaviruses, producing stage-associated differences in measured narnaviridae abundance.
+
+[cluster 321] Sex (male)
+sample variable, not causal | Z = 3.17, q = 1.92e-02, log2FC = 0.82, 13 BioProjects, 13 findings
+Male-associated physiology, behavior, or exposures may correlate with fungal community composition or abundance, yielding more narnavirus-carrying fungi and a higher measured narnaviridae signal; the pattern may also reflect confounding across sample types or studies.
+
+[cluster 546] Cerebellum-associated sample labels
+sample variable, not causal | Z = 3.17, q = 1.92e-02, log2FC = 0.79, 11 BioProjects, 12 findings
+Higher or lower narnaviridae signal in cerebellum-labeled samples may reflect differences in fungal material carrying narnaviruses, or sample processing and sequencing factors, rather than infection of cerebellar cells.
+
+[cluster 4152] Environmental sample context
+sample condition, not causal | Z = 3.17, q = 1.93e-02, log2FC = 2.34, 6 BioProjects, 6 findings
+These sample contexts may contain more abundant or more frequently infected fungal hosts, resulting in higher measured narnavirus abundance; differences in sampling or sequencing could also contribute.
+
+[cluster 856] DNA-source metadata missingness
+sample variable, not causal | Z = 3.16, q = 1.99e-02, log2FC = 0.64, 10 BioProjects, 10 findings
+Missing or unreported DNA-source metadata may proxy differences in study annotation, sample composition, or RNA-inclusive sequencing workflows that affect detection of Narnaviridae, rather than having a biological effect itself.
+
+[cluster 971] BC/BCC-labeled sample groups
+sample variable, not causal | Z = 3.13, q = 2.13e-02, log2FC = 2.99, 8 BioProjects, 10 findings
+These labels may mark distinct sample types, strains, or sources that differ in fungal-host abundance or sequencing conditions, producing differences in detected narnaviridae without a shared direct biological effect.
+
+[cluster 1841] SRA record timestamps
+other, not causal | Z = 3.13, q = 2.13e-02, log2FC = 1.24, 8 BioProjects, 8 findings
+The timestamps likely mark metadata release or update batches that differ in study composition, sample types, hosts, or sequencing workflows; these factors, rather than the dates themselves, could explain the abundance differences.
+
+[cluster 7328] Collection date
+sample variable, not causal | Z = 3.12, q = 2.16e-02, log2FC = 2.19, 2 BioProjects, 2 findings
+Samples collected on the highlighted dates may represent particular sites, hosts, sampling campaigns, or processing batches with greater abundance of fungi carrying narnaviridae; the dates may mark these differences rather than cause higher abundance.
+
+[cluster 3030] Disease, treatment, or time point
+sample condition, causal | Z = 3.12, q = 2.16e-02, log2FC = 1.27, 7 BioProjects, 7 findings
+Changes in disease or experimental conditions over time may alter fungal host abundance or activity, thereby changing measured narnaviridae abundance.
+
+[cluster 73] Spleen tissue
+sample variable, causal | Z = 3.11, q = 2.22e-02, log2FC = 0.93, 18 BioProjects, 18 findings
+The spleen’s blood-filtering and immune-surveillance functions may capture fungal cells or material carrying narnaviruses, increasing narnavirus RNA detected in spleen samples without implying infection of spleen cells.
+
+[cluster 272] biological replicate 3
+sample variable, causal | Z = 3.11, q = 2.23e-02, log2FC = 1.00, 14 BioProjects, 14 findings
+These samples may contain more Narnaviridae-carrying fungal hosts, or higher infection levels in those hosts, raising measured viral abundance; replicate-specific processing or sequencing effects could also contribute.
+
+[cluster 4364] Post-infection or sampling timepoint
+sample condition, causal | Z = 3.10, q = 2.29e-02, log2FC = 0.97, 6 BioProjects, 6 findings
+Later or otherwise specific sampling times may coincide with changes in fungal host abundance or activity, increasing measured Narnaviridae through more infected fungal biomass or greater viral replication; the pattern could also reflect differences in sample composition or processing.
+
+[cluster 845] Nitrogen treatment/availability
+chemical treatment, causal | Z = 3.10, q = 2.32e-02, log2FC = 1.05, 7 BioProjects, 10 findings
+Nitrogen availability may alter the abundance or activity of fungal hosts carrying Narnaviridae, indirectly changing measured narnavirus abundance; the direction may depend on the study and conditions.
+
+[cluster 7688] Sample identifiers (individual and sample number)
+sample variable, not causal | Z = 3.09, q = 2.33e-02, log2FC = 2.56, 2 BioProjects, 2 findings
+The identifier-defined groups may differ in fungal host abundance or composition, leading to different narnavirus levels; the associations may also reflect study or sequencing differences rather than a biological effect of the identifiers.
+
+[cluster 3567] Collection year
+sample variable, not causal | Z = 3.09, q = 2.35e-02, log2FC = 2.48, 6 BioProjects, 6 findings
+Year-associated differences in sample composition, particularly fungal host abundance, or study and sequencing batch may explain the higher narnaviridae measurements; collection year itself is likely a proxy rather than a cause.
+
+[cluster 2126] Missing metadata annotations
+other, not causal | Z = 3.09, q = 2.35e-02, log2FC = 0.87, 8 BioProjects, 8 findings
+Missing metadata across these BioProjects may mark differences in study composition, sample source, or sequencing and processing workflows that affect fungal material or viral RNA detection; it is a proxy for those factors rather than a direct cause of higher measured narnaviridae abundance.
+
+[cluster 5763] Geographic collection location
+sample variable, causal | Z = 3.09, q = 2.36e-02, log2FC = 1.76, 4 BioProjects, 4 findings
+Differences in local ecological and sampling contexts may correspond to differences in fungal host abundance or infection rates, which could affect observed narnaviridae abundance.
+
+[cluster 1005] sex_attrib (male vs. other)
+sample variable, causal | Z = 3.09, q = 2.36e-02, log2FC = 0.78, 10 BioProjects, 10 findings
+Sex-associated hormonal or immune differences may alter fungal host abundance or composition, producing differences in narnaviridae signal across studies.
+
+[cluster 1327] Environmental sampling context (date, location, and source)
+sample variable, causal | Z = 3.08, q = 2.42e-02, log2FC = 0.91, 9 BioProjects, 9 findings
+Variation in local or seasonal conditions may change the abundance or composition of fungi carrying narnaviruses, leading to differences in measured Narnaviridae abundance across samples.
+
+[cluster 7964] Collection date
+sample variable, not causal | Z = 3.07, q = 2.48e-02, log2FC = 0.54, 2 BioProjects, 2 findings
+Sampling on these dates may mark particular sites, host groups, or sequencing batches with greater abundance of fungi carrying Narnaviridae, rather than the dates themselves causing higher viral abundance.
+
+[cluster 506] pancreas tissue/source
+sample variable, causal | Z = 3.07, q = 2.49e-02, log2FC = 1.20, 11 BioProjects, 12 findings
+Pancreas-labeled samples may differ in abundance or composition of fungi carrying narnaviruses, changing the measured narnaviridae signal; study and processing differences may also contribute.
+
+[cluster 2265] BMDM/macrophage condition
+sample condition, not causal | Z = 3.06, q = 2.56e-02, log2FC = 0.65, 3 BioProjects, 8 findings
+Differences in narnaviridae signal across macrophage samples may reflect varying amounts of fungal material carrying narnavirus RNA, or sample-processing and sequencing effects, rather than narnavirus infection of macrophages.
+
+[cluster 675] Ecotype metadata status
+sample variable, not causal | Z = 3.05, q = 2.59e-02, log2FC = 1.54, 11 BioProjects, 11 findings
+Missing, None, or not-applicable ecotype annotations may mark different studies, host or sample types, and sequencing workflows; these differences could alter fungal-host abundance or viral RNA recovery and thereby explain the observed narnaviridae differences.
+
+[cluster 7004] collection date
+sample variable, not causal | Z = 3.05, q = 2.61e-02, log2FC = 3.26, 3 BioProjects, 3 findings
+Samples collected on these dates may come from campaigns, sites, or host groups with more Narnaviridae-infected fungi; collection date may also track sequencing or processing batches rather than cause the abundance differences.
+
+[cluster 5352] cultivar/genotype identity
+sample variable, causal | Z = 3.04, q = 2.63e-02, log2FC = 1.27, 5 BioProjects, 5 findings
+Different cultivars or genotypes may favor fungal communities that host Narnaviridae, resulting in higher narnavirus abundance.
+
+[cluster 4312] Sequencing platform and run metadata
+other, not causal | Z = 3.04, q = 2.63e-02, log2FC = 2.11, 3 BioProjects, 6 findings
+These associations may reflect differences in study and sample composition, fungal content, library preparation, sequencing depth, or detection pipelines linked to sequencing metadata, rather than a biological effect of the sequencing platform.
+
+[cluster 2783] Sample condition
+sample condition, causal | Z = 3.04, q = 2.65e-02, log2FC = 0.50, 7 BioProjects, 7 findings
+These differing conditions may alter the abundance or physiology of fungal hosts carrying Narnaviridae, producing the observed shifts in viral abundance.
+
+[cluster 5363] ENA/INSDC public-release timestamp
+other, not causal | Z = 3.04, q = 2.66e-02, log2FC = 0.71, 5 BioProjects, 5 findings
+These timestamps likely mark distinct submission or sequencing cohorts that differed in fungal content or RNA-sequencing methods, affecting measured Narnaviridae abundance; the timestamps themselves are not causal.
+
+[cluster 1603] Sample treatment/condition
+sample condition, not causal | Z = 3.04, q = 2.66e-02, log2FC = 0.71, 8 BioProjects, 8 findings
+The differing metadata labels may mark sample-specific fungal host or contaminant abundance, sequencing batches, or shifts in relative RNA composition; these factors could explain the varying Narnaviridae signal without a shared direct treatment effect.
+
+[cluster 1114] Salt treatment
+chemical treatment, causal | Z = 3.03, q = 2.73e-02, log2FC = 2.28, 9 BioProjects, 9 findings
+Salt stress may alter fungal host abundance or physiology, changing narnavirus levels; the direction may depend on the sample and host community.
+
+[cluster 5140] Fruit developmental stage
+sample variable, causal | Z = 3.02, q = 2.81e-02, log2FC = 2.71, 3 BioProjects, 5 findings
+Changes in fruit development may alter the abundance or composition of fungi that carry narnaviruses, changing measured narnaviridae abundance without necessarily indicating infection of plant cells.
+
+[cluster 7030] SRA record timestamp batch
+other, not causal | Z = 3.01, q = 2.84e-02, log2FC = 1.72, 3 BioProjects, 3 findings
+Shared archive timestamps may mark groups of records from particular studies or processing batches with more fungal material or methods that better detect fungal RNA viruses, making the timestamps proxies for sample composition or protocols rather than causes of the abundance differences.
+
+[cluster 1590] Sample identifiers or labels containing 6
+sample variable, not causal | Z = 3.01, q = 2.84e-02, log2FC = 0.88, 7 BioProjects, 8 findings
+The varied labels may mark different sample types, host communities, or processing batches; differences in fungal host abundance or composition could therefore explain the associated variation in narnaviridae, without the labels themselves having a shared biological effect.
+
+[cluster 1935] Biological replicate label
+sample variable, not causal | Z = 3.01, q = 2.86e-02, log2FC = 1.08, 8 BioProjects, 8 findings
+Replicate 1 may be associated with sample groups or processing batches containing more fungal host material, which could increase measured Narnaviridae abundance; the label itself is unlikely to cause the difference.
+
+[cluster 572] Wastewater catchment context
+sample variable, causal | Z = 3.01, q = 2.87e-02, log2FC = 0.57, 5 BioProjects, 11 findings
+Catchment characteristics associated with population size and urban wastewater may affect fungal biomass, dilution, and wastewater inputs; these factors could change measured Narnaviridae abundance, with the metadata values acting as proxies rather than direct causes.
+
+[cluster 4188] cell type and culture context
+sample variable, not causal | Z = 3.01, q = 2.87e-02, log2FC = 4.66, 6 BioProjects, 6 findings
+The elevated signal may reflect fungal material carrying narnaviruses that co-occurs with particular cell cultures or processing workflows, rather than narnavirus infection of the human cells; study, batch, or contamination effects could contribute.
+
+[cluster 679] Floral tissue or developmental stage
+sample variable, causal | Z = 3.00, q = 2.88e-02, log2FC = 1.50, 11 BioProjects, 11 findings
+Floral tissues may harbor more or different narnavirus-carrying fungi than other sampled tissues, increasing the measured narnavirus signal.
+
+[cluster 3447] Biological replicate 2 designation
+sample variable, not causal | Z = 3.00, q = 2.89e-02, log2FC = 0.91, 6 BioProjects, 6 findings
+Replicate 2 samples may differ in fungal host abundance or infection levels, or be associated with different processing batches, leading to variation in measured Narnaviridae abundance.
+
+[cluster 1535] developmental stage / time after anthesis
+sample variable, not causal | Z = 3.00, q = 2.90e-02, log2FC = 0.91, 8 BioProjects, 9 findings
+Developmental timing may be associated with shifts in fungal host abundance or activity, which could explain differences in narnaviridae levels across samples.
+
+[cluster 6545] collection date
+sample variable, not causal | Z = 3.00, q = 2.92e-02, log2FC = 2.14, 3 BioProjects, 3 findings
+Different collection dates may mark distinct sampling campaigns, sites, or host communities with varying fungal abundance, or shared sequencing batches, thereby producing higher narnaviridae measurements.
+
+[cluster 1354] Salinity-related conditions
+sample condition, causal | Z = 2.99, q = 3.00e-02, log2FC = 1.06, 6 BioProjects, 9 findings
+Salinity may alter the abundance, composition, or physiology of fungal hosts, indirectly changing Narnaviridae abundance; the direction may depend on the specific environment and host community.
+
+[cluster 2061] Missing metadata fields
+other, not causal | Z = 2.98, q = 3.06e-02, log2FC = 1.46, 6 BioProjects, 8 findings
+Missing metadata may mark differences in study, host or sample type, and sequencing protocols; samples from fungal-rich material or RNA-focused studies may therefore show higher narnaviridae abundance, without missingness itself causing the difference.
+
+[cluster 1392] River/freshwater sampling context
+sample condition, causal | Z = 2.98, q = 3.06e-02, log2FC = 0.50, 8 BioProjects, 9 findings
+River environments may transport or support more fungal hosts or fungal material carrying Narnaviridae, increasing the viral signal measured in many river-associated samples.
+
+[cluster 575] Mock treatment/inoculation status
+sample condition, causal | Z = 2.97, q = 3.10e-02, log2FC = 2.57, 11 BioProjects, 11 findings
+Mock samples may retain more fungal hosts carrying Narnaviridae, while experimental treatments or inoculations alter or suppress those fungi and thereby reduce the associated viral signal.
+
+[cluster 4777] sample group metadata
+sample variable, causal | Z = 2.97, q = 3.13e-02, log2FC = 3.55, 4 BioProjects, 5 findings
+Differences in fungal host abundance, community composition, or host compatibility across the sample groups could lead to differences in narnavirus abundance.
+
+[cluster 1340] Blood-derived sample type
+sample variable, not causal | Z = 2.97, q = 3.13e-02, log2FC = 3.53, 9 BioProjects, 9 findings
+Higher narnaviridae signals across blood-derived samples may reflect fungal cells or fungal RNA carrying narnaviruses, or sample-processing contamination, rather than infection of human blood cells.
+
+[cluster 2613] Developmental stage (DAP/DAF)
+sample condition, causal | Z = 2.97, q = 3.14e-02, log2FC = 2.19, 4 BioProjects, 7 findings
+Developmental progression may alter the abundance or activity of fungi carrying narnaviruses, producing stage-specific changes in narnaviridae abundance.
+
+[cluster 6401] Geographic location and site context
+sample variable, not causal | Z = 2.96, q = 3.15e-02, log2FC = 2.59, 3 BioProjects, 4 findings
+Geographic and site-specific conditions may be associated with different fungal host communities, affecting narnaviridae abundance; however, the pattern may also reflect differences in sample types, studies, or sequencing methods.
+
+[cluster 3296] Cultivar/genotype/strain background
+sample variable, causal | Z = 2.96, q = 3.15e-02, log2FC = 1.04, 6 BioProjects, 7 findings
+These biological backgrounds may shape the abundance or composition of fungi that host Narnaviridae, indirectly raising the measured viral signal; the observed associations may also be confounded by sampling or sequencing factors.
+
+[cluster 3492] Plant sample context
+sample variable, causal | Z = 2.96, q = 3.20e-02, log2FC = 2.01, 6 BioProjects, 6 findings
+Differences in plant cultivar, tissue, developmental stage, or growing conditions may alter fungal communities that host narnaviruses, changing the measured narnaviridae abundance without requiring direct infection of the plants.
+
+[cluster 7815] collection date
+sample variable, not causal | Z = 2.96, q = 3.21e-02, log2FC = 1.14, 2 BioProjects, 2 findings
+A collection date may mark a particular sampling context—such as site, host or fungal-community composition—or a processing batch that influenced measured narnavirus abundance, rather than date itself causing the difference.
+
+[cluster 3000] Stem tissue/stage
+sample variable, not causal | Z = 2.95, q = 3.22e-02, log2FC = 1.12, 7 BioProjects, 7 findings
+Stem samples may contain more abundant or different narnavirus-carrying fungi, including endophytes that accumulate as stems mature, leading to higher measured narnaviridae abundance.
+
+[cluster 5922] Collection year (2015)
+sample variable, not causal | Z = 2.95, q = 3.24e-02, log2FC = 0.88, 4 BioProjects, 4 findings
+2015 samples may be disproportionately drawn from fungal-rich hosts or environments, or from studies and sequencing batches that differ from other years, producing higher measured narnaviridae abundance; the year itself may be a proxy for these differences.
+
+[cluster 1527] Sample-group metadata
+sample variable, causal | Z = 2.94, q = 3.30e-02, log2FC = 0.50, 5 BioProjects, 9 findings
+Differences in fungal host abundance or composition across sample groups may explain higher narnaviridae abundance; some associations may also reflect sequencing or processing differences.
+
+[cluster 5249] Sample provenance metadata (subject/provider)
+sample variable, not causal | Z = 2.93, q = 3.34e-02, log2FC = 2.66, 5 BioProjects, 5 findings
+Missing or specific subject/provider fields may mark different sample types, study workflows, or fungal content that affect detected narnaviridae abundance, rather than the metadata fields themselves having an effect.
+
+[cluster 3501] Sample metadata group or identifier
+sample variable, not causal | Z = 2.92, q = 3.46e-02, log2FC = 1.81, 4 BioProjects, 6 findings
+These metadata values may distinguish sample groups, hosts, or processing batches that differ in fungal content or sequencing depth; because Narnaviridae are commonly associated with fungi, those differences could explain the observed abundance patterns.
+
+[cluster 3465] Study-specific sample metadata groups
+sample variable, not causal | Z = 2.92, q = 3.47e-02, log2FC = 1.82, 4 BioProjects, 6 findings
+The attribute values may mark sample types, collection groups, or processing batches that differ in fungal biomass or fungal-host composition, leading to different narnaviridae abundances; the labels themselves are not established as causes.
+
+[cluster 912] adult female status
+sample variable, not causal | Z = 2.91, q = 3.52e-02, log2FC = 1.15, 8 BioProjects, 10 findings
+Higher narnaviridae abundance in adult-female samples may reflect greater abundance or different composition of narnavirus-carrying fungi, rather than direct infection of the sampled animals.
+
+[cluster 2144] age_attrib
+sample variable, not causal | Z = 2.91, q = 3.53e-02, log2FC = 0.79, 8 BioProjects, 8 findings
+Age-labeled groups may differ in fungal community composition or cohort and sampling characteristics, which could change measured Narnaviridae abundance without age directly causing the difference.
+
+[cluster 878] Root tissue
+sample variable, causal | Z = 2.91, q = 3.55e-02, log2FC = 2.19, 10 BioProjects, 10 findings
+Root samples may contain more abundant or different fungal communities, including fungi that host narnaviruses, contributing to higher measured narnaviridae abundance.
+
+[cluster 7732] M9/MN9 sample grouping
+sample variable, not causal | Z = 2.91, q = 3.55e-02, log2FC = 1.25, 2 BioProjects, 2 findings
+M9/MN9-labelled samples may represent a collection or sample context enriched in fungal hosts, or a shared processing context that yields higher measured narnaviridae abundance; the labels themselves do not establish a causal effect.
+
+[cluster 7811] collection_date_attrib
+sample variable, not causal | Z = 2.91, q = 3.56e-02, log2FC = 2.16, 2 BioProjects, 2 findings
+In both projects, the dates may mark sampling campaigns with more fungal hosts carrying narnaviruses; the dates themselves are likely proxies for those sampling differences rather than causes.
+
+[cluster 8280] Gambian Mandinka cohort (dbSNP batch 1061891)
+sample variable, not causal | Z = 2.90, q = 3.56e-02, log2FC = 2.36, 2 BioProjects, 2 findings
+The shared cohort metadata may mark samples with more fungal material or different collection and processing conditions, producing higher detected narnaviridae abundance across both projects; the association need not reflect ancestry.
+
+[cluster 92] Seed-associated tissue status
+sample condition, causal | Z = 2.90, q = 3.59e-02, log2FC = 0.91, 17 BioProjects, 17 findings
+Seed-associated samples may contain more narnavirus-carrying fungi, whose viral RNA raises measured Narnaviridae abundance without implying direct infection of the plant.
+
+[cluster 1230] Germany-associated sampling location
+sample variable, not causal | Z = 2.90, q = 3.63e-02, log2FC = 1.05, 9 BioProjects, 9 findings
+Differences in fungal host abundance or community composition across Germany-associated samples may explain the varying narnaviridae levels; the association may also reflect differences in sample types or study methods.
+
+[cluster 6300] Sample type (carpel or Steinernema carpocapsae)
+sample variable, not causal | Z = 2.90, q = 3.63e-02, log2FC = 1.70, 4 BioProjects, 4 findings
+These sample types may contain more narnavirus-bearing fungi or associated microbes, elevating the measured narnaviridae signal without implying direct infection of the plant or nematode.
+
+[cluster 2606] Host and infection status
+sample condition, not causal | Z = 2.90, q = 3.63e-02, log2FC = 1.71, 6 BioProjects, 7 findings
+These metadata-defined groups may differ in the abundance or activity of fungi that host narnaviruses, producing higher narnaviridae measurements without indicating that the group labels themselves cause the difference.
+
+[cluster 115] Day 3 timepoint
+sample variable, not causal | Z = 2.89, q = 3.66e-02, log2FC = 0.31, 16 BioProjects, 16 findings
+Day 3 may coincide with shifts in the abundance or activity of fungal hosts, which could alter measured Narnaviridae levels; the association does not establish that timepoint itself causes the change.
+
+[cluster 377] Brain tissue and region metadata
+sample variable, not causal | Z = 2.89, q = 3.70e-02, log2FC = 2.13, 11 BioProjects, 13 findings
+The varied brain-region and tissue labels may mark differences in sample handling, sequencing batches, or fungal-associated RNA carried into samples; these factors could affect measured narnaviridae abundance without indicating infection of brain cells or a causal effect of the labeled region.
+
+[cluster 1143] Treatment/condition status
+sample condition, causal | Z = 2.89, q = 3.70e-02, log2FC = 1.33, 9 BioProjects, 9 findings
+Treatments or host conditions may change the abundance or infection prevalence of fungal hosts carrying Narnaviridae, leading to differences in measured viral abundance.
+
+[cluster 3571] Plant genetic background and phenotype
+sample variable, causal | Z = 2.88, q = 3.71e-02, log2FC = 0.78, 4 BioProjects, 6 findings
+Plant genetic background or phenotype may shape associated fungal communities, changing the abundance of fungi that carry narnaviruses and thereby the measured narnaviridae abundance.
+
+[cluster 4595] (no LLM name)
+unclassified, unknown | Z = 2.88, q = 3.71e-02, log2FC = 1.03, 6 BioProjects, 6 findings
+(no hypothesis)
+
+[cluster 4447] Collection month (November)
+sample variable, not causal | Z = 2.88, q = 3.72e-02, log2FC = 0.40, 6 BioProjects, 6 findings
+Across these studies, November samples may differ from other samples in location, host, sample type, fungal-host community, or sequencing and processing methods; these differences could account for varying narnaviridae abundance without a consistent causal effect of November itself.
+
+[cluster 617] Sediment-associated environment
+sample condition, causal | Z = 2.88, q = 3.72e-02, log2FC = 1.33, 11 BioProjects, 11 findings
+Sediments and related solids or biofilms may support or accumulate fungi that host Narnaviridae, increasing the measured viral signal in these samples.
+
+[cluster 8211] Goat breed
+sample variable, causal | Z = 2.88, q = 3.74e-02, log2FC = 0.76, 2 BioProjects, 2 findings
+Breed-associated differences in diet, environment, or husbandry may shape exposure to fungi carrying narnaviruses, leading to more narnaviridae-associated RNA in samples without implying direct infection of goats.
+
+[cluster 3393] Sample-group identifiers (P09/P9, PEL017/PEL019)
+sample variable, not causal | Z = 2.88, q = 3.76e-02, log2FC = 1.97, 4 BioProjects, 6 findings
+These labels may mark sample groups with different fungal abundance or fungal community composition, leading to different levels of narnavirus-associated fungi; study, collection, or processing differences could also contribute.
+
+[cluster 4766] Sample tissue or source
+sample variable, not causal | Z = 2.86, q = 3.89e-02, log2FC = 2.45, 4 BioProjects, 5 findings
+Variation in narnaviridae abundance across these sample groups may reflect differences in the amount or composition of associated fungi carrying narnaviruses, rather than differences in viral infection of the sampled plants.
+
+[cluster 121] Frontal/prefrontal cortex region
+sample variable, not causal | Z = 2.86, q = 3.89e-02, log2FC = 0.51, 15 BioProjects, 16 findings
+Frontal-cortex samples may contain more RNA from fungi carrying narnaviruses, or differ in fungal composition; the association may also reflect sample handling or sequencing differences rather than viral enrichment in brain tissue.
+
+[cluster 6674] Fish host species
+sample variable, causal | Z = 2.86, q = 3.90e-02, log2FC = 4.38, 3 BioProjects, 3 findings
+Differences in fish-associated fungal communities may explain the higher narnavirus abundance across these fish samples, with fungi carrying narnaviruses rather than the fish themselves accounting for the signal.
+
+[cluster 6853] Age around 71–72
+sample variable, not causal | Z = 2.86, q = 3.93e-02, log2FC = 1.07, 3 BioProjects, 3 findings
+Age-related differences in fungal host abundance or community composition may explain the higher narnaviridae signal, though sample and sequencing differences could also contribute.
+
+[cluster 1189] Sample context and composition
+sample variable, not causal | Z = 2.85, q = 3.94e-02, log2FC = 1.86, 6 BioProjects, 9 findings
+Differences in plant, culture, and growth context may change how much narnavirus-carrying fungal material is present in a sample, leading to different measured narnaviridae levels without implying that the metadata traits directly affect the viruses.
+
+[cluster 3537] Family ID
+sample variable, not causal | Z = 2.84, q = 4.06e-02, log2FC = 0.48, 5 BioProjects, 6 findings
+Families may differ in fungal abundance or community composition, leading to differences in the abundance of fungi-associated narnaviruses.
+
+[cluster 5328] replicate_attrib=2
+sample variable, not causal | Z = 2.84, q = 4.12e-02, log2FC = 0.55, 5 BioProjects, 5 findings
+Samples labeled replicate 2 may represent distinct sample groups or processing batches with different abundances of fungal hosts that carry Narnaviridae; the replicate label itself is not necessarily causal.
+
+[cluster 1940] Ovary tissue
+sample condition, not causal | Z = 2.84, q = 4.13e-02, log2FC = 1.85, 7 BioProjects, 8 findings
+Ovary samples may contain more narnavirus-carrying fungi or fungal-associated material than other samples, increasing their measured narnaviridae abundance.
+
+[cluster 2607] Age
+sample variable, not causal | Z = 2.83, q = 4.15e-02, log2FC = 0.88, 7 BioProjects, 7 findings
+Ages recorded in these groups may mark cohorts or sampling contexts with different abundances of narnavirus-hosting fungi; study, sample-type, or processing differences could also explain the pattern, so age itself need not be causal.
+
+[cluster 1637] age_attrib
+sample variable, not causal | Z = 2.83, q = 4.19e-02, log2FC = 0.61, 8 BioProjects, 8 findings
+Variation in the fungal communities or abundance of fungi hosting Narnaviridae may be associated with the recorded age attribute, producing differences in measured viral abundance; study, sample-type, or technical differences could also explain the pattern.
+
+[cluster 1596] Male-associated sex and tissue
+sample variable, causal | Z = 2.83, q = 4.19e-02, log2FC = 1.08, 7 BioProjects, 8 findings
+Male-associated physiological conditions or reproductive-tissue environments may alter the abundance or composition of fungi hosting Narnaviridae, resulting in higher measured narnavirus abundance; the pattern may also reflect correlated sample or study factors.
+
+[cluster 421] B-cell sample type
+sample variable, causal | Z = 2.82, q = 4.24e-02, log2FC = 1.53, 12 BioProjects, 12 findings
+B-cell-associated samples may carry more fungal material or share processing conditions that introduce fungal material, producing higher narnaviridae reads without implying infection of B cells.
+
+[cluster 1165] Polysome-associated RNA fraction
+sample condition, not causal | Z = 2.82, q = 4.24e-02, log2FC = 1.34, 9 BioProjects, 9 findings
+Narnavirus positive-sense RNA can be translated, so polysome-based fractionation may enrich or deplete it in measured samples depending on fractionation protocol and the balance between translation and replication; the observed associations may also reflect differences in sample composition.
+
+[cluster 5161] April collection date
+sample variable, not causal | Z = 2.82, q = 4.25e-02, log2FC = 1.30, 5 BioProjects, 5 findings
+Seasonal conditions in April may favor fungi that host narnaviruses, increasing their abundance in sampled material; however, differences in study, location, sample type, or sequencing could also explain the pattern.
+
+[cluster 4363] Ant species and sample context
+sample variable, causal | Z = 2.82, q = 4.29e-02, log2FC = 2.07, 4 BioProjects, 6 findings
+Differences in narnaviridae abundance may reflect differences in the amount of fungal material associated with each ant sample or collection context, since narnaviridae are commonly associated with fungi; the signal need not indicate infection of the ants themselves.
+
+[cluster 2700] Host developmental or treatment condition
+sample condition, causal | Z = 2.81, q = 4.33e-02, log2FC = 0.36, 6 BioProjects, 7 findings
+Developmental stage, chemical exposure, or cellular perturbation may alter the abundance or activity of narnavirus-carrying fungi, changing the measured narnaviridae signal.
+
+[cluster 307] Blood sample status
+sample variable, not causal | Z = 2.81, q = 4.33e-02, log2FC = 0.58, 13 BioProjects, 13 findings
+Blood-labeled samples may contain more RNA from narnavirus-carrying fungi, or differ in processing and study composition; this could explain their higher narnaviridae signal without implying infection of human blood cells.
+
+[cluster 3840] Insect-associated fungal material
+sample variable, causal | Z = 2.81, q = 4.34e-02, log2FC = 1.41, 5 BioProjects, 6 findings
+Contextual differences in insect species, food, collection conditions, or sample source may change the abundance of fungi carrying narnaviruses, producing the observed variation in narnavirus reads without implying infection of the insects themselves.
+
+[cluster 5714] age_attrib
+sample variable, not causal | Z = 2.81, q = 4.34e-02, log2FC = 1.40, 4 BioProjects, 4 findings
+Age groups may differ in fungal host abundance or composition, affecting narnavirus levels; inconsistent directions across projects may reflect cohort or sample differences rather than an effect of age itself.
+
+[cluster 7988] tissue_attrib (shoot vs. other)
+sample variable, causal | Z = 2.81, q = 4.41e-02, log2FC = 1.08, 2 BioProjects, 2 findings
+Shoots may contain more narnavirus-carrying fungi or other associated microbes, resulting in higher narnaviridae abundance.
+
+[cluster 6020] Sample metadata attributes
+sample variable, not causal | Z = 2.80, q = 4.45e-02, log2FC = 2.07, 4 BioProjects, 4 findings
+Different metadata-defined sample groups may vary in fungal or oomycete host abundance, leading to different narnaviridae levels; the opaque attribute labels may proxy for sample composition rather than directly causing the differences.
+
+[cluster 22] Root-associated tissue
+sample variable, not causal | Z = 2.80, q = 4.49e-02, log2FC = 1.29, 21 BioProjects, 21 findings
+Root-associated samples may contain more or different narnavirus-carrying fungi, contributing more narnaviridae reads; the pattern may reflect fungal host abundance rather than direct infection of plant tissue.
+
+[cluster 2603] Replicate number
+sample variable, not causal | Z = 2.80, q = 4.50e-02, log2FC = 1.42, 7 BioProjects, 7 findings
+Samples labeled replicate 3 may differ in fungal host abundance or viral replication, or share processing-batch effects, explaining their higher Narnaviridae abundance; the replicate label itself is not causal.
+
+[cluster 5720] Plant taxon or collection location
+sample variable, causal | Z = 2.80, q = 4.51e-02, log2FC = 1.82, 3 BioProjects, 4 findings
+Differences in plant-associated and environmental conditions may favor different fungal communities, changing the abundance of fungi carrying narnaviruses and thus the measured Narnaviridae signal; the signal need not reflect viruses infecting the plants themselves.
+
+[cluster 7457] collection_date_attrib
+sample variable, not causal | Z = 2.79, q = 4.58e-02, log2FC = 1.35, 2 BioProjects, 2 findings
+Date-specific sampling campaigns may have captured different sites, hosts, or fungal communities, changing the abundance or infection rate of narnavirus-hosting fungi; date may also proxy for processing-batch differences rather than cause the abundance pattern.
+
+[cluster 4756] Collection date
+sample variable, not causal | Z = 2.79, q = 4.58e-02, log2FC = 1.37, 5 BioProjects, 5 findings
+Date-specific sampling campaigns may have differed in site, host or seasonal conditions affecting fungi that carry narnaviruses; the dates may also proxy sequencing batches rather than a direct effect of date.
+
+[cluster 146] Biological replicate
+sample variable, not causal | Z = 2.79, q = 4.62e-02, log2FC = 1.02, 16 BioProjects, 16 findings
+Replicate 2 may contain more narnavirus-carrying fungal hosts or higher viral loads, while replicate-specific sampling or processing differences could also explain the association.
+
+[cluster 7955] Butterfly species identity
+sample variable, not causal | Z = 2.78, q = 4.63e-02, log2FC = 3.04, 2 BioProjects, 2 findings
+Butterfly samples may contain fungal or other microbial material carrying narnaviruses, elevating measured abundance without indicating direct infection of the butterflies.
+
+[cluster 5938] Snake sample type (venom gland or Tantilla nigriceps)
+sample variable, not causal | Z = 2.78, q = 4.64e-02, log2FC = 1.62, 3 BioProjects, 4 findings
+These snake-associated samples may contain more fungi carrying narnaviruses than the comparison samples, elevating measured narnaviridae abundance without implying infection of the snakes themselves.
+
+[cluster 2533] ENA/INSDC last-update timestamp
+other, not causal | Z = 2.78, q = 4.67e-02, log2FC = 0.87, 7 BioProjects, 7 findings
+Shared update timestamps likely mark metadata submission or processing batches whose studies, sample types, fungal content, or sequencing workflows differ, influencing detected narnaviridae abundance; the timestamps themselves are proxies rather than causes.
+
+[cluster 5837] Geographic location
+sample variable, causal | Z = 2.78, q = 4.71e-02, log2FC = 2.38, 4 BioProjects, 4 findings
+Site-specific environmental conditions may shape the abundance or composition of fungal hosts, leading to differences in Narnaviridae abundance across samples.
+
+[cluster 6617] Embryonic stage or tissue
+sample variable, not causal | Z = 2.77, q = 4.78e-02, log2FC = 1.60, 3 BioProjects, 3 findings
+Embryonic samples may contain differing amounts of narnavirus-bearing fungal material or associated microbial RNA, with the observed signal potentially influenced by sample handling or sequencing batch rather than infection of embryonic cells.
+
+[cluster 7543] P. microcarpus R4 strain
+sample variable, causal | Z = 2.77, q = 4.79e-02, log2FC = 1.20, 2 BioProjects, 2 findings
+The P. microcarpus R4 strain may be especially permissive to narnavirus replication or persistence, leading to higher measured narnavirus abundance across studies.
+
+[cluster 1544] wastewater catchment population
+sample variable, not causal | Z = 2.77, q = 4.79e-02, log2FC = 1.50, 2 BioProjects, 9 findings
+Recorded catchment population may proxy for site-specific inputs of fungal and other organic material that carry narnaviruses, rather than population size itself causing the abundance differences.
+
+[cluster 3781] Sample context
+sample variable, causal | Z = 2.76, q = 4.88e-02, log2FC = 0.56, 6 BioProjects, 6 findings
+Geographic and experimental sample conditions may shape the abundance or composition of fungi hosting narnaviruses, indirectly influencing measured narnaviridae abundance.
+
+[cluster 4101] Sample/study context
+sample variable, causal | Z = 2.76, q = 4.88e-02, log2FC = 0.91, 5 BioProjects, 6 findings
+Across these studies, metadata groups may proxy for differences in fungal material carrying narnaviruses, or for associated processing conditions; that fungal RNA could raise the measured narnaviridae signal without indicating infection of the sampled host.
+
+[cluster 162] male-associated status
+sample variable, causal | Z = 2.76, q = 4.89e-02, log2FC = 1.54, 15 BioProjects, 15 findings
+A hypothesized effect of male-associated biology or behavior on fungal communities could increase the abundance of fungi carrying narnaviruses, raising their measured signal; study and sampling differences may also contribute.
+
+[cluster 1672] collection date
+sample variable, not causal | Z = 2.76, q = 4.90e-02, log2FC = 0.61, 8 BioProjects, 8 findings
+Sampling dates may mark differences in site, host or sampling/processing batches that affect the abundance of narnavirus-carrying fungi; the dates themselves are unlikely to cause the observed differences.
+
+[cluster 5413] donor identity
+sample variable, causal | Z = 2.75, q = 4.97e-02, log2FC = 1.01, 4 BioProjects, 5 findings
+donor-specific differences in fungal communities may cause samples from the identified donors to contain more narnavirus-carrying fungi, producing higher Narnaviridae abundance
+
+[cluster 8217] disease status
+sample condition, causal | Z = 2.75, q = 4.97e-02, log2FC = 1.81, 2 BioProjects, 2 findings
+diseased samples may have more or more active fungi that host Narnaviridae, increasing measured viral abundance across both studies
+
+[cluster 4168] Plant treatment or condition
+sample condition, causal | Z = 2.75, q = 4.97e-02, log2FC = 1.26, 6 BioProjects, 6 findings
+Plant treatments and perturbations may alter plant defenses or growing conditions, shifting fungal communities or viral replication in fungal hosts and thereby changing the measured narnaviridae abundance.
+
+================================================================================
+LOWER NARNAVIRIDAE (292 clusters)
+================================================================================
+
+[cluster 1065] plant tissue or host identity
+sample variable, causal | Z = -4.93, q = 4.52e-05, log2FC = -3.23, 10 BioProjects, 10 findings
+Narnaviridae abundance varies with the abundance and composition of fungal hosts across plant tissues and host species; samples with fewer narnavirus-carrying fungi consequently show lower measured abundance.
+
+[cluster 358] Wheat-associated sample identity
+sample variable, not causal | Z = -4.86, q = 6.17e-05, log2FC = -2.12, 11 BioProjects, 13 findings
+Wheat-associated samples may contain less fungal biomass or a different community of fungi that host narnaviruses, resulting in lower measured narnaviridae abundance; this pattern may reflect sample-group differences rather than a direct effect of wheat on the viruses.
+
+[cluster 521] Bat host and sample context
+sample variable, not causal | Z = -4.84, q = 6.82e-05, log2FC = -1.90, 8 BioProjects, 12 findings
+Bat-associated samples may contain less RNA from fungi that carry narnaviruses than comparison samples; differences in specimen type and sequencing methods could also contribute to the observed lower abundance.
+
+[cluster 275] replicate2 status
+replicate designation (sample variable), not causal | Z = -4.83, q = 7.17e-05, log2FC = -3.16, 14 BioProjects, 14 findings
+Replicate-2 samples may contain less fungal host material carrying narnaviruses, or differ in sample processing or sequencing, leading to lower measured narnaviridae abundance.
+
+[cluster 491] Root tissue
+sample condition, not causal | Z = -4.82, q = 7.26e-05, log2FC = -1.92, 11 BioProjects, 12 findings
+Root samples may contain different fungal communities, with fewer or less abundant fungi hosting Narnaviridae, leading to lower measured viral abundance.
+
+[cluster 2269] cultivar
+sample variable, causal | Z = -4.80, q = 7.75e-05, log2FC = -1.09, 7 BioProjects, 8 findings
+Cultivar-specific traits may shape fungal communities, resulting in fewer or less abundant fungi that host Narnaviridae and thus lower measured viral abundance.
+
+[cluster 588] Pancreatic disease/cancer status
+sample condition, causal | Z = -4.79, q = 7.94e-05, log2FC = -1.53, 9 BioProjects, 11 findings
+Pancreatic disease or tumor-associated changes may reduce or alter fungi that host Narnaviridae, lowering their measured abundance; sample type and sequencing differences could also contribute.
+
+[cluster 240] Bud tissue/developmental stage
+sample variable, causal | Z = -4.77, q = 8.68e-05, log2FC = -1.68, 12 BioProjects, 14 findings
+Bud samples may contain less fungal biomass or fewer Narnaviridae-carrying fungi, resulting in lower measured Narnaviridae abundance.
+
+[cluster 362] Glucose or sugar condition
+chemical treatment, causal | Z = -4.71, q = 1.11e-04, log2FC = -2.33, 10 BioProjects, 13 findings
+Glucose-related conditions may alter the abundance or physiology of fungal hosts of Narnaviridae, changing viral abundance; the direction may vary with concentration and biological context.
+
+[cluster 480] Tissue type (leaf vs. other)
+sample variable, causal | Z = -4.71, q = 1.12e-04, log2FC = -1.46, 12 BioProjects, 12 findings
+Leaf samples may have lower narnaviridae abundance because they contain less fungal host biomass, or a different community of fungi that carry narnaviruses, than other tissues.
+
+[cluster 128] Fruit/tissue category
+sample variable, causal | Z = -4.69, q = 1.18e-04, log2FC = -1.19, 15 BioProjects, 16 findings
+Tissue-specific fungal communities differ in abundance or composition; because narnaviruses are associated with fungi, variation in their fungal hosts could explain the narnavirus patterns across fruit and other tissues, including higher levels in exposed epicarp.
+
+[cluster 21] Stem tissue or location
+sample variable, not causal | Z = -4.64, q = 1.43e-04, log2FC = -1.58, 20 BioProjects, 21 findings
+Stem samples may contain less fungal biomass, or a different fungal community with fewer narnavirus-infected hosts, than other sampled material, leading to lower measured Narnaviridae abundance; this association may also reflect differences in sampling or sequencing.
+
+[cluster 505] Collection year (2014)
+sample variable, not causal | Z = -4.63, q = 1.48e-04, log2FC = -1.12, 12 BioProjects, 12 findings
+The 2014 group may differ in fungal host abundance or composition and in study, sample type, or sequencing methods; these factors could explain its varying Narnaviridae abundance without a direct effect of the year itself.
+
+[cluster 184] PBMC sample type
+sample variable, not causal | Z = -4.56, q = 2.06e-04, log2FC = -1.22, 12 BioProjects, 15 findings
+PBMC-enriched samples may contain less fungal-associated material than other sample types, yielding fewer detectable Narnaviridae reads; study and processing differences could also contribute.
+
+[cluster 900] Root-associated sample type
+sample variable, not causal | Z = -4.47, q = 2.89e-04, log2FC = -0.88, 10 BioProjects, 10 findings
+Root-associated samples may have lower Narnaviridae abundance because they contain less fungal biomass or different fungal communities with fewer Narnaviridae hosts; this observational pattern could also reflect sample composition or sequencing and normalization differences.
+
+[cluster 988] Age metadata status
+sample variable, not causal | Z = -4.41, q = 3.66e-04, log2FC = -2.91, 10 BioProjects, 10 findings
+Age values or missingness may mark differences in study cohort, sample type, fungal content, or sequencing methods, which could explain the abundance patterns without age itself being causal.
+
+[cluster 5080] Reproductive developmental stage or bud condition
+sample condition, causal | Z = -4.38, q = 4.22e-04, log2FC = -1.73, 4 BioProjects, 5 findings
+Reproductive-stage and fruit-load differences may change the abundance or composition of fungal hosts in sampled tissues, thereby changing the Narnaviridae signal.
+
+[cluster 813] DNA-focused sample preparation
+sample condition, not causal | Z = -4.38, q = 4.24e-04, log2FC = -3.65, 6 BioProjects, 10 findings
+A DNA-focused extraction or library-preparation workflow may under-detect RNA-genome Narnaviridae, lowering their measured abundance across these groups; the metadata labels may also reflect associated sample or batch differences.
+
+[cluster 270] tissue/root
+sample variable, causal | Z = -4.35, q = 4.72e-04, log2FC = -1.23, 14 BioProjects, 14 findings
+Root-associated fungal communities may contain fewer or different Narnaviridae-carrying hosts, leading to lower viral abundance in root samples.
+
+[cluster 7171] collection date
+sample variable, not causal | Z = -4.34, q = 4.98e-04, log2FC = -2.08, 2 BioProjects, 2 findings
+Samples collected on these dates may belong to cohorts or processing batches with lower abundance of narnavirus-hosting fungi, leading to lower measured narnaviridae abundance; the dates may be proxies for those differences rather than causal factors.
+
+[cluster 811] Drought-related treatment conditions
+sample condition, causal | Z = -4.25, q = 6.93e-04, log2FC = -1.35, 7 BioProjects, 10 findings
+Drought-related conditions may shift the abundance or composition of fungal hosts, indirectly changing Narnaviridae abundance.
+
+[cluster 2960] collection date/year
+sample variable, not causal | Z = -4.25, q = 7.02e-04, log2FC = -1.13, 7 BioProjects, 7 findings
+2019 samples may differ in fungal host abundance or composition, resulting in lower Narnaviridae abundance; collection date may also proxy for differences in sample type or processing.
+
+[cluster 6758] Sample group or strain label
+sample variable, not causal | Z = -4.24, q = 7.28e-04, log2FC = -4.64, 3 BioProjects, 3 findings
+These metadata-defined groups may contain less fungal biomass, different fungal communities, or hosts less permissive to narnavirus infection or replication, leading to lower measured narnavirus abundance.
+
+[cluster 18] Mock versus non-mock experimental condition
+sample condition, causal | Z = -4.23, q = 7.36e-04, log2FC = -1.50, 21 BioProjects, 21 findings
+Non-mock experimental conditions may alter the abundance or activity of fungi that host Narnaviridae, thereby changing measured Narnaviridae abundance.
+
+[cluster 3525] Sample source and culture context
+sample variable, causal | Z = -4.22, q = 7.79e-04, log2FC = -1.75, 6 BioProjects, 6 findings
+Synovial-derived, mammalian cell-culture, or otherwise low-fungal-biomass samples may contain fewer fungal hosts and therefore less narnavirus RNA; sample-processing differences could also contribute.
+
+[cluster 793] Metagenome/sample-type classification
+sample variable, not causal | Z = -4.20, q = 8.08e-04, log2FC = -2.40, 11 BioProjects, 11 findings
+The findings may reflect differences in sample composition and sequencing workflows: broad metagenomic or virus-focused samples can contain different amounts of fungal host material and may be less suited to detecting intracellular RNA viruses such as Narnaviridae than other sample types.
+
+[cluster 1154] Age/developmental stage
+sample variable, causal | Z = -4.19, q = 8.35e-04, log2FC = -1.33, 9 BioProjects, 9 findings
+Age-related changes in diet, habitat, or microbial communities may alter the abundance or composition of fungi hosting Narnaviridae, producing differences in measured Narnaviridae abundance.
+
+[cluster 625] sex_attrib
+sample variable, causal | Z = -4.19, q = 8.55e-04, log2FC = -1.42, 11 BioProjects, 11 findings
+Sex-associated differences in physiology, behavior, or exposures may alter fungal host communities, leading to differences in Narnaviridae abundance across samples.
+
+[cluster 4000] Sample and study context
+sample variable, not causal | Z = -4.18, q = 8.64e-04, log2FC = -1.09, 5 BioProjects, 6 findings
+These sample categories may have lower measured Narnaviridae abundance because they contain less fungal host material, have different fungal communities, or were processed with methods less likely to detect viral sequences; the pattern need not reflect a direct effect of the samples’ tissues or hosts on the viruses.
+
+[cluster 175] Jejunal sampling site
+sample condition, causal | Z = -4.18, q = 8.70e-04, log2FC = -2.15, 12 BioProjects, 15 findings
+Jejunal environments may support fewer or different fungal hosts of Narnaviridae, resulting in lower viral abundance; this pattern may also reflect sampling or sequencing differences.
+
+[cluster 2] Flower tissue
+sample variable, not causal | Z = -4.18, q = 8.74e-04, log2FC = -1.82, 25 BioProjects, 26 findings
+Flower tissues may have less fungal biomass or different fungal communities, resulting in fewer fungi carrying Narnaviridae and a lower measured viral abundance.
+
+[cluster 2706] host_genotype_or_deletion
+genetic perturbation, causal | Z = -4.18, q = 8.78e-04, log2FC = -3.47, 6 BioProjects, 7 findings
+Host gene deletions may alter cellular physiology and thereby change host permissiveness to narnavirus persistence or replication, generally reducing abundance but with effects that can vary by gene.
+
+[cluster 3375] (no LLM name)
+unclassified, unknown | Z = -4.13, q = 1.02e-03, log2FC = -1.11, 6 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 5382] Collection date
+sample variable, not causal | Z = -4.12, q = 1.05e-03, log2FC = -1.35, 4 BioProjects, 5 findings
+Different collection dates may mark differences in site, host, habitat, or sampling batch that affect fungal host abundance or composition, leading to differences in narnaviridae abundance.
+
+[cluster 1828] Culture type
+sample condition, not causal | Z = -4.09, q = 1.18e-03, log2FC = -2.07, 8 BioProjects, 8 findings
+Variation in culture composition and the amount of susceptible fungal host material may explain the differing Narnaviridae measurements, with non-host material diluting the viral signal; the culture labels themselves need not have a direct effect.
+
+[cluster 2975] Sample source, host, and feed category
+sample variable, causal | Z = -4.07, q = 1.24e-03, log2FC = -2.54, 7 BioProjects, 7 findings
+Differences in the amount or composition of fungal material across host, feed, and other sample types could cause the observed differences in Narnaviridae abundance, because many Narnaviridae are associated with fungi.
+
+[cluster 1452] Leaf tissue or developmental stage
+sample variable, not causal | Z = -4.06, q = 1.28e-03, log2FC = -1.84, 9 BioProjects, 9 findings
+Leaf-associated samples may have lower narnaviridae abundance because they contain less fungal host biomass, or fungal communities with fewer narnavirus infections, than other sampled tissues or stages.
+
+[cluster 1058] Banana sample context
+sample variable, not causal | Z = -4.06, q = 1.28e-03, log2FC = -2.03, 9 BioProjects, 10 findings
+Lower narnaviridae signal in these banana-related groups may reflect differences in fungal host abundance or community composition, as well as sample and sequencing composition, rather than a direct effect of banana cultivar or taxonomy.
+
+[cluster 7097] Collection date (February)
+sample variable, not causal | Z = -4.05, q = 1.33e-03, log2FC = -1.14, 3 BioProjects, 3 findings
+February samples may contain different host or environmental communities, including less narnavirus-carrying fungi; collection date may therefore mark differences in sample composition or processing rather than cause lower narnaviridae abundance.
+
+[cluster 5300] Seed sample/source characteristics
+sample variable, causal | Z = -4.05, q = 1.34e-03, log2FC = -2.28, 5 BioProjects, 5 findings
+Seed samples or seed sources may carry less narnavirus-infected fungal material, resulting in lower measured Narnaviridae abundance.
+
+[cluster 6442] Blood/umbilical-cord sample type
+sample variable, causal | Z = -4.04, q = 1.35e-03, log2FC = -3.78, 4 BioProjects, 4 findings
+These samples may contain less fungal material, resulting in fewer reads from narnaviruses associated with fungal hosts; low-biomass sample processing may also affect the measured signal.
+
+[cluster 4709] Semen/seminal-fluid sample type
+sample variable, not causal | Z = -4.03, q = 1.44e-03, log2FC = -0.98, 5 BioProjects, 5 findings
+Semen and seminal fluid may contain fewer or different narnavirus-carrying fungi than the comparison samples, resulting in lower measured Narnaviridae abundance.
+
+[cluster 1435] lung cancer status
+sample condition, causal | Z = -4.01, q = 1.54e-03, log2FC = -1.74, 9 BioProjects, 9 findings
+An altered lung fungal community in lung cancer samples may contain fewer or different fungi that host Narnaviridae, leading to lower measured viral abundance. true?
+
+[cluster 3361] (no LLM name)
+unclassified, unknown | Z = -3.97, q = 1.75e-03, log2FC = -1.84, 7 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 1521] geographic_sample_origin
+sample variable, not causal | Z = -3.94, q = 1.99e-03, log2FC = -1.93, 8 BioProjects, 9 findings
+Geographic and ecological differences may shape fungal host communities, leading to differences in narnaviridae abundance across samples.
+
+[cluster 6404] SRA metadata timestamp batch
+other, not causal | Z = -3.94, q = 1.99e-03, log2FC = -2.01, 4 BioProjects, 4 findings
+Timestamp-defined groups may reflect submission or processing batches with different sample compositions or sequencing methods, leading to differences in detected narnavirus abundance rather than an effect of the timestamps themselves.
+
+[cluster 950] Backfat or adipose tissue type
+sample variable, not causal | Z = -3.91, q = 2.21e-03, log2FC = -2.88, 8 BioProjects, 10 findings
+Backfat samples may contain less or different narnavirus-hosting fungi, resulting in lower detected narnaviridae abundance; tissue-related extraction or sequencing differences may also contribute.
+
+[cluster 6322] rRNA depletion / Ribo-Zero preparation
+other, not causal | Z = -3.89, q = 2.31e-03, log2FC = -2.03, 4 BioProjects, 4 findings
+The lower narnaviridae signal may reflect differences in sample composition, especially fungal material, or study and library-preparation protocols, rather than direct removal of narnavirus RNA by rRNA depletion.
+
+[cluster 2107] Plant tissue or developmental stage
+sample variable, causal | Z = -3.89, q = 2.31e-03, log2FC = -1.67, 7 BioProjects, 8 findings
+Flower and fruit tissues may support less abundant or different narnavirus-hosting fungi than other sampled tissues, leading to lower measured narnaviridae abundance.
+
+[cluster 556] Host or sample taxonomy
+sample variable, causal | Z = -3.88, q = 2.41e-03, log2FC = -1.62, 10 BioProjects, 11 findings
+Different host/sample types may contain different amounts or communities of narnavirus-carrying fungi, causing differences in measured narnaviridae abundance without implying infection of the named host.
+
+[cluster 384] Tumor-associated sample context
+sample variable, not causal | Z = -3.86, q = 2.53e-03, log2FC = -1.43, 13 BioProjects, 13 findings
+These metadata groups may differ in fungal host abundance or community composition, as well as sample type and processing; because Narnaviridae are primarily fungal viruses, those differences could explain variation in their measured abundance without implying a direct effect of tumors.
+
+[cluster 779] Coastal sediment habitat and conditions
+sample condition, causal | Z = -3.85, q = 2.61e-03, log2FC = -1.95, 8 BioProjects, 11 findings
+Differences in sediment habitat and conditions may alter the abundance or activity of fungi that host Narnaviridae, contributing to variation in measured narnavirus abundance across these samples.
+
+[cluster 1060] tissue_attrib
+sample variable, causal | Z = -3.85, q = 2.61e-03, log2FC = -2.07, 10 BioProjects, 10 findings
+Non-leaf tissues may contain more or different Narnaviridae-host fungi than leaves, resulting in higher measured narnavirus abundance.
+
+[cluster 2017] Sampling or processing date
+sample variable, not causal | Z = -3.85, q = 2.63e-03, log2FC = -5.45, 5 BioProjects, 8 findings
+Date attributes may mark distinct sample cohorts or processing batches that differ in fungal-host abundance or viral RNA recovery, explaining the narnaviridae differences without the dates themselves causing them.
+
+[cluster 672] Tumor stage
+sample condition, causal | Z = -3.84, q = 2.66e-03, log2FC = -2.47, 9 BioProjects, 11 findings
+Tumor-stage-associated changes in the tumor microenvironment may shift the abundance or composition of fungal hosts, changing measured Narnaviridae abundance.
+
+[cluster 5314] developmental stage
+sample condition, causal | Z = -3.84, q = 2.70e-03, log2FC = -1.12, 5 BioProjects, 5 findings
+maturation may shift the abundance or activity of fungi that host Narnaviridae, lowering the viral signal in mature samples
+
+[cluster 82] Wild-type versus non-wild-type genotype/strain status
+genetic perturbation, causal | Z = -3.83, q = 2.77e-03, log2FC = -1.35, 17 BioProjects, 17 findings
+Some non-wild-type genetic backgrounds may weaken host antiviral defenses, such as RNA silencing, allowing greater narnavirus accumulation than in wild-type samples.
+
+[cluster 190] Sample source/tissue (especially rumen)
+sample condition, not causal | Z = -3.83, q = 2.81e-03, log2FC = -1.40, 13 BioProjects, 15 findings
+Differences in sample source may correspond to different fungal communities and abundances of fungi carrying Narnaviridae, which could explain variation in measured viral abundance across these studies.
+
+[cluster 2615] (no LLM name)
+unclassified, unknown | Z = -3.82, q = 2.88e-03, log2FC = -0.88, 7 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 64] Seed tissue
+sample variable, causal | Z = -3.81, q = 2.98e-03, log2FC = -1.47, 16 BioProjects, 18 findings
+Seed samples may contain less abundant or less active fungal hosts of Narnaviridae, resulting in lower viral abundance than in other tissues.
+
+[cluster 3333] host sex
+sample variable, causal | Z = -3.81, q = 2.98e-03, log2FC = -1.68, 7 BioProjects, 7 findings
+Sex-associated physiological differences may alter fungal host communities, indirectly leading to lower narnaviridae abundance in female-labeled samples; confounding by sample or study characteristics is an alternative explanation.
+
+[cluster 154] Biological replicate 3
+sample variable, not causal | Z = -3.79, q = 3.11e-03, log2FC = -1.77, 16 BioProjects, 16 findings
+Samples labeled biological replicate 3 may contain less narnavirus-carrying fungal host material or fewer infected host cells, though replicate-specific processing or sequencing differences could also explain the lower measured abundance.
+
+[cluster 2035] developmental stage
+sample condition, causal | Z = -3.79, q = 3.14e-03, log2FC = -0.95, 7 BioProjects, 8 findings
+Developmental stage may alter the abundance or activity of fungi that host narnaviruses, indirectly changing measured Narnaviridae abundance.
+
+[cluster 2428] Seasonal/ecotype context
+sample condition, not causal | Z = -3.79, q = 3.16e-03, log2FC = -0.88, 6 BioProjects, 7 findings
+Seasonal or ecotype-associated differences in fungal host abundance, activity, or community composition may contribute to lower measured Narnaviridae abundance in the flagged groups; the pattern may also reflect correlated sampling or technical differences.
+
+[cluster 1018] Biological replicate identifier
+sample variable, not causal | Z = -3.79, q = 3.17e-03, log2FC = -1.36, 10 BioProjects, 10 findings
+Across studies, samples labeled biological replicate 1 may represent biological units with less narnavirus-associated fungal material or may be confounded with study conditions or processing batches, resulting in lower average Narnaviridae abundance.
+
+[cluster 1554] collection date
+sample variable, not causal | Z = -3.78, q = 3.28e-03, log2FC = -2.46, 7 BioProjects, 8 findings
+Different collection dates may mark distinct sampling cohorts, environments, or processing batches with different fungal host abundance or prevalence of narnavirus-infected fungi, leading to differences in measured Narnaviridae abundance.
+
+[cluster 232] Leaf developmental stage and tissue
+sample variable, causal | Z = -3.75, q = 3.55e-03, log2FC = -2.35, 12 BioProjects, 14 findings
+Mature and immature leaves may support different abundances or communities of narnavirus-carrying fungi, leading to differences in measured narnaviridae abundance.
+
+[cluster 873] Rhizosphere/root-associated context
+sample condition, causal | Z = -3.75, q = 3.59e-03, log2FC = -1.57, 10 BioProjects, 10 findings
+These sample contexts may shift the abundance and composition of fungi that host Narnaviridae, thereby changing measured viral abundance.
+
+[cluster 2283] age_attrib
+sample variable, causal | Z = -3.73, q = 3.80e-03, log2FC = -1.77, 8 BioProjects, 8 findings
+Age-associated differences in fungal host abundance or composition may indirectly lead to lower Narnaviridae abundance across these groups; study and sample differences may also contribute.
+
+[cluster 5309] Cellobiose growth/substrate condition
+chemical treatment, causal | Z = -3.72, q = 3.99e-03, log2FC = -1.85, 3 BioProjects, 5 findings
+Cellobiose-based growth may alter the abundance or composition of fungal hosts, reducing the availability of hosts that carry Narnaviridae and thereby lowering measured viral abundance; this need not reflect direct viral suppression.
+
+[cluster 104] Liver tissue
+sample variable, causal | Z = -3.71, q = 4.09e-03, log2FC = -1.84, 17 BioProjects, 17 findings
+Liver samples may contain less fungal host material carrying Narnaviridae, leading to lower measured viral abundance; the pattern may also reflect differences in sample composition or sequencing.
+
+[cluster 6926] Study-specific sample identifiers (family, local family, and well)
+sample variable, not causal | Z = -3.65, q = 5.02e-03, log2FC = -0.39, 3 BioProjects, 3 findings
+These metadata-defined groups may contain less fungal biomass or a different fungal community with fewer narnavirus hosts, resulting in lower narnaviridae abundance.
+
+[cluster 964] leaf tissue or developmental stage
+sample variable, not causal | Z = -3.64, q = 5.10e-03, log2FC = -1.36, 10 BioProjects, 10 findings
+Leaf-associated fungal host abundance and community composition may differ from other tissues or stages, altering the abundance of fungi-associated Narnaviridae.
+
+[cluster 2166] (no LLM name)
+unclassified, unknown | Z = -3.64, q = 5.10e-03, log2FC = -2.06, 8 BioProjects, 8 findings
+(no hypothesis)
+
+[cluster 370] Tissue or cell type
+sample variable, not causal | Z = -3.63, q = 5.21e-03, log2FC = -1.28, 9 BioProjects, 13 findings
+Fungal biomass in the sampled tissue may explain the differences: samples with more narnavirus-bearing fungi may show higher narnaviridae abundance, while lymphoid samples may contain less fungal material.
+
+[cluster 670] Collection year (2017)
+sample variable, not causal | Z = -3.63, q = 5.32e-03, log2FC = -1.84, 11 BioProjects, 11 findings
+2017 samples may differ in fungal host abundance or community composition, affecting narnaviridae abundance; the association may also reflect differences in sample types, locations, or methods rather than a causal effect of year.
+
+[cluster 528] River location or sample type
+sample variable, causal | Z = -3.63, q = 5.35e-03, log2FC = -1.47, 9 BioProjects, 12 findings
+Differences among river-associated locations and sample types may reflect environmental conditions that alter the abundance or composition of fungal hosts carrying narnaviruses, thereby changing measured Narnaviridae abundance.
+
+[cluster 615] Root-tip tissue
+sample variable, causal | Z = -3.63, q = 5.36e-03, log2FC = -1.00, 9 BioProjects, 11 findings
+Root tips may contain less biomass or a different community of Narnaviridae-hosting fungi, leading to lower measured viral abundance than in other sample types.
+
+[cluster 3633] replicate_attrib=4
+sample variable, not causal | Z = -3.62, q = 5.38e-03, log2FC = -1.50, 6 BioProjects, 6 findings
+Samples labeled replicate 4 may represent particular collection or processing groups with lower abundance of Narnaviridae-hosting fungi, or differences in sequencing and preparation; the replicate label itself is unlikely to explain the lower measured abundance.
+
+[cluster 4141] sampling location/site
+sample variable, causal | Z = -3.62, q = 5.46e-03, log2FC = -1.29, 5 BioProjects, 6 findings
+Differences in fungal host abundance or community composition across sampled locations and environments may lead to differences in narnavirus abundance.
+
+[cluster 213] Blood-related sample status
+sample variable, causal | Z = -3.61, q = 5.60e-03, log2FC = -1.42, 13 BioProjects, 15 findings
+Blood-related samples may have lower narnaviridae abundance because they contain less fungal biomass and thus fewer potential fungal hosts; sample composition and technical factors could also contribute.
+
+[cluster 1001] Geographic location
+sample variable, causal | Z = -3.60, q = 5.88e-03, log2FC = -1.45, 10 BioProjects, 10 findings
+Geographic groups may differ in fungal host abundance or community composition, leading to differences in narnaviridae abundance; this could reflect environmental or sampling differences rather than a direct effect of location.
+
+[cluster 2805] Cultivar/genotype
+sample variable, causal | Z = -3.58, q = 6.12e-03, log2FC = -2.33, 5 BioProjects, 7 findings
+Genetic differences among cultivars may alter associated fungal communities, changing the abundance of fungi that carry narnaviruses and thus the measured narnaviridae signal.
+
+[cluster 5681] Host and sample composition
+sample variable, not causal | Z = -3.58, q = 6.19e-03, log2FC = -2.53, 4 BioProjects, 4 findings
+Lower narnaviridae abundance across these metadata-defined groups may reflect less fungal material or fewer narnavirus-infected fungal hosts, with differences in sample type, sequencing method, or study contributing to the pattern.
+
+[cluster 4210] Sampling location and source/type
+sample variable, causal | Z = -3.57, q = 6.26e-03, log2FC = -4.19, 5 BioProjects, 6 findings
+Differences in location and sample source or type may change the abundance of fungi carrying narnaviruses, leading to different Narnaviridae levels across groups; study or processing differences could also contribute.
+
+[cluster 425] Geographic origin
+sample variable, not causal | Z = -3.57, q = 6.47e-03, log2FC = -1.81, 12 BioProjects, 12 findings
+French-labeled samples may differ in fungal host abundance or community composition, leading to lower narnaviridae abundance; location may also proxy for sample type or study and sequencing methods.
+
+[cluster 3265] Liver tissue
+sample variable, not causal | Z = -3.53, q = 7.24e-03, log2FC = -3.20, 6 BioProjects, 7 findings
+samples labeled as liver may contain less fungal material than the diverse comparison samples, yielding lower abundance of fungal-associated Narnaviridae; study and sequencing differences could also contribute
+
+[cluster 653] Tissue type
+sample variable, not causal | Z = -3.53, q = 7.24e-03, log2FC = -1.63, 11 BioProjects, 11 findings
+Narnaviridae abundance may track the abundance and composition of narnavirus-carrying fungi across tissues, producing the observed differences between tissue groups.
+
+[cluster 4889] Tissue type
+sample variable, not causal | Z = -3.52, q = 7.50e-03, log2FC = -1.67, 5 BioProjects, 5 findings
+Pulp-associated differences in fungal host abundance or community composition may explain variation in narnaviridae abundance across studies; the direction may differ with the sampled tissue and fungal community.
+
+[cluster 440] replicate_attrib=1
+sample variable, not causal | Z = -3.52, q = 7.53e-03, log2FC = -1.00, 12 BioProjects, 12 findings
+narnaviridae abundance is lower in samples labeled as replicate 1 because that label may proxy for differences in fungal host abundance or sample composition, study design, or processing rather than a causal effect of replication.
+
+[cluster 899] SRA sample metadata group
+sample variable, not causal | Z = -3.50, q = 7.90e-03, log2FC = -4.92, 9 BioProjects, 10 findings
+Differences in fungal biomass or community composition, together with study-specific sampling and processing differences, may explain the varying narnaviridae levels across these metadata-defined groups.
+
+[cluster 733] Flower tissue/status
+sample variable, not causal | Z = -3.49, q = 8.25e-03, log2FC = -1.33, 11 BioProjects, 11 findings
+Flower samples may contain less fungal biomass or fewer narnavirus-carrying fungal hosts than other tissues, leading to lower measured narnaviridae abundance.
+
+[cluster 183] Male-associated sex annotation
+sample variable, causal | Z = -3.49, q = 8.25e-03, log2FC = -1.33, 15 BioProjects, 15 findings
+Male-associated differences in fungal host abundance or community composition may lead to lower Narnaviridae abundance.
+
+[cluster 1090] Musa host/taxon identity
+sample variable, causal | Z = -3.48, q = 8.59e-03, log2FC = -2.47, 6 BioProjects, 10 findings
+Musa-associated samples may contain less fungal material, or different fungal communities with fewer Narnaviridae-infected fungi, leading to lower measured narnaviridae abundance.
+
+[cluster 8123] (no LLM name)
+unclassified, unknown | Z = -3.47, q = 8.66e-03, log2FC = -2.62, 2 BioProjects, 2 findings
+(no hypothesis)
+
+[cluster 1882] Leaf tissue/sample type
+sample variable, causal | Z = -3.47, q = 8.66e-03, log2FC = -1.82, 8 BioProjects, 8 findings
+Leaf samples may contain less—or a different community of—narnavirus-carrying fungi, resulting in lower measured Narnaviridae abundance; study and sequencing differences may also contribute.
+
+[cluster 3332] Surface/depth condition
+sample condition, causal | Z = -3.47, q = 8.70e-03, log2FC = -1.35, 7 BioProjects, 7 findings
+Surface or open-surface environments may support fewer or different narnavirus-carrying fungal hosts, contributing to lower measured Narnaviridae abundance.
+
+[cluster 3439] Host/sample group
+sample variable, not causal | Z = -3.46, q = 8.93e-03, log2FC = -2.16, 6 BioProjects, 6 findings
+Differences in host or sample context may change the abundance or composition of fungi that carry Narnaviridae, leading to lower measured viral abundance in these groups.
+
+[cluster 7944] Pine developmental stage and provenance
+sample variable, causal | Z = -3.46, q = 8.93e-03, log2FC = -2.72, 2 BioProjects, 2 findings
+Pine samples differing in developmental stage or provenance may host different amounts or communities of fungi, resulting in lower narnavirus abundance when they contain less narnavirus-infected fungal material.
+
+[cluster 4234] (no LLM name)
+unclassified, unknown | Z = -3.46, q = 9.02e-03, log2FC = -2.93, 6 BioProjects, 6 findings
+(no hypothesis)
+
+[cluster 665] tissue_attrib
+sample variable, causal | Z = -3.45, q = 9.09e-03, log2FC = -1.57, 11 BioProjects, 11 findings
+Non-leaf tissues may support more or different narnavirus-carrying fungi than leaves, leading to higher measured narnaviridae abundance.
+
+[cluster 193] tissue_attrib (leaf vs. non-leaf)
+sample variable, causal | Z = -3.45, q = 9.20e-03, log2FC = -1.22, 15 BioProjects, 15 findings
+Leaf samples may contain less abundant or different communities of Narnaviridae-hosting fungi, leading to lower measured viral abundance; tissue, host, and sequencing differences could also contribute.
+
+[cluster 4893] sample provenance and source
+sample variable, not causal | Z = -3.45, q = 9.20e-03, log2FC = -1.28, 5 BioProjects, 5 findings
+These metadata labels may mark different cohorts, specimen types, fungal-host content, or processing and sequencing protocols; those differences could change the amount of fungal or viral RNA captured and thus the measured narnaviridae abundance, without the labels themselves causing the difference.
+
+[cluster 3792] Host and treatment context
+sample variable, not causal | Z = -3.45, q = 9.24e-03, log2FC = -0.95, 6 BioProjects, 6 findings
+Different treatments, host backgrounds, or sample conditions may shift the abundance or composition of fungi that carry narnaviruses, changing the measured narnaviridae signal.
+
+[cluster 842] tissue_attrib=endosperm
+sample variable, not causal | Z = -3.44, q = 9.35e-03, log2FC = -1.59, 8 BioProjects, 10 findings
+Narnaviridae abundance may reflect differences in the amount or composition of narnavirus-host fungi associated with endosperm samples; project-specific host and sampling differences could account for the varying direction and size of the observed differences.
+
+[cluster 3397] (no LLM name)
+unclassified, unknown | Z = -3.44, q = 9.45e-03, log2FC = -1.76, 4 BioProjects, 6 findings
+(no hypothesis)
+
+[cluster 6608] (no LLM name)
+unclassified, unknown | Z = -3.44, q = 9.45e-03, log2FC = -1.43, 3 BioProjects, 3 findings
+(no hypothesis)
+
+[cluster 1330] sample type and processing
+sample variable, not causal | Z = -3.41, q = 1.02e-02, log2FC = -1.31, 8 BioProjects, 9 findings
+Fungal-associated RNA carryover may vary across cell types, sorting protocols, and sample-processing batches, altering measured narnaviridae abundance without indicating infection of the human cells.
+
+[cluster 2736] Biological replicate number
+sample variable, not causal | Z = -3.39, q = 1.10e-02, log2FC = -1.71, 7 BioProjects, 7 findings
+Replicate 1 may mark samples with different host fungal abundance, experimental conditions, or processing batches, accounting for lower narnaviridae abundance; the replicate label itself is unlikely to cause the difference.
+
+[cluster 1743] Peripheral blood sample type
+sample variable, not causal | Z = -3.38, q = 1.11e-02, log2FC = -0.96, 8 BioProjects, 8 findings
+Peripheral-blood samples may generally contain less fungal host material, and therefore fewer detectable Narnaviridae reads, than other sample types; mobilized blood may differ because collection changes the cellular composition or concentration of the sample.
+
+[cluster 7469] collection date
+sample variable, not causal | Z = -3.38, q = 1.13e-02, log2FC = -2.42, 2 BioProjects, 2 findings
+Different collection dates may mark distinct sampling cohorts, sites, sample types, or sequencing batches with different abundance or composition of fungal hosts, leading to differences in Narnaviridae concentration.
+
+[cluster 5304] Tick/host-associated sample characteristics
+sample variable, causal | Z = -3.38, q = 1.13e-02, log2FC = -2.56, 4 BioProjects, 5 findings
+Differences in tick or host characteristics may be associated with differences in fungal communities carrying Narnaviridae; samples with fewer virus-bearing fungi would consequently show lower Narnaviridae abundance, without implying direct infection of the tick or animal.
+
+[cluster 608] Plant host identity
+sample variable, not causal | Z = -3.37, q = 1.13e-02, log2FC = -2.22, 9 BioProjects, 11 findings
+Fungal communities associated with the specified plant samples may contain less fungal biomass or fewer Narnaviridae-carrying fungi than the comparison samples, resulting in lower detected Narnaviridae abundance; study and sequencing differences could also contribute.
+
+[cluster 1542] recorded sex (male)
+sample variable, not causal | Z = -3.37, q = 1.14e-02, log2FC = -0.71, 9 BioProjects, 9 findings
+Male-labeled samples may differ across studies in sample type, fungal-host community, or sequencing workflow, making the recorded sex a proxy for those differences rather than a direct cause of narnaviridae abundance.
+
+[cluster 134] Tissue type (stem vs. other)
+sample variable, causal | Z = -3.37, q = 1.15e-02, log2FC = -1.61, 16 BioProjects, 16 findings
+Stem samples have lower narnaviridae abundance because they contain fewer or different fungal hosts carrying narnaviruses than the other sampled tissues.
+
+[cluster 2953] Collection year (2015)
+sample variable, not causal | Z = -3.37, q = 1.15e-02, log2FC = -2.07, 7 BioProjects, 7 findings
+2015 samples may have differed in fungal host abundance or composition, or in sampling and sequencing practices, leading to lower measured Narnaviridae abundance; collection year may be a proxy for these differences rather than their cause.
+
+[cluster 3232] Developmental stage
+sample variable, not causal | Z = -3.36, q = 1.17e-02, log2FC = -1.16, 7 BioProjects, 7 findings
+Stage-associated changes in fungal host abundance or community composition may explain the differences in Narnaviridae abundance across samples.
+
+[cluster 1223] Tissue type
+sample variable, not causal | Z = -3.36, q = 1.17e-02, log2FC = -2.54, 9 BioProjects, 9 findings
+Leaf and non-leaf samples may differ in the amount or community of narnavirus-host fungi, affecting measured narnaviridae abundance; study and sequencing differences may also contribute.
+
+[cluster 6662] Collection/sampling cohort
+sample variable, not causal | Z = -3.36, q = 1.17e-02, log2FC = -1.71, 2 BioProjects, 3 findings
+Samples from the flagged collection dates or collector-defined cohort may have contained fewer or less abundant fungal hosts carrying narnaviruses, resulting in lower narnaviridae abundance.
+
+[cluster 3959] Plant treatment and sample condition
+sample condition, causal | Z = -3.36, q = 1.17e-02, log2FC = -1.60, 6 BioProjects, 6 findings
+Treatments or tissue conditions may alter the abundance or activity of fungal hosts carrying narnaviruses, changing the measured narnaviridae signal.
+
+[cluster 4236] (no LLM name)
+unclassified, unknown | Z = -3.35, q = 1.19e-02, log2FC = -2.12, 6 BioProjects, 6 findings
+(no hypothesis)
+
+[cluster 6188] Brassica identity or BRZ treatment
+sample variable, causal | Z = -3.34, q = 1.23e-02, log2FC = -1.23, 4 BioProjects, 4 findings
+Lower narnaviridae abundance may reflect fewer or less abundant narnavirus-carrying fungi associated with the Brassica samples, potentially shaped by plant identity or BRZ-induced physiological changes, rather than direct infection of the plants.
+
+[cluster 2153] (no LLM name)
+unclassified, unknown | Z = -3.33, q = 1.27e-02, log2FC = -1.47, 8 BioProjects, 8 findings
+(no hypothesis)
+
+[cluster 98] Fat or fat-body tissue
+sample variable, not causal | Z = -3.33, q = 1.27e-02, log2FC = -1.84, 15 BioProjects, 17 findings
+Fat-associated samples may differ from other sample types in the abundance or composition of fungi that host Narnaviridae, which could explain their often different narnavirus levels; the observed pattern does not establish a tissue effect.
+
+[cluster 6311] Sample source or condition (source_name_attrib)
+sample variable, causal | Z = -3.32, q = 1.30e-02, log2FC = -3.25, 2 BioProjects, 4 findings
+These sample groups may differ in the abundance or presence of fungal hosts that carry narnaviruses, leading to differences in measured narnavirus abundance; bacterial cell samples may yield fewer reads because they lack those fungal hosts.
+
+[cluster 1697] Seedling status/developmental stage
+sample variable, causal | Z = -3.31, q = 1.34e-02, log2FC = -2.25, 6 BioProjects, 8 findings
+Seedlings may have less-established or less-abundant fungal communities than other sample types, resulting in fewer narnavirus-carrying fungal hosts and lower measured narnaviridae abundance.
+
+[cluster 25] Leaf developmental stage/age
+sample variable, causal | Z = -3.31, q = 1.35e-02, log2FC = -1.47, 18 BioProjects, 21 findings
+Leaf developmental stage may alter the abundance or composition of fungal hosts carrying Narnaviridae, leading to differences in measured narnaviridae abundance across leaf samples.
+
+[cluster 2811] (no LLM name)
+unclassified, unknown | Z = -3.31, q = 1.36e-02, log2FC = -0.57, 4 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 3121] (no LLM name)
+unclassified, unknown | Z = -3.30, q = 1.38e-02, log2FC = -1.43, 7 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 954] Trio/family relationship status
+sample variable, not causal | Z = -3.30, q = 1.38e-02, log2FC = -0.93, 8 BioProjects, 10 findings
+Trio-labeled samples may differ in cohort, specimen type, fungal host abundance, or sequencing methods, which could explain variation in measured narnaviridae without a direct effect of family relationship status.
+
+[cluster 3372] (no LLM name)
+unclassified, unknown | Z = -3.30, q = 1.39e-02, log2FC = -1.44, 5 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 1995] geographic location
+sample variable, not causal | Z = -3.29, q = 1.39e-02, log2FC = -1.21, 7 BioProjects, 8 findings
+A different composition or abundance of fungal hosts carrying narnaviruses across locations could explain the lower observed narnaviridae means; the association may also reflect differences in sample type, study, or sequencing and processing.
+
+[cluster 2328] Metadata-defined sample group
+sample variable, causal | Z = -3.28, q = 1.46e-02, log2FC = -1.63, 8 BioProjects, 8 findings
+Differences in the abundance or composition of fungal hosts across the metadata-defined groups could lead to differences in narnavirus abundance.
+
+[cluster 3291] June-related metadata
+sample variable, not causal | Z = -3.27, q = 1.49e-02, log2FC = -2.36, 7 BioProjects, 7 findings
+June-labeled samples may differ in fungal host abundance or community composition, which could explain their differing narnaviridae levels; the metadata may also proxy for study, sample type, location, or processing differences.
+
+[cluster 5997] Insect host identity
+sample variable, not causal | Z = -3.27, q = 1.51e-02, log2FC = -3.32, 4 BioProjects, 4 findings
+Samples from the specified insect hosts may contain less fungal material carrying narnaviruses, so lower narnaviridae abundance may reflect differences in associated fungal communities rather than infection of the insects themselves.
+
+[cluster 76] Mycorrhizal status
+sample condition, causal | Z = -3.26, q = 1.53e-02, log2FC = -1.26, 10 BioProjects, 18 findings
+Mycorrhizal conditions alter the abundance and composition of fungal hosts, indirectly changing Narnaviridae abundance; the direction depends on which hosts are favored.
+
+[cluster 3853] Age and sample-source attributes
+sample variable, not causal | Z = -3.26, q = 1.54e-02, log2FC = -3.72, 6 BioProjects, 6 findings
+Sample groups differing in age or source may contain different fungal communities or amounts of fungal host material, leading to differences in detected Narnaviridae abundance; this need not reflect a direct effect of age.
+
+[cluster 223] Replicate 1 status
+sample variable, not causal | Z = -3.26, q = 1.55e-02, log2FC = -0.89, 14 BioProjects, 14 findings
+The replicate-1 label may proxy study-specific differences in sample composition or collection and processing batches, which alter the abundance of narnavirus-carrying fungal hosts and thus measured narnaviridae levels; the direction can vary across studies.
+
+[cluster 182] Nucleic-acid extraction and library-preparation metadata
+other, not causal | Z = -3.26, q = 1.55e-02, log2FC = -1.68, 12 BioProjects, 15 findings
+Variation in extraction and library-preparation workflows may alter how efficiently Narnaviridae RNA is recovered and sequenced, creating differences in measured abundance that reflect detection and study-protocol effects rather than true differences in viral abundance.
+
+[cluster 1096] Metadata completeness
+other, not causal | Z = -3.26, q = 1.55e-02, log2FC = -1.47, 10 BioProjects, 10 findings
+missing metadata likely proxies for differences in study design, sample source, host composition, or sequencing methods that affect measured narnaviridae abundance
+
+[cluster 768] sex
+sample variable, not causal | Z = -3.25, q = 1.55e-02, log2FC = -0.70, 11 BioProjects, 11 findings
+A sex-associated difference in the abundance or composition of fungal hosts could indirectly affect measured Narnaviridae abundance; study and sample characteristics may also contribute.
+
+[cluster 1187] Culture status or conditions
+sample condition, not causal | Z = -3.25, q = 1.57e-02, log2FC = -1.13, 9 BioProjects, 9 findings
+Culture-related metadata may proxy differences in fungal host composition or activity, sample processing, and sequencing context, which together can explain the varying narnavirus abundances across these findings.
+
+[cluster 7936] ENA metadata timestamp status
+other, not causal | Z = -3.25, q = 1.58e-02, log2FC = -3.77, 2 BioProjects, 2 findings
+ENA timestamp presence or values may mark different submission batches or study types with differing sample composition and sequencing or processing methods, which could explain the abundance differences without the metadata itself affecting abundance.
+
+[cluster 3809] age/timepoint metadata
+sample variable, not causal | Z = -3.24, q = 1.59e-02, log2FC = -2.77, 6 BioProjects, 6 findings
+Age and sampling time may mark groups with different fungal host communities, leading to differences in Narnaviridae abundance; study, sample type, and sequencing differences could also explain the pattern.
+
+[cluster 100] Cell-line status
+sample variable, not causal | Z = -3.24, q = 1.60e-02, log2FC = -1.94, 16 BioProjects, 17 findings
+Cell-line samples may contain less fungal material, and thus fewer fungal hosts carrying Narnaviridae, than the more heterogeneous comparison samples; study and sequencing differences may also contribute.
+
+[cluster 982] Gametophyte/gamete status
+sample condition, causal | Z = -3.24, q = 1.61e-02, log2FC = -2.69, 7 BioProjects, 10 findings
+Gametophyte and gamete samples may contain less or different fungal host material, leading to lower measured Narnaviridae abundance; the association may reflect host-material differences rather than a direct effect of development.
+
+[cluster 2671] Plant genotype and provenance
+sample variable, not causal | Z = -3.24, q = 1.62e-02, log2FC = -2.07, 7 BioProjects, 7 findings
+Differences in plant genotype, ecotype, or provenance may be associated with different fungal host communities or infection prevalence, contributing to lower narnavirus abundance in the specified groups.
+
+[cluster 3706] Collection date
+sample variable, not causal | Z = -3.24, q = 1.62e-02, log2FC = -1.88, 2 BioProjects, 6 findings
+Samples collected on the listed dates may represent distinct ecological or processing cohorts with fewer Narnaviridae-hosting fungi, or differences in sequencing and processing; the dates may be proxies for these factors rather than the cause of lower abundance.
+
+[cluster 5285] Coastal sampling location
+sample variable, causal | Z = -3.23, q = 1.63e-02, log2FC = -1.98, 5 BioProjects, 5 findings
+Coastal environmental conditions may shape fungal host communities, leading to differences in the abundance of narnavirus-carrying fungi and thus detected narnaviridae abundance.
+
+[cluster 5223] Florida geographic location
+sample variable, causal | Z = -3.22, q = 1.69e-02, log2FC = -1.59, 5 BioProjects, 5 findings
+Florida samples may have different fungal-host communities, with fewer or less abundant fungi carrying Narnaviridae, leading to lower measured viral abundance.
+
+[cluster 5148] Alveolar-macrophage sample type/enrichment
+sample variable, not causal | Z = -3.22, q = 1.71e-02, log2FC = -1.08, 3 BioProjects, 5 findings
+Macrophage-enriched or cultured samples may contain less fungal-associated RNA, causing lower measured narnaviridae abundance; the signal may reflect fungal material rather than infection of mammalian cells.
+
+[cluster 3753] collection date
+sample variable, not causal | Z = -3.21, q = 1.75e-02, log2FC = -3.21, 6 BioProjects, 6 findings
+Different collection dates may mark samples with different fungal host communities or biomass, or different sampling and sequencing batches, leading to lower measured narnaviridae abundance; the dates themselves are not necessarily causal.
+
+[cluster 1477] treatment status
+sample condition, causal | Z = -3.21, q = 1.75e-02, log2FC = -1.49, 9 BioProjects, 9 findings
+Non-control treatment conditions may alter the abundance or physiology of fungi hosting Narnaviridae, increasing viral replication or the amount of viral RNA detected relative to controls.
+
+[cluster 106] Tissue type (stem vs. other)
+sample variable, causal | Z = -3.20, q = 1.78e-02, log2FC = -1.06, 17 BioProjects, 17 findings
+Stem samples may contain less or different fungal host communities, leading to lower Narnaviridae abundance.
+
+[cluster 356] Gut metagenome sample type
+sample condition, not causal | Z = -3.20, q = 1.78e-02, log2FC = -1.20, 10 BioProjects, 13 findings
+Gut-metagenome samples may differ from comparison samples in fungal host abundance and in study, sampling, and sequencing methods, producing variable narnaviridae signals; the observed associations do not establish a direct effect of the gut environment.
+
+[cluster 6997] Human immune-cell cohort and processing provenance
+sample variable, not causal | Z = -3.18, q = 1.87e-02, log2FC = -2.64, 3 BioProjects, 3 findings
+Differences in study, sample processing, or sequencing batch may alter fungal material or carryover, producing differing Narnaviridae read abundance; the metadata associations need not reflect a biological effect of the cell types or locations.
+
+[cluster 4200] Geographic location
+sample variable, causal | Z = -3.18, q = 1.88e-02, log2FC = -2.28, 5 BioProjects, 6 findings
+Geographic differences in fungal host abundance or composition may lead to fewer narnavirus-carrying hosts in the identified locations, lowering measured narnaviridae abundance.
+
+[cluster 4494] C3/Sc3 metadata category
+sample variable, not causal | Z = -3.18, q = 1.89e-02, log2FC = -1.84, 6 BioProjects, 6 findings
+These metadata-defined groups may differ in fungal host abundance or community composition, altering the abundance of fungi-associated Narnaviridae.
+
+[cluster 4822] April collection date
+sample variable, causal | Z = -3.16, q = 1.99e-02, log2FC = -1.09, 5 BioProjects, 5 findings
+Seasonal changes in fungal host abundance or composition may lead to lower narnaviridae abundance in samples collected in April.
+
+[cluster 4059] replicate status
+sample variable, not causal | Z = -3.16, q = 2.00e-02, log2FC = -0.78, 6 BioProjects, 6 findings
+Samples labeled as replicates may come from narrower or more controlled sample groups with less fungal host material, or from protocols that recover less viral RNA, producing lower measured narnaviridae abundance; this may reflect study and processing differences rather than replication itself.
+
+[cluster 1215] sex
+sample variable, causal | Z = -3.15, q = 2.02e-02, log2FC = -0.80, 9 BioProjects, 9 findings
+Biological differences associated with sex may alter fungal community composition or abundance, which could change measured Narnaviridae levels because these viruses are associated with fungi.
+
+[cluster 6421] Replicate 4 status
+sample variable, not causal | Z = -3.15, q = 2.02e-02, log2FC = -1.17, 4 BioProjects, 4 findings
+Rep4/rep4 may mark samples with different fungal-host composition or processing and sequencing conditions, producing lower measured Narnaviridae abundance; the replicate label itself need not be causal.
+
+[cluster 3919] collection_date_attrib
+sample variable, not causal | Z = -3.15, q = 2.03e-02, log2FC = -1.95, 5 BioProjects, 6 findings
+Different collection dates may mark distinct sampling cohorts, environments, or processing batches with different abundances of narnavirus-carrying fungi, producing the observed differences in Narnaviridae abundance; the dates themselves need not be causal.
+
+[cluster 2058] Tissue or sample type
+sample variable, causal | Z = -3.15, q = 2.05e-02, log2FC = -2.69, 8 BioProjects, 8 findings
+These sample categories may contain less fungal or other compatible host material, resulting in fewer narnavirus sequences; the association may also reflect differences in sample composition or processing.
+
+[cluster 2476] Passage number
+sample condition, causal | Z = -3.14, q = 2.06e-02, log2FC = -1.22, 4 BioProjects, 7 findings
+Repeated passaging may reduce narnaviridae abundance by creating culture bottlenecks that lose virus-carrying host cells or favor host lineages with lower viral loads.
+
+[cluster 1025] Treatment status
+sample condition, causal | Z = -3.13, q = 2.13e-02, log2FC = -0.90, 10 BioProjects, 10 findings
+Non-control treatments may alter the abundance or physiology of fungal hosts, changing narnavirus levels within those hosts.
+
+[cluster 3860] Collection date
+sample variable, not causal | Z = -3.13, q = 2.13e-02, log2FC = -1.82, 6 BioProjects, 6 findings
+Samples collected on the specified dates may represent distinct sampling cohorts, locations, hosts, or processing batches with lower abundance of narnavirus-carrying fungi; the dates are likely proxies for these differences rather than direct causes.
+
+[cluster 5687] Pig breed (Duroc)
+sample variable, not causal | Z = -3.13, q = 2.13e-02, log2FC = -1.38, 4 BioProjects, 4 findings
+Duroc-associated differences in fungal host communities or husbandry may be linked to lower Narnaviridae abundance across these studies; the association could also reflect confounding factors such as diet, farm, or sequencing batch.
+
+[cluster 3043] collection_date_attrib
+sample variable, not causal | Z = -3.12, q = 2.16e-02, log2FC = -4.27, 7 BioProjects, 7 findings
+Different collection-date labels may mark distinct sample cohorts, sources, or sequencing batches with varying fungal content, rather than a direct date effect.
+
+[cluster 39] Shoot-associated tissue
+sample variable, causal | Z = -3.12, q = 2.16e-02, log2FC = -2.10, 19 BioProjects, 20 findings
+Shoot samples tend to contain less biomass or a different community of narnavirus-carrying fungi than other sampled material, resulting in lower measured Narnaviridae abundance.
+
+[cluster 3423] INSDC last-update timestamp
+other, not causal | Z = -3.12, q = 2.16e-02, log2FC = -2.06, 5 BioProjects, 6 findings
+Timestamps likely mark different record-submission or study batches whose sample composition and sequencing or processing methods differ, producing apparent differences in measured Narnaviridae abundance rather than a biological effect of the timestamps.
+
+[cluster 1361] collection_date_attrib
+sample variable, not causal | Z = -3.11, q = 2.22e-02, log2FC = -2.43, 8 BioProjects, 9 findings
+Collection date may mark different sampling cohorts, sample sources, fungal host composition, or sequencing batches; these differences could explain variation in Narnaviridae abundance rather than the date itself.
+
+[cluster 2096] Archive submission/publication or update timestamp
+other, not causal | Z = -3.10, q = 2.28e-02, log2FC = -1.04, 8 BioProjects, 8 findings
+These timestamps likely mark record-deposition or metadata-processing batches that differ in study, sample type, host, fungal content, or sequencing methods, making them proxies for cohort differences rather than causes of Narnaviridae abundance.
+
+[cluster 1574] sex_attrib
+sample variable, causal | Z = -3.10, q = 2.30e-02, log2FC = -0.41, 8 BioProjects, 8 findings
+Sex-associated hormonal or immune differences may alter the abundance or composition of fungal hosts, thereby changing Narnaviridae abundance. This is a plausible hypothesis, not established by the observed associations.
+
+[cluster 2267] Collection date
+sample variable, not causal | Z = -3.10, q = 2.32e-02, log2FC = -1.38, 6 BioProjects, 8 findings
+Distinct collection dates may mark different sampling cohorts, locations, seasons, host communities, or processing batches; differences in fungal hosts or measurement could explain the varying Narnaviridae abundance, with date acting as a proxy rather than a cause.
+
+[cluster 785] sex_attrib
+sample variable, causal | Z = -3.10, q = 2.32e-02, log2FC = -1.17, 11 BioProjects, 11 findings
+Male-associated differences in physiology or exposures may alter fungal communities, changing the abundance of fungi that host Narnaviridae and thereby the measured viral abundance.
+
+[cluster 7904] Collection date
+sample variable, not causal | Z = -3.10, q = 2.32e-02, log2FC = -2.06, 2 BioProjects, 2 findings
+Dates may mark differences in host, location, sample type, or processing batch that affect narnavirus abundance, rather than a direct effect of collection date.
+
+[cluster 5995] Collection month
+sample variable, not causal | Z = -3.10, q = 2.33e-02, log2FC = -1.70, 4 BioProjects, 4 findings
+A September-associated shift in sampled environments or fungal host communities may explain the generally lower narnaviridae abundance, though study and technical differences could also contribute.
+
+[cluster 1094] Meristem tissue/stage
+sample variable, causal | Z = -3.09, q = 2.33e-02, log2FC = -1.66, 10 BioProjects, 10 findings
+Meristem samples may contain less fungal biomass or fewer narnavirus-carrying fungal hosts than other tissues, leading to lower measured narnaviridae abundance.
+
+[cluster 5618] (no LLM name)
+unclassified, unknown | Z = -3.09, q = 2.35e-02, log2FC = -0.77, 4 BioProjects, 5 findings
+(no hypothesis)
+
+[cluster 5404] Stem tissue and canker status
+sample condition, causal | Z = -3.09, q = 2.35e-02, log2FC = -2.27, 4 BioProjects, 5 findings
+Stem location and canker-associated conditions may alter the abundance or composition of fungi that host narnaviruses, thereby changing measured narnaviridae abundance.
+
+[cluster 887] Collection location and cultivar metadata
+sample variable, not causal | Z = -3.09, q = 2.35e-02, log2FC = -1.22, 8 BioProjects, 10 findings
+These labels likely proxy for differences in sample context, fungal-host communities, or study and processing methods that are associated with Narnaviridae abundance; the labels themselves need not cause the differences.
+
+[cluster 1729] Biological replicate 3
+sample variable, not causal | Z = -3.09, q = 2.36e-02, log2FC = -1.55, 8 BioProjects, 8 findings
+Replicate 3 may have had less fungal host material or fewer infected fungi, resulting in lower measured Narnaviridae abundance; replicate-linked sampling or processing differences could also explain the pattern.
+
+[cluster 712] Leaf tissue
+sample variable, not causal | Z = -3.09, q = 2.36e-02, log2FC = -2.56, 11 BioProjects, 11 findings
+Fungal host abundance or composition may differ in leaf-associated samples, leading to lower measured Narnaviridae abundance; the pattern may reflect host-community differences rather than a direct effect of leaf tissue.
+
+[cluster 4526] Leaf/canopy sample type
+sample variable, not causal | Z = -3.07, q = 2.48e-02, log2FC = -1.09, 6 BioProjects, 6 findings
+Leaf and canopy samples may contain less biomass, or different communities, of the fungi that host Narnaviridae, resulting in lower measured narnaviridae abundance.
+
+[cluster 97] WT status
+genetic perturbation, causal | Z = -3.06, q = 2.54e-02, log2FC = -1.06, 17 BioProjects, 17 findings
+Non-WT genetic or experimental backgrounds may increase narnaviridae abundance by weakening antiviral defenses or favoring fungi that carry narnaviruses, though confounding could also explain the observed association.
+
+[cluster 956] sex
+sample variable, causal | Z = -3.06, q = 2.57e-02, log2FC = -0.72, 10 BioProjects, 10 findings
+Sex-associated physiological or immune differences may alter fungal host communities, indirectly changing Narnaviridae abundance.
+
+[cluster 7718] Quercus petraea samples collected 2015-06-17
+sample condition, causal | Z = -3.05, q = 2.59e-02, log2FC = -2.16, 2 BioProjects, 2 findings
+These samples may have had less fungal biomass or fewer Narnaviridae-infected fungal hosts, leading to lower measured narnavirus abundance.
+
+[cluster 2745] Cell type and sample-source metadata
+sample variable, not causal | Z = -3.05, q = 2.59e-02, log2FC = -4.39, 5 BioProjects, 7 findings
+More narrowly defined or sorted samples may contain less fungal-associated or environmental RNA than heterogeneous comparison samples, lowering detected narnaviridae abundance; study and processing differences may also contribute.
+
+[cluster 4399] Plant identity and provenance
+sample variable, causal | Z = -3.05, q = 2.59e-02, log2FC = -1.42, 6 BioProjects, 6 findings
+Plant identity, cultivar or ecotype, and growing location may shape fungal communities that host narnaviruses, leading to differences in measured narnavirus abundance.
+
+[cluster 7074] Sampling timepoint (T1 vs. other)
+sample variable, not causal | Z = -3.04, q = 2.63e-02, log2FC = -2.85, 3 BioProjects, 3 findings
+T1 samples may have had fewer or less active fungal hosts of Narnaviridae than samples from other timepoints, resulting in lower viral abundance.
+
+[cluster 3676] disease/clinical metadata status
+sample variable, not causal | Z = -3.04, q = 2.66e-02, log2FC = -2.07, 6 BioProjects, 6 findings
+Samples with recorded disease or clinical annotations may come from more targeted cohorts or different sample types containing more narnavirus-host fungi; the pattern may reflect fungal community composition and study design rather than a direct effect of disease.
+
+[cluster 93] biological replicate 2
+sample variable, causal | Z = -3.04, q = 2.66e-02, log2FC = -0.96, 17 BioProjects, 17 findings
+Biological replicate 2 samples may contain less fungal host material, or a lower fraction of infected fungi, leading to lower Narnaviridae abundance.
+
+[cluster 4701] collection_date_attrib
+sample variable, not causal | Z = -3.03, q = 2.74e-02, log2FC = -2.48, 5 BioProjects, 5 findings
+Collection dates may mark different sampling cohorts, sites, hosts, or processing batches with differing fungal host abundance or composition, leading to different narnaviridae levels; the dates themselves are not necessarily causal.
+
+[cluster 6288] sample source/clinical context
+sample variable, not causal | Z = -3.03, q = 2.75e-02, log2FC = -3.08, 4 BioProjects, 4 findings
+The differences may reflect variation in fungal host abundance and sample composition or sequencing protocols associated with these metadata labels, rather than a direct effect of the clinical condition on narnaviridae.
+
+[cluster 4438] Host/subject/sample identifier
+sample variable, not causal | Z = -3.02, q = 2.78e-02, log2FC = -2.47, 4 BioProjects, 6 findings
+These identifiers may mark samples or host contexts with different abundances or compositions of Narnaviridae-carrying fungi; they may also track sampling or processing differences, so the identifiers themselves are not necessarily causal.
+
+[cluster 3506] isolate_attrib
+sample variable, not causal | Z = -3.02, q = 2.83e-02, log2FC = -1.63, 5 BioProjects, 6 findings
+Isolate labels may proxy for differences in fungal host species or strains, sample composition, and processing; these differences could explain the observed variation in Narnaviridae abundance without the labels themselves being causal.
+
+[cluster 5070] Collection date
+sample variable, not causal | Z = -3.02, q = 2.83e-02, log2FC = -2.91, 5 BioProjects, 5 findings
+Sampling dates may mark different sites, hosts, seasons, or processing batches with differing fungal host communities, leading to differences in measured Narnaviridae abundance.
+
+[cluster 5443] age_attrib
+sample variable, not causal | Z = -3.01, q = 2.84e-02, log2FC = -3.56, 5 BioProjects, 5 findings
+Exact age values may mark cohorts or sample contexts with different fungal-host communities or sequencing characteristics, producing differences in measured Narnaviridae abundance without showing a direct effect of age.
+
+[cluster 3067] sex_attrib / host_sex_attrib
+sample variable, not causal | Z = -3.01, q = 2.84e-02, log2FC = -2.61, 7 BioProjects, 7 findings
+Differences in narnaviridae abundance may reflect differences in fungal host communities or sample composition associated with sex-labeled groups, rather than a direct effect of sex.
+
+[cluster 3770] Family relationship (mother)
+sample variable, not causal | Z = -3.01, q = 2.85e-02, log2FC = -1.22, 6 BioProjects, 6 findings
+Mother-labeled samples may differ in fungal host communities or sampling conditions, resulting in different Narnaviridae abundance rather than a direct effect of maternal status.
+
+[cluster 2321] Collection or visit date
+sample variable, not causal | Z = -3.01, q = 2.85e-02, log2FC = -1.38, 8 BioProjects, 8 findings
+Date-specific sampling cohorts may differ in fungal host abundance or community composition, or in site and processing batch, leading to lower measured narnaviridae abundance; the date is likely a proxy for these differences rather than a cause.
+
+[cluster 1890] collection date
+sample variable, not causal | Z = -3.01, q = 2.86e-02, log2FC = -1.16, 7 BioProjects, 8 findings
+Collection dates may mark different sample cohorts, environments, or storage and sequencing practices, which could alter fungal-host abundance or narnavirus detection and explain the differing narnaviridae levels.
+
+[cluster 273] Gut versus non-gut sample context
+sample variable, not causal | Z = -3.01, q = 2.87e-02, log2FC = -1.17, 12 BioProjects, 14 findings
+Gut-associated samples may show lower narnaviridae abundance because they contain fewer or different fungal hosts of these viruses; the pattern may also reflect differences in sample composition or measurement.
+
+[cluster 2110] Cold-related condition
+sample condition, causal | Z = -3.01, q = 2.87e-02, log2FC = -2.05, 6 BioProjects, 8 findings
+Cold exposure or cold-associated conditions may reduce Narnaviridae abundance indirectly by suppressing or changing the fungal hosts that carry them.
+
+[cluster 4035] Glycine max sample designation
+sample variable, not causal | Z = -3.00, q = 2.88e-02, log2FC = -0.99, 5 BioProjects, 6 findings
+The differing narnaviridae signals in soybean-labeled samples may reflect variation in the abundance or composition of fungi that host narnaviruses, along with differences in sample type or sequencing and relative-abundance effects, rather than a direct effect of soybean itself.
+
+[cluster 4] Brain/CNS tissue or sample source
+sample variable, not causal | Z = -3.00, q = 2.92e-02, log2FC = -1.97, 23 BioProjects, 25 findings
+Brain and CNS samples may contain less fungal biomass or fungal RNA than other sample types, yielding fewer reads from fungi-associated Narnaviridae; study and sequencing differences may also contribute.
+
+[cluster 3645] collection date
+sample variable, not causal | Z = -2.99, q = 2.98e-02, log2FC = -0.93, 4 BioProjects, 6 findings
+Collection dates may mark different sampling cohorts, sites, hosts, or processing batches with differing abundance of narnavirus-host fungi, rather than directly causing the abundance differences.
+
+[cluster 271] Biological replicate 2
+sample variable, not causal | Z = -2.99, q = 2.99e-02, log2FC = -0.99, 14 BioProjects, 14 findings
+Replicate 2 samples may differ in host state, sample composition, or processing batch, producing generally lower measured narnaviridae abundance; the replicate label itself is not a cause.
+
+[cluster 3800] host sex
+sample variable, causal | Z = -2.99, q = 3.02e-02, log2FC = -2.11, 6 BioProjects, 6 findings
+Sex-associated differences in host physiology or environment may alter the abundance of fungi carrying Narnaviridae, resulting in lower viral abundance in male-labeled samples.
+
+[cluster 4133] Tissue metadata availability
+sample variable, not causal | Z = -2.98, q = 3.05e-02, log2FC = -1.86, 6 BioProjects, 6 findings
+Missing, unknown, or unspecified tissue metadata may mark a different mix of studies, hosts, sample types, or sequencing methods; these samples may contain less fungal material on average, leading to lower measured abundance of fungus-associated Narnaviridae.
+
+[cluster 2416] Host age
+sample variable, not causal | Z = -2.97, q = 3.10e-02, log2FC = -1.74, 7 BioProjects, 7 findings
+Age-associated differences in fungal host abundance or composition may explain the lower narnaviridae levels; the pattern could also reflect differences in study, sample type, or sequencing methods.
+
+[cluster 7274] Illumina HiSeq sequencing method
+sample variable, not causal | Z = -2.97, q = 3.11e-02, log2FC = -3.07, 2 BioProjects, 2 findings
+HiSeq labels may proxy for study-specific library-preparation protocols or sample types that capture narnavirus RNA less efficiently or contain fewer narnavirus-hosting fungi, rather than reflecting a direct platform effect.
+
+[cluster 4178] Geographic location
+sample condition, causal | Z = -2.97, q = 3.13e-02, log2FC = -1.28, 6 BioProjects, 6 findings
+Marine and estuarine conditions at the specified sites may shape the abundance or composition of susceptible eukaryotic hosts, resulting in lower narnaviridae abundance than in other sampled locations.
+
+[cluster 1211] Wastewater treatment stage
+sample condition, causal | Z = -2.97, q = 3.14e-02, log2FC = -1.41, 6 BioProjects, 9 findings
+Aeration and treatment-stage conditions may alter fungal host abundance or community composition, changing the amount of host-associated Narnaviridae RNA detected in samples.
+
+[cluster 6799] Collection date
+sample variable, not causal | Z = -2.97, q = 3.14e-02, log2FC = -1.17, 3 BioProjects, 3 findings
+Different collection dates may mark distinct sampling campaigns or environmental contexts with different fungal host communities or processing batches, leading to lower measured Narnaviridae abundance; the dates themselves may be proxies rather than causes.
+
+[cluster 909] WT versus non-WT genotype/strain status
+genetic perturbation, causal | Z = -2.96, q = 3.21e-02, log2FC = -1.07, 10 BioProjects, 10 findings
+Non-WT genetic changes may weaken host antiviral RNA defenses or alter cellular conditions, making hosts more permissive to narnavirus replication and increasing measured abundance.
+
+[cluster 7659] Geographic location
+sample variable, not causal | Z = -2.96, q = 3.21e-02, log2FC = -4.85, 2 BioProjects, 2 findings
+Locations may proxy differences in habitat or sample source that alter the abundance or composition of fungal hosts carrying Narnaviridae, leading to differences in viral abundance.
+
+[cluster 2868] Rice cultivar/genotype
+sample variable, causal | Z = -2.96, q = 3.22e-02, log2FC = -0.78, 6 BioProjects, 7 findings
+Rice genetic background may shape associated fungal communities, changing the abundance of fungi that host Narnaviridae and thereby indirectly affecting measured narnavirus abundance.
+
+[cluster 75] Biological replicate 3
+sample variable, not causal | Z = -2.95, q = 3.22e-02, log2FC = -0.88, 18 BioProjects, 18 findings
+Replicate 3 samples may contain less narnavirus-carrying fungal host biomass or a lower fraction of infected hosts, resulting in lower measured Narnaviridae abundance.
+
+[cluster 4231] (no LLM name)
+unclassified, unknown | Z = -2.95, q = 3.23e-02, log2FC = -1.61, 6 BioProjects, 6 findings
+(no hypothesis)
+
+[cluster 4784] Sample source and condition labels
+sample variable, not causal | Z = -2.95, q = 3.24e-02, log2FC = -2.41, 4 BioProjects, 5 findings
+Differences in the fungal hosts present across metadata-defined sample groups, potentially combined with study or processing differences, could explain their varying narnaviridae levels.
+
+[cluster 415] Lymph-node sample type
+sample variable, not causal | Z = -2.95, q = 3.25e-02, log2FC = -2.44, 12 BioProjects, 12 findings
+Narnaviridae abundance may vary because lymph-node and other sample types contain different amounts or types of narnavirus-carrying fungi; the observed differences may also reflect study or processing factors rather than infection of lymph-node cells.
+
+[cluster 5114] Age (62–63)
+sample variable, causal | Z = -2.95, q = 3.26e-02, log2FC = -1.73, 5 BioProjects, 5 findings
+Age-related differences in fungal host communities or biomass may lead to lower Narnaviridae abundance across these samples.
+
+[cluster 2041] Biological replicate
+sample variable, not causal | Z = -2.95, q = 3.26e-02, log2FC = -0.88, 8 BioProjects, 8 findings
+number Biological replicate 2 may contain less narnavirus-carrying fungal material or have lower host infection levels; the consistent association could also reflect study-specific or technical confounding, rather than a causal effect of replicate number.
+
+[cluster 1256] Metadata completeness/status
+other, not causal | Z = -2.94, q = 3.28e-02, log2FC = -1.10, 7 BioProjects, 9 findings
+Differences in missing or non-applicable metadata likely proxy for variation in study design, sample type, fungal-host content, and sequencing or processing methods, which can alter measured narnaviridae abundance rather than metadata status itself having a biological effect.
+
+[cluster 2618] Geographic and isolate metadata
+sample variable, not causal | Z = -2.94, q = 3.30e-02, log2FC = -2.36, 5 BioProjects, 7 findings
+Variation in fungal host abundance or community composition associated with the recorded locations or individuals may explain the lower narnaviridae levels, though sample and technical differences could also account for the pattern.
+
+[cluster 1601] Donor or sample identity
+sample variable, not causal | Z = -2.94, q = 3.30e-02, log2FC = -5.02, 6 BioProjects, 8 findings
+These donor- and sample-specific groups may differ in the abundance or composition of fungal hosts carrying Narnaviridae, leading to differences in detected narnavirus abundance; technical or sampling differences may also contribute.
+
+[cluster 4323] Sampling date or sample label
+sample variable, not causal | Z = -2.94, q = 3.30e-02, log2FC = -1.73, 6 BioProjects, 6 findings
+Different sampling dates or sample labels may mark groups with different sample types, fungal host abundance or communities, or sequencing and processing batches, indirectly producing differences in measured Narnaviridae abundance.
+
+[cluster 1469] Gastric cancer status/subtype
+sample condition, causal | Z = -2.94, q = 3.33e-02, log2FC = -1.50, 5 BioProjects, 9 findings
+Gastric cancer and its histological subtypes may alter the gastric environment and fungal community; because Narnaviridae are associated with fungal hosts, these shifts could change measured Narnaviridae abundance, with direction varying by subtype.
+
+[cluster 2947] Sampling or record date
+sample variable, not causal | Z = -2.94, q = 3.33e-02, log2FC = -2.49, 7 BioProjects, 7 findings
+A date-associated cohort, study, or sequencing batch may differ in fungal host composition or sample processing, producing differences in measured Narnaviridae abundance; the dates themselves are likely proxies rather than causes.
+
+[cluster 7354] KSHV infection status and KHV population label
+sample variable, not causal | Z = -2.94, q = 3.34e-02, log2FC = -1.38, 2 BioProjects, 2 findings
+Lower detected narnaviridae abundance may reflect differences in fungal-host abundance, sample composition, exposures, or study and sequencing factors correlated with these metadata labels, rather than a direct effect of either label.
+
+[cluster 5241] collection date
+sample variable, not causal | Z = -2.93, q = 3.36e-02, log2FC = -1.68, 4 BioProjects, 5 findings
+Dates associated with lower narnaviridae may mark distinct sampling groups with different fungal-host communities or processing batches; the date itself is not necessarily causal.
+
+[cluster 2120] 2010 sampling year
+sample variable, not causal | Z = -2.93, q = 3.38e-02, log2FC = -1.81, 8 BioProjects, 8 findings
+Samples recorded as collected or sampled in 2010 may differ in fungal host communities, environments, or sequencing methods, leading to lower measured Narnaviridae abundance; the year may be a proxy for these differences rather than their cause.
+
+[cluster 3986] Geographic location
+sample variable, causal | Z = -2.93, q = 3.38e-02, log2FC = -1.31, 6 BioProjects, 6 findings
+Regional environmental conditions may shape fungal host communities, leading to differences in narnavirus abundance across samples.
+
+[cluster 4928] family_id_attrib
+sample variable, not causal | Z = -2.93, q = 3.38e-02, log2FC = -0.57, 3 BioProjects, 5 findings
+Different family_id_attrib groups may have different abundance or composition of fungal hosts that support Narnaviridae, leading to differences in measured viral abundance.
+
+[cluster 2359] ENA/INSDC record update timestamp
+other, not causal | Z = -2.93, q = 3.39e-02, log2FC = -0.93, 7 BioProjects, 7 findings
+Timestamp-defined groups likely reflect records submitted or synchronized in different batches, which may differ in study, sample composition, or sequencing and processing methods; these factors could explain the abundance differences, with timestamp acting as a proxy rather than a cause.
+
+[cluster 4252] (no LLM name)
+unclassified, unknown | Z = -2.93, q = 3.40e-02, log2FC = -1.64, 6 BioProjects, 6 findings
+(no hypothesis)
+
+[cluster 297] Heart tissue
+sample variable, not causal | Z = -2.93, q = 3.41e-02, log2FC = -0.94, 14 BioProjects, 14 findings
+Heart samples may contain less fungal host material, leading to lower detected Narnaviridae abundance; the pattern may also reflect sample composition or technical differences.
+
+[cluster 6528] Family relationship status
+sample variable, not causal | Z = -2.93, q = 3.41e-02, log2FC = -0.44, 3 BioProjects, 3 findings
+Related participants may share environments, diets, and microbial exposures that shape similar fungal communities, including fungi that host Narnaviridae; study or sampling differences could also explain the pattern.
+
+[cluster 3282] flg22 treatment
+chemical treatment, causal | Z = -2.92, q = 3.41e-02, log2FC = -0.78, 5 BioProjects, 7 findings
+Flg22-triggered plant immune signaling may alter the abundance or activity of fungi that host narnaviruses, indirectly changing measured narnavirus levels.
+
+[cluster 1142] Metadata-defined sample characteristics
+sample variable, not causal | Z = -2.92, q = 3.43e-02, log2FC = -1.20, 9 BioProjects, 9 findings
+The differing metadata groups likely proxy for variation in sample type, host or fungal content, and sequencing or enrichment methods. Because Narnaviridae are commonly associated with fungi, these differences could alter measured abundance without the listed attributes themselves causing it.
+
+[cluster 6003] race/ethnicity
+sample variable, not causal | Z = -2.91, q = 3.51e-02, log2FC = -2.25, 4 BioProjects, 4 findings
+race or ethnicity labels may correlate with cohort, geography, sample type, fungal-host abundance, or sequencing protocols that explain the narnaviridae differences, rather than race or ethnicity causing them
+
+[cluster 8311] Treatment condition
+sample condition, causal | Z = -2.91, q = 3.53e-02, log2FC = -3.51, 2 BioProjects, 2 findings
+不同 treatment_attrib groups may reflect conditions that alter the abundance or activity of fungal hosts, thereby changing Narnaviridae abundance.
+
+[cluster 169] Treatment/time-point condition
+sample condition, causal | Z = -2.91, q = 3.55e-02, log2FC = -0.90, 13 BioProjects, 15 findings
+Treatment or sampling-time conditions may alter the abundance or activity of fungal hosts, thereby changing the abundance of their associated Narnaviridae.
+
+[cluster 3334] Pancreatic sample type
+sample variable, not causal | Z = -2.91, q = 3.56e-02, log2FC = -2.77, 6 BioProjects, 7 findings
+Pancreatic-derived samples may contain less fungal material, and some may use sequencing methods that detect RNA viruses less efficiently, resulting in lower measured Narnaviridae abundance than in comparison samples.
+
+[cluster 114] biological replicate 1
+sample variable, causal | Z = -2.90, q = 3.59e-02, log2FC = -1.37, 16 BioProjects, 16 findings
+Replicate-1 samples may have less Narnaviridae-carrying fungal host biomass or a lower host infection prevalence, causing lower measured viral abundance.
+
+[cluster 4071] ENA/INSDC record-update timestamp
+other, not causal | Z = -2.90, q = 3.63e-02, log2FC = -1.25, 6 BioProjects, 6 findings
+batch-specific update timestamps may proxy differences in study composition, fungal content, or sequencing and processing workflows that affect measured Narnaviridae abundance
+
+[cluster 152] Biological replicate 3
+sample variable, causal | Z = -2.89, q = 3.66e-02, log2FC = -1.29, 16 BioProjects, 16 findings
+Third biological replicates may have lower Narnaviridae abundance because they contain fewer fungal hosts carrying the viruses, or a lower infection prevalence in those hosts.
+
+[cluster 405] Tissue type
+sample variable, not causal | Z = -2.89, q = 3.69e-02, log2FC = -2.37, 13 BioProjects, 13 findings
+Narnaviridae abundance may differ across tissue groups because tissues harbor different amounts or communities of fungi that host these viruses; study and sequencing differences may also contribute.
+
+[cluster 3487] Family/relationship group
+sample variable, not causal | Z = -2.89, q = 3.69e-02, log2FC = -0.92, 6 BioProjects, 6 findings
+Differences in fungal host abundance or community composition across family and cohort groups may explain the varying Narnaviridae levels.
+
+[cluster 3235] Aedes mosquito sample attributes
+sample variable, not causal | Z = -2.89, q = 3.70e-02, log2FC = -6.97, 4 BioProjects, 7 findings
+The contrasts likely reflect differences in sample composition—especially the amount of fungal material carrying narnaviruses—and study or processing effects, rather than a causal effect of Aedes mosquitoes themselves.
+
+[cluster 3720] collection_date_attrib
+sample variable, not causal | Z = -2.88, q = 3.70e-02, log2FC = -4.56, 4 BioProjects, 6 findings
+Samples collected on the flagged dates may belong to distinct sampling cohorts with different fungal host abundance or composition, or shared processing/sequencing batches, leading to lower measured narnaviridae abundance; the dates are likely proxies rather than causes.
+
+[cluster 5379] (no LLM name)
+unclassified, unknown | Z = -2.88, q = 3.70e-02, log2FC = -1.80, 5 BioProjects, 5 findings
+(no hypothesis)
+
+[cluster 1047] sex_attrib=female
+sample variable, not causal | Z = -2.88, q = 3.74e-02, log2FC = -0.93, 10 BioProjects, 10 findings
+Female-labelled samples may differ in the abundance or composition of fungi that host Narnaviridae, contributing to differences in measured viral abundance; cohort and technical factors could also explain the pattern.
+
+[cluster 3927] Disease status and associated interventions
+sample condition, causal | Z = -2.88, q = 3.74e-02, log2FC = -2.83, 6 BioProjects, 6 findings
+Disease progression and related interventions may alter the abundance or physiology of fungal hosts, indirectly changing measured Narnaviridae abundance.
+
+[cluster 1806] age_attrib
+sample variable, not causal | Z = -2.88, q = 3.76e-02, log2FC = -1.24, 8 BioProjects, 8 findings
+Age-associated differences in fungal host abundance or community composition may explain the lower measured Narnaviridae abundance in these groups; the association could also reflect confounding by sample or study characteristics.
+
+[cluster 550] Host and sample attributes
+sample variable, causal | Z = -2.88, q = 3.76e-02, log2FC = -1.92, 10 BioProjects, 11 findings
+Differences in fungal or other narnavirus-host material across host, tissue, and sampling contexts could drive the varying narnaviridae signal, rather than indicating infection of the fish; study and processing differences may also contribute.
+
+[cluster 3101] host breed/variety
+sample variable, not causal | Z = -2.87, q = 3.76e-02, log2FC = -1.50, 7 BioProjects, 7 findings
+Breed or variety labels may proxy for differences in study, sample source, or environment that shape fungal communities; because Narnaviridae are associated with fungi, those differences could explain the abundance patterns without a direct breed effect.
+
+[cluster 5502] replicate_attrib=2
+sample variable, not causal | Z = -2.87, q = 3.77e-02, log2FC = -0.78, 5 BioProjects, 5 findings
+Samples labeled replicate 2 may differ in host abundance or sample-processing and sequencing conditions, leading to lower measured Narnaviridae abundance across studies; the replicate label itself is not necessarily causal.
+
+[cluster 4106] Metadata date
+sample variable, not causal | Z = -2.87, q = 3.78e-02, log2FC = -5.43, 4 BioProjects, 6 findings
+The recorded dates likely mark distinct cohorts or sequencing batches with different fungal host abundance or detection protocols, rather than dates themselves causing the differences in Narnaviridae abundance.
+
+[cluster 7412] Metadata update timestamp
+other, not causal | Z = -2.87, q = 3.80e-02, log2FC = -7.64, 2 BioProjects, 2 findings
+A shared metadata-submission or processing batch may correlate with differences in sample sources, hosts, or sequencing methods, producing the observed abundance gaps; the timestamp itself is not biologically causal.
+
+[cluster 4979] Sample source/host/tissue metadata
+sample variable, not causal | Z = -2.87, q = 3.81e-02, log2FC = -1.37, 4 BioProjects, 5 findings
+Differences in sample source or tissue may correspond to differing amounts or communities of fungi that host Narnaviridae, producing different measured viral abundances; sequencing and processing differences may also contribute. This does not imply direct infection of rats or an effect caused by the labeled tissue.
+
+[cluster 27] Soil-associated sample type
+sample condition, not causal | Z = -2.86, q = 3.89e-02, log2FC = -0.77, 15 BioProjects, 20 findings
+Soil-associated samples may show lower measured Narnaviridae abundance because they contain a different or less abundant community of fungal hosts, or because sample composition and processing affect recovery and relative abundance; the findings do not establish a direct soil effect.
+
+[cluster 4970] Sample tissue/source
+sample variable, not causal | Z = -2.86, q = 3.90e-02, log2FC = -1.51, 5 BioProjects, 5 findings
+Blood-derived and other specific tissue samples may contain less fungal material carrying Narnaviridae, resulting in lower measured abundance; differences in processing or sequencing may also contribute.
+
+[cluster 296] Age/developmental stage
+sample variable, causal | Z = -2.86, q = 3.93e-02, log2FC = -1.60, 14 BioProjects, 14 findings
+Developmental changes may alter the abundance or composition of fungal hosts carrying Narnaviridae, indirectly changing their measured abundance across age groups.
+
+[cluster 2825] (no LLM name)
+unclassified, unknown | Z = -2.85, q = 3.96e-02, log2FC = -2.97, 4 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 726] Sample characteristics
+sample variable, not causal | Z = -2.85, q = 3.99e-02, log2FC = -0.65, 9 BioProjects, 11 findings
+A varied set of sample characteristics may correlate with differences in fungal host abundance or community composition, which could explain the Narnaviridae differences without implying a shared direct effect on the viruses.
+
+[cluster 3008] age_attrib
+sample variable, not causal | Z = -2.83, q = 4.14e-02, log2FC = -2.40, 7 BioProjects, 7 findings
+Age-associated differences in fungal host communities may lead to differences in Narnaviridae abundance across age groups; the observed pattern may also reflect differences in study or sample type.
+
+[cluster 1397] Developmental or disease stage
+sample condition, causal | Z = -2.83, q = 4.15e-02, log2FC = -1.65, 8 BioProjects, 9 findings
+Stage-related changes in host physiology or environment may alter the abundance or activity of narnavirus-carrying fungi, changing the measured narnaviridae abundance.
+
+[cluster 3671] Sample context and processing
+sample variable, not causal | Z = -2.83, q = 4.19e-02, log2FC = -2.85, 6 BioProjects, 6 findings
+Differences in fungal host abundance or composition, together with sample collection and processing methods, may explain the varying narnaviridae measurements across these groups; the listed metadata attributes may be proxies for these differences rather than direct causes.
+
+[cluster 3360] (no LLM name)
+unclassified, unknown | Z = -2.83, q = 4.19e-02, log2FC = -1.26, 7 BioProjects, 7 findings
+(no hypothesis)
+
+[cluster 2978] collection_date_attrib
+sample variable, not causal | Z = -2.83, q = 4.22e-02, log2FC = -1.89, 7 BioProjects, 7 findings
+Collection dates may mark distinct sampling cohorts that differ in fungal host abundance or community composition, or in sample type and processing/sequencing batch, leading to differences in measured narnaviridae abundance; the dates themselves are not necessarily causal.
+
+[cluster 2050] Developmental stage (especially stage 9)
+a sample variable, causal | Z = -2.82, q = 4.27e-02, log2FC = -1.84, 8 BioProjects, 8 findings
+Developmental-stage differences may alter the abundance or activity of narnavirus-carrying fungi, leading to lower measured Narnaviridae abundance in the stage-9 groups.
+
+[cluster 6235] (no LLM name)
+unclassified, unknown | Z = -2.81, q = 4.41e-02, log2FC = -1.08, 4 BioProjects, 4 findings
+(no hypothesis)
+
+[cluster 2014] Treatment timepoint
+sample condition, causal | Z = -2.81, q = 4.41e-02, log2FC = -0.87, 8 BioProjects, 8 findings
+Treatment-associated changes over time may reduce the abundance or activity of fungal hosts, indirectly lowering narnavirus abundance in the sampled groups.
+
+[cluster 218] Antenna tissue
+sample variable, causal | Z = -2.80, q = 4.50e-02, log2FC = -0.88, 13 BioProjects, 15 findings
+Antennae may contain less fungal host material carrying Narnaviridae than the other sampled tissues, resulting in lower measured viral abundance.
+
+[cluster 1625] Sample type and identity
+sample variable, not causal | Z = -2.80, q = 4.51e-02, log2FC = -1.89, 4 BioProjects, 8 findings
+Differences in sample context may correspond to differences in fungal host abundance or community composition, which could drive variation in measured narnaviridae abundance; study and sequencing factors may also contribute.
+
+[cluster 1097] Temperature
+sample condition, causal | Z = -2.79, q = 4.57e-02, log2FC = -3.50, 10 BioProjects, 10 findings
+Temperature conditions may alter the abundance or activity of Narnaviridae host organisms, leading to lower measured viral abundance in these samples.
+
+[cluster 1488] Study-specific sample or experimental condition
+other, causal | Z = -2.78, q = 4.63e-02, log2FC = -1.01, 6 BioProjects, 9 findings
+Different treatments, genetic backgrounds, and sample contexts may shift the abundance or composition of fungal hosts, indirectly changing measured Narnaviridae abundance.
+
+[cluster 3971] Picea-associated sample identity
+sample condition, causal | Z = -2.78, q = 4.67e-02, log2FC = -2.52, 5 BioProjects, 6 findings
+Picea-associated samples may contain less fungal host biomass, or fewer narnavirus-infected fungi, leading to lower narnaviridae abundance; sampling and sequencing differences may also contribute.
+
+[cluster 1013] Biological replicate designation
+sample variable, not causal | Z = -2.78, q = 4.71e-02, log2FC = -0.59, 10 BioProjects, 10 findings
+Replicate 1 labels may track differences in host composition, experimental conditions, collection, or processing batch that affect measured narnaviridae abundance; the label itself is not the cause.
+
+[cluster 7856] siRNA gene knockdown
+genetic perturbation, causal | Z = -2.77, q = 4.78e-02, log2FC = -2.93, 2 BioProjects, 2 findings
+Both knockdowns may alter the cellular environment or associated-organism abundance, indirectly reducing the narnaviridae signal.
+
+[cluster 3004] Replicate identity (replicate 2)
+sample variable, not causal | Z = -2.77, q = 4.83e-02, log2FC = -1.13, 7 BioProjects, 7 findings
+Replicate-2 samples may have lower narnavirus abundance because they contain less fungal host biomass or a smaller fraction of narnavirus-infected host cells; replicate identity may also proxy for sampling or processing differences.
+
+[cluster 3339] Collection and sample-source metadata
+sample variable, not causal | Z = -2.77, q = 4.83e-02, log2FC = -1.22, 7 BioProjects, 7 findings
+Differences in collection sites, hosts, environments, or sample-processing batches may correspond to differing fungal host abundance or community composition, producing variation in narnaviridae abundance; the metadata associations alone do not establish a cause.
+
+[cluster 5415] Sample source and habitat
+sample variable, causal | Z = -2.76, q = 4.89e-02, log2FC = -3.14, 3 BioProjects, 5 findings
+Differences in fungal host abundance or community across sample sources and habitats may drive differences in narnaviridae abundance.
+
+[cluster 207] Biological replicate 3
+sample variable, not causal | Z = -2.76, q = 4.89e-02, log2FC = -0.86, 14 BioProjects, 15 findings
+Replicate 3 samples may have lower Narnaviridae abundance because they contain less fungal host material or differ in host infection levels; the recurring pattern may also reflect sample-processing or sequencing effects rather than a causal effect of the replicate label.
+
+[cluster 149] Blood sample type
+sample variable, causal | Z = -2.76, q = 4.89e-02, log2FC = -0.95, 15 BioProjects, 16 findings
+Blood samples may contain less fungal material, the likely host source of many narnaviruses, leading to lower detected narnaviridae abundance than in other sample types; study and sequencing differences may also contribute.
+
+[cluster 3967] age
+sample variable, not causal | Z = -2.75, q = 4.94e-02, log2FC = -1.28, 6 BioProjects, 6 findings
+Age groups may differ in narnaviridae abundance because fungal-host communities vary across samples; the inconsistent direction across studies may reflect differences in cohort composition, sample type, or methods rather than a direct effect of age.
+
+[cluster 1380] Study-specific sample metadata
+sample variable, not causal | Z = -2.75, q = 4.94e-02, log2FC = -2.21, 9 BioProjects, 9 findings
+Group differences in Narnaviridae abundance may reflect differences in the abundance or composition of their fungal hosts, with sample type and technical factors also potentially contributing to the measured signal.
+
+[cluster 1826] Sample provenance and culture conditions
+sample variable, not causal | Z = -2.75, q = 4.96e-02, log2FC = -2.48, 8 BioProjects, 8 findings
+The differences may reflect varying amounts of fungal-associated material or study and processing effects, rather than a biological effect on narnavirus abundance in the sampled host cells.
+
+[cluster 6764] Host or tissue identity
+sample variable, not causal | Z = -2.75, q = 4.97e-02, log2FC = -1.18, 3 BioProjects, 3 findings
+Host and tissue differences may correspond to different fungal communities or amounts of fungal material, leading to differences in measured narnaviridae abundance without implying direct suppression by the plant or tissue.
