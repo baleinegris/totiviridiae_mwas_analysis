@@ -47,6 +47,54 @@ h1 {
   color: var(--higher);
 }
 
+.message .hint {
+  max-width: 62ch;
+  margin: 10px auto 0;
+  font-size: 13px;
+}
+
+.message code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--grid);
+  color: var(--ink-strong);
+  font-size: 12px;
+}
+
+/* ── virus family switcher ──────────────────────────────────── */
+/* a segmented control rather than underlined tabs, so it does not read as another row of category tabs */
+.dataset-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  width: fit-content;
+  margin: 20px 0 0;
+  padding: 3px;
+  border: 1px solid var(--grid);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.dataset-tab {
+  padding: 7px 16px;
+  border: none;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.dataset-tab:hover {
+  color: var(--ink-strong);
+}
+
+.dataset-tab.active {
+  background: var(--ink-strong);
+  color: var(--page);
+  font-weight: 600;
+}
+
 /* ── tabs ─────────────────────────────────────────────────────────────────── */
 .tabs {
   display: flex;

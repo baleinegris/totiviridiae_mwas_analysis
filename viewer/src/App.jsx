@@ -3,6 +3,7 @@ import Papa from "papaparse";
 
 import ClusterGraph from "./ClusterGraph.jsx";
 import { CLASSIFICATIONS, normaliseClassification } from "./classifications.js";
+import { DATASETS, findDataset } from "./datasets.js";
 import { formatNumber, formatP } from "./format.js";
 
 const SORTS = {
@@ -98,7 +99,7 @@ function ClusterDetails({ cluster }) {
   );
 }
 
-function ClusterRow({ cluster, expanded, onToggle, onOpenGraph }) {
+function ClusterRow({ cluster, virus, expanded, onToggle, onOpenGraph }) {
   return (
     <li className={`cluster ${expanded ? "expanded" : ""}`}>
       <div className="cluster-head">
@@ -106,7 +107,7 @@ function ClusterRow({ cluster, expanded, onToggle, onOpenGraph }) {
           <span className={`arrow ${expanded ? "down" : ""}`} aria-hidden="true">
             ▸
           </span>
-          <span className={`direction ${cluster.direction}`} title={`${cluster.direction} totiviridae`} />
+          <span className={`direction ${cluster.direction}`} title={`${cluster.direction} ${virus}`} />
           <span className="cluster-name">{cluster.variable_name}</span>
           <span className="badges">
             <span className="badge">Z {formatNumber(cluster.stouffer_z, 2)}</span>
@@ -141,9 +142,12 @@ function CategorySummary({ summary }) {
 }
 
 export default function App() {
+  const [datasetName, setDatasetName] = useState(DATASETS[0].name);
+
   const [clusters, setClusters] = useState(null);
   const [graphs, setGraphs] = useState(null);
   const [summaries, setSummaries] = useState({});
+  const [notExported, setNotExported] = useState(false);
   const [error, setError] = useState(null);
 
   const [tab, setTab] = useState(CLASSIFICATIONS[0]);
@@ -153,23 +157,54 @@ export default function App() {
   const [graphCluster, setGraphCluster] = useState(null);
 
   useEffect(() => {
-    const base = import.meta.env.BASE_URL;
-    Promise.all([
-      fetch(`${base}data/clusters.csv`).then((r) => r.text()),
-      fetch(`${base}data/graphs.json`).then((r) => r.json()),
-    ])
-      .then(([csv, json]) => {
+    const folder = `${import.meta.env.BASE_URL}data/${datasetName}/`;
+    // switching family while a fetch is in flight would otherwise show the wrong one when it lands
+    let stale = false;
+
+    setClusters(null);
+    setGraphs(null);
+    setSummaries({});
+    setNotExported(false);
+    setError(null);
+    setExpanded(null);
+    setGraphCluster(null);
+
+    Promise.all([fetch(`${folder}clusters.csv`), fetch(`${folder}graphs.json`)])
+      .then(async ([csvResponse, graphsResponse]) => {
+        if (stale) return;
+        // a family the pipeline has not reached yet has no folder; the dev server answers a missing file with
+        // the SPA fallback page rather than a 404, so the content type is checked too
+        const html = (csvResponse.headers.get("content-type") ?? "").includes("text/html");
+        if (!csvResponse.ok || html) {
+          setNotExported(true);
+          setClusters([]);
+          setGraphs({});
+          return;
+        }
+        if (!graphsResponse.ok) throw new Error(`graphs.json: ${graphsResponse.status}`);
+        const [csv, json] = await Promise.all([csvResponse.text(), graphsResponse.json()]);
+        if (stale) return;
         setClusters(parseClusters(csv));
         setGraphs(json);
       })
-      .catch((e) => setError(String(e)));
+      .catch((e) => {
+        if (!stale) setError(String(e));
+      });
 
-    // the blurbs are optional, the viewer still works if they have not been written yet
-    fetch(`${base}data/category_summaries.json`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((json) => setSummaries(json?.categories ?? {}))
-      .catch(() => setSummaries({}));
-  }, []);
+    // the blurbs are optional, a family without them shows its tabs with no summary
+    fetch(`${folder}category_summaries.json`)
+      .then((r) => (r.ok && !(r.headers.get("content-type") ?? "").includes("text/html") ? r.json() : null))
+      .then((json) => {
+        if (!stale) setSummaries(json?.categories ?? {});
+      })
+      .catch(() => {
+        if (!stale) setSummaries({});
+      });
+
+    return () => {
+      stale = true;
+    };
+  }, [datasetName]);
 
   const byClassification = useMemo(() => {
     const groups = Object.fromEntries(CLASSIFICATIONS.map((c) => [c, []]));
@@ -191,78 +226,121 @@ export default function App() {
     return [...rows].sort(SORTS[sort].compare);
   }, [byClassification, tab, query, sort]);
 
-  if (error) return <div className="message error">Could not load the data: {error}</div>;
-  if (!clusters) return <div className="message">Loading clusters…</div>;
-
+  const dataset = findDataset(datasetName);
+  const virus = dataset.label.toLowerCase();
   const higher = visible.filter((c) => c.direction === "higher").length;
+
+  let body;
+  if (error) {
+    body = (
+      <div className="message error">
+        Could not load {virus}: {error}
+      </div>
+    );
+  } else if (!clusters) {
+    body = <div className="message">Loading {virus} clusters…</div>;
+  } else if (notExported) {
+    body = (
+      <div className="message">
+        <p>Nothing exported for {virus} yet.</p>
+        <p className="hint">
+          Run the pipeline on it, then set <code>use("{dataset.name}")</code> in{" "}
+          <code>scripts/network_summary_stats/export_viewer_data.ipynb</code> and run every cell. It writes{" "}
+          <code>public/data/{dataset.name}/</code>.
+        </p>
+      </div>
+    );
+  } else {
+    body = (
+      <>
+        <nav className="tabs">
+          {CLASSIFICATIONS.map((classification) => (
+            <button
+              key={classification}
+              className={`tab ${tab === classification ? "active" : ""}`}
+              onClick={() => {
+                setTab(classification);
+                setExpanded(null);
+              }}
+            >
+              {classification}
+              <span className="count">{byClassification[classification].length}</span>
+            </button>
+          ))}
+        </nav>
+
+        <CategorySummary summary={summaries[tab]} />
+
+        <div className="controls">
+          <input
+            className="search"
+            type="search"
+            placeholder="Filter by name, hypothesis, BioProject or attribute"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+          <label className="sort">
+            Sort by
+            <select value={sort} onChange={(e) => setSort(e.target.value)}>
+              {Object.entries(SORTS).map(([key, { label }]) => (
+                <option key={key} value={key}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </label>
+          <span className="summary">
+            {visible.length} shown · {higher} higher · {visible.length - higher} lower
+          </span>
+        </div>
+
+        <ul className="clusters">
+          {visible.map((cluster) => (
+            <ClusterRow
+              key={cluster.cluster_id}
+              cluster={cluster}
+              virus={virus}
+              expanded={expanded === cluster.cluster_id}
+              onToggle={() => setExpanded(expanded === cluster.cluster_id ? null : cluster.cluster_id)}
+              onOpenGraph={() => setGraphCluster(cluster)}
+            />
+          ))}
+          {!visible.length && <li className="empty">No clusters match that filter.</li>}
+        </ul>
+      </>
+    );
+  }
 
   return (
     <div className="app">
       <header>
-        <h1>Totiviridae finding clusters</h1>
+        <h1>{dataset.label} finding clusters</h1>
         <p className="subtitle">
-          {clusters.length} clusters passing the significance filter, grouped by what the LLM decided the cluster
-          varies.
+          {clusters && !notExported
+            ? `${clusters.length} clusters passing the significance filter, grouped by what the LLM decided the cluster varies.`
+            : "One MWAS of SRA metadata against virus abundance per family."}
         </p>
       </header>
 
-      <nav className="tabs">
-        {CLASSIFICATIONS.map((classification) => (
+      <nav className="dataset-tabs" aria-label="Virus family">
+        {DATASETS.map((d) => (
           <button
-            key={classification}
-            className={`tab ${tab === classification ? "active" : ""}`}
-            onClick={() => {
-              setTab(classification);
-              setExpanded(null);
-            }}
+            key={d.name}
+            className={`dataset-tab ${d.name === datasetName ? "active" : ""}`}
+            onClick={() => setDatasetName(d.name)}
+            aria-current={d.name === datasetName}
           >
-            {classification}
-            <span className="count">{byClassification[classification].length}</span>
+            {d.label}
           </button>
         ))}
       </nav>
 
-      <CategorySummary summary={summaries[tab]} />
-
-      <div className="controls">
-        <input
-          className="search"
-          type="search"
-          placeholder="Filter by name, hypothesis, BioProject or attribute"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
-        <label className="sort">
-          Sort by
-          <select value={sort} onChange={(e) => setSort(e.target.value)}>
-            {Object.entries(SORTS).map(([key, { label }]) => (
-              <option key={key} value={key}>
-                {label}
-              </option>
-            ))}
-          </select>
-        </label>
-        <span className="summary">
-          {visible.length} shown · {higher} higher · {visible.length - higher} lower
-        </span>
-      </div>
-
-      <ul className="clusters">
-        {visible.map((cluster) => (
-          <ClusterRow
-            key={cluster.cluster_id}
-            cluster={cluster}
-            expanded={expanded === cluster.cluster_id}
-            onToggle={() => setExpanded(expanded === cluster.cluster_id ? null : cluster.cluster_id)}
-            onOpenGraph={() => setGraphCluster(cluster)}
-          />
-        ))}
-        {!visible.length && <li className="empty">No clusters match that filter.</li>}
-      </ul>
+      {body}
 
       {graphCluster && (
         <ClusterGraph
           cluster={graphCluster}
+          virus={virus}
           graph={graphs?.[String(graphCluster.cluster_id)]}
           onClose={() => setGraphCluster(null)}
         />

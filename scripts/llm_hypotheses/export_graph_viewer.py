@@ -9,19 +9,26 @@ dataset in its index.json so it shows up in the dropdown.
 The viewer lays out the graph in the browser, so only up to --max-nodes findings are exported: first the clusters
 that pass the significance filter, most significant first, then the largest remaining clusters.
 
-usage: python export_graph_viewer.py [--name NAME] [--min-cluster-size N] [--max-nodes N] [--viewer-data DIR]
-                                     [--fdr Q] [--min-heterogeneity-pvalue P] [--min-consistency C]
-                                     [--min-finding-consistency C]
+Each virus family exports to its own viewer dataset, <dataset>-hypotheses, so the families sit side by side in
+the dropdown rather than overwriting each other.
+
+usage: python export_graph_viewer.py [--dataset NAME] [--name NAME] [--min-cluster-size N] [--max-nodes N]
+                                     [--viewer-data DIR] [--fdr Q] [--min-heterogeneity-pvalue P]
+                                     [--min-consistency C] [--min-finding-consistency C]
 """
 
 import argparse
 import json
 import re
+import sys
 from pathlib import Path
 
 import polars as pl
 
-DATA_DIR = Path(__file__).resolve().parents[2] / "data"
+# dataset.py lives one folder up, in scripts/
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from dataset import add_dataset_argument, from_args  # noqa: E402
+
 DEFAULT_VIEWER_DATA = Path.home() / "Documents" / "MwasGraphViz" / "viewer" / "public" / "data"
 
 # longest attribute value kept in a node label, the longest values run to over 1000 characters
@@ -46,9 +53,12 @@ def node_label(row):
     return f"[{row['row_idx']}] {row['bioproject']}: {attributes}"
 
 
-def build_parser(description=__doc__, default_name="totiviridiae-hypotheses"):
+def build_parser(description=__doc__, suffix="hypotheses"):
     parser = argparse.ArgumentParser(description=description, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--name", default=default_name, help="dataset name shown in the viewer dropdown")
+    add_dataset_argument(parser)
+    # by default the viewer dataset is named after the family and this export, e.g. narnaviridae-hypotheses
+    parser.set_defaults(viewer_suffix=suffix)
+    parser.add_argument("--name", default=None, help="dataset name shown in the viewer dropdown")
     parser.add_argument("--min-cluster-size", type=int, default=2, help="drop clusters smaller than this")
     parser.add_argument("--max-nodes", type=int, default=6000, help="export clusters up to this many nodes")
     parser.add_argument("--viewer-data", type=Path, default=DEFAULT_VIEWER_DATA, help="the viewer's public/data folder")
@@ -64,13 +74,16 @@ def build_parser(description=__doc__, default_name="totiviridiae-hypotheses"):
 
 def export(args, cluster_ids=None):
     """Export to the viewer, restricted to the original cluster ids in cluster_ids if given."""
+    dataset = from_args(args)
+    data_dir = dataset.data_dir
+    name = args.name or dataset.viewer_name(args.viewer_suffix)
     # row i of the clusters table is finding i, which is what row_1 and row_2 index into
-    findings = pl.read_parquet(DATA_DIR / "hypotheses_clusters.parquet").with_row_index("row_idx")
+    findings = pl.read_parquet(data_dir / "hypotheses_clusters.parquet").with_row_index("row_idx")
     if cluster_ids is not None:
         # filter after adding the row index so it still matches row_1 and row_2
         findings = findings.filter(pl.col("cluster_id").is_in(cluster_ids.implode()))
-    related = pl.read_parquet(DATA_DIR / "hypotheses_related_findings.parquet")
-    significance = pl.read_parquet(DATA_DIR / "cluster_significance.parquet").with_columns(
+    related = pl.read_parquet(data_dir / "hypotheses_related_findings.parquet")
+    significance = pl.read_parquet(data_dir / "cluster_significance.parquet").with_columns(
         (
             (pl.col("qvalue") < args.fdr)
             & (pl.col("heterogeneity_pvalue") > args.min_heterogeneity_pvalue)
@@ -79,7 +92,7 @@ def export(args, cluster_ids=None):
         ).fill_null(False).alias("significant")
     )
     # fall back to the raw response where it could not be parsed into the four columns
-    hypotheses = pl.read_parquet(DATA_DIR / "cluster_hypotheses.parquet").select(
+    hypotheses = pl.read_parquet(data_dir / "cluster_hypotheses.parquet").select(
         "cluster_id",
         pl.coalesce("cluster_hypothesis", "response").alias("hypothesis"),
         "variable_name",
@@ -131,7 +144,7 @@ def export(args, cluster_ids=None):
         .select("name1", "name2", pl.lit(1.0).alias("score"))
     )
 
-    out_dir = args.viewer_data / args.name
+    out_dir = args.viewer_data / name
     out_dir.mkdir(parents=True, exist_ok=True)
     nodes.select("name", "cluster_id", "pvalue", "cohens_d").write_csv(out_dir / "clusters.csv", quote_style="never")
     edges.write_csv(out_dir / "edges.csv", quote_style="never")
@@ -151,8 +164,8 @@ def export(args, cluster_ids=None):
 
     index_path = args.viewer_data / "index.json"
     datasets = json.loads(index_path.read_text(encoding="utf-8"))
-    if args.name not in datasets:
-        datasets.append(args.name)
+    if name not in datasets:
+        datasets.append(name)
         index_path.write_text(json.dumps(datasets), encoding="utf-8")
 
     n_significant = sizes["significant"].sum()
