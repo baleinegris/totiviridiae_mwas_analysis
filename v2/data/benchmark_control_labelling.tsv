@@ -1,0 +1,42 @@
+bioproject	row_id	term	control_values	control_text	n_control_values	control_reason	mwas_type	type_reason
+PRJNA631179	1	line	NA	NA	0	No reference or baseline value.	cat	Values are genotype labels.
+PRJNA631179	2	tissue	NA	NA	0	No control or baseline tissue.	cat	Values are tissue types.
+PRJNA631179	3	source_name	4,5	Roots of 11-day old Hacha rice plants that were previously grown under control conditions for 2 days || L2 leaves of 11-day old Hacha rice plants that were previously grown under control conditions for 2 days	2	These values describe control conditions.	cat	Descriptive text, not numeric.
+PRJNA552080	1	sex	NA	NA	0	Sex is a biological state, not a treatment reference.	cat	Values are categorical labels.
+PRJNA552080	2	treatment	2,3	CTL || Ctrl	2	CTL and Ctrl are synonyms for control group.	cat	Values are categorical labels.
+PRJNA552080	3	genotype	4	WT	1	WT is wild-type, the reference genotype.	cat	Values are categorical labels.
+PRJNA552080	4	timepoint	2	T0	1	T0 is baseline or time zero.	cat	Timepoints are ordered stages, not numeric quantities.
+PRJNA552080	5	mouseid	NA	NA	0	Mouse identifiers are subject IDs, not a control condition.	cat	Values are categorical identifiers.
+PRJNA754779	1	collection_date	NA	NA	0	Dates are different time points, not a reference.	cat	Dates are labels, not numeric quantities.
+PRJNA754779	2	geo_loc_name	NA	NA	0	Geographic locations are different sites, not a reference.	cat	Locations are categorical labels.
+PRJNA754779	3	host	2	Bos indicus	1	Bos indicus is a synonym for Bos taurus indicus, both refer to the same host species.	cat	Host species names are categorical labels.
+PRJNA754779	4	lat_lon	NA	NA	0	Coordinates are different locations, not a reference.	cat	Coordinates are strings packing numbers.
+PRJNA754779	5	isolation_source	NA	NA	0	Body sites/sample types are different sources, not a reference.	cat	Sample sources are categorical labels.
+PRJEB33361	1	salinity	NA	NA	0	No reference value among salinity levels.	num	Decimal values on a scale.
+PRJEB33361	2	samp_store_dur	NA	NA	0	Storage durations are different states, not a control.	num	Quantities with units.
+PRJEB33361	3	scientific_name	NA	NA	0	Different taxa, not a treatment reference.	cat	Labels, not quantities.
+PRJEB33361	4	strain	NA	NA	0	Different strains, not a control condition.	cat	Labels, not quantities.
+PRJEB33361	5	light hours	NA	NA	0	Light exposure levels are different states.	num	Decimal values on a scale.
+PRJEB33361	6	ph	NA	NA	0	pH levels are different states, not a control.	num	Decimal values on a scale.
+PRJEB33361	7	temp	NA	NA	0	Temperatures are different states, not a control.	num	Decimal values on a scale.
+PRJNA435836	1	source_name	NA	NA	0	Different species, not a control.	cat	Species names are categories.
+PRJNA435836	2	timepoint	1,7	Baseline || Mock	2	Baseline and Mock are reference states.	cat	Timepoints are ordered labels, not numeric.
+PRJNA435836	3	animal_id	NA	NA	0	Animal identifiers are not a control.	cat	IDs are categorical labels.
+PRJNA648363	1	condition	3	No drug	1	No drug is the untreated reference.	cat	Values are treatment groups, not quantities.
+PRJNA232749	1	condition	2	Control	1	Control is the untreated reference.	cat	Values are labels, not quantities.
+PRJNA232749	2	age	1	Control	1	Control is the baseline time point.	cat	Values are stages, not numeric quantities.
+PRJNA147449	1	knockdown	1	control	1	control among knockdowns	cat	labels, not quantities
+PRJNA288160	1	protocol	2	depletion of Rio1	1	value 2 is untreated control, value 1 is treatment.	cat	values are experimental conditions, not quantities.
+PRJNA288160	2	source_name	2	RIO1-AID PADH1-OsTIR1 strain not treated with auxin.	1	value 2 is untreated control, value 1 is auxin treatment.	cat	values are descriptive text, not quantities.
+PRJNA876096	1	host	NA	NA	0	No reference value among host types.	cat	Host is a categorical label.
+PRJNA876096	2	time	2	day0	1	Day0 is baseline time point.	cat	Time points are ordered stages.
+PRJNA876096	3	isolation_source	2	not applicable	1	Not applicable is the control condition.	cat	Source is a categorical label.
+PRJNA876096	4	collection_date	NA	NA	0	Dates are identifiers, not a control group.	num	Dates are quantities on a scale.
+PRJNA574052	1	cell_type	NA	NA	0	No value is a reference condition.	cat	Values are categorical labels.
+PRJNA574052	2	reported race	NA	NA	0	No value is a reference condition.	cat	Values are categorical labels.
+PRJNA574052	3	sex	NA	NA	0	No value is a reference condition.	cat	Values are categorical labels.
+PRJNA574052	4	source_name	NA	NA	0	No value is a reference condition.	cat	Values are categorical labels.
+PRJNA574052	5	tissue	NA	NA	0	No value is a reference condition.	cat	Values are categorical labels.
+PRJNA574052	6	cell subset	NA	NA	0	"""naive"" is a differentiation state, not a treatment withheld."	cat	Values are categorical labels.
+PRJNA574052	7	age	NA	NA	0	No value is a reference condition.	num	Values are numeric ages.
+PRJNA574052	8	individual	NA	NA	0	No value is a reference condition.	cat	Values are subject identifiers.
